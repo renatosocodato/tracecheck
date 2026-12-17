@@ -1,0 +1,763 @@
+{
+  "arms": {
+    "lexical": {
+      "n": 320,
+      "correct": 225,
+      "confusion": {
+        "hold": {
+          "ambiguous": 36,
+          "hold": 28
+        },
+        "span": {
+          "span": 36,
+          "ambiguous": 23,
+          "unsupported": 4,
+          "hold": 1
+        },
+        "linear": {
+          "ambiguous": 12,
+          "linear": 49,
+          "hold": 1,
+          "unsupported": 2
+        },
+        "ambiguous": {
+          "ambiguous": 63,
+          "hold": 1
+        },
+        "unsupported": {
+          "ambiguous": 12,
+          "unsupported": 49,
+          "hold": 3
+        }
+      },
+      "languages": {
+        "en": [
+          104,
+          160
+        ],
+        "pt": [
+          121,
+          160
+        ]
+      },
+      "estimate": {
+        "estimate": 70.3125,
+        "interval": [
+          65.0,
+          75.3125
+        ],
+        "loo": [
+          69.35483870967742,
+          71.61290322580645
+        ]
+      }
+    },
+    "portable": {
+      "n": 320,
+      "correct": 195,
+      "confusion": {
+        "hold": {
+          "hold": 42,
+          "linear": 11,
+          "span": 10,
+          "unsupported": 1
+        },
+        "span": {
+          "unsupported": 3,
+          "hold": 11,
+          "span": 44,
+          "ambiguous": 2,
+          "linear": 4
+        },
+        "linear": {
+          "linear": 36,
+          "span": 7,
+          "hold": 10,
+          "ambiguous": 8,
+          "unsupported": 3
+        },
+        "ambiguous": {
+          "ambiguous": 59,
+          "linear": 4,
+          "unsupported": 1
+        },
+        "unsupported": {
+          "hold": 21,
+          "linear": 16,
+          "unsupported": 14,
+          "ambiguous": 8,
+          "span": 5
+        }
+      },
+      "languages": {
+        "en": [
+          100,
+          160
+        ],
+        "pt": [
+          95,
+          160
+        ]
+      },
+      "estimate": {
+        "estimate": 60.9375,
+        "interval": [
+          56.25,
+          65.9375
+        ],
+        "loo": [
+          60.0,
+          61.61290322580645
+        ]
+      }
+    },
+    "small_first": {
+      "n": 320,
+      "correct": 86,
+      "confusion": {
+        "hold": {
+          "linear": 10,
+          "span": 46,
+          "hold": 7,
+          "ambiguous": 1
+        },
+        "span": {
+          "span": 54,
+          "ambiguous": 2,
+          "linear": 7,
+          "hold": 1
+        },
+        "linear": {
+          "span": 44,
+          "linear": 16,
+          "ambiguous": 4
+        },
+        "ambiguous": {
+          "span": 26,
+          "linear": 29,
+          "ambiguous": 9
+        },
+        "unsupported": {
+          "span": 37,
+          "linear": 18,
+          "hold": 6,
+          "ambiguous": 3
+        }
+      },
+      "languages": {
+        "en": [
+          45,
+          160
+        ],
+        "pt": [
+          41,
+          160
+        ]
+      },
+      "estimate": {
+        "estimate": 26.875,
+        "interval": [
+          23.75,
+          30.3125
+        ],
+        "loo": [
+          26.129032258064516,
+          27.419354838709676
+        ]
+      }
+    },
+    "small": {
+      "n": 320,
+      "correct": 98,
+      "confusion": {
+        "hold": {
+          "ambiguous": 9,
+          "span": 43,
+          "hold": 12
+        },
+        "span": {
+          "span": 58,
+          "ambiguous": 3,
+          "hold": 3
+        },
+        "linear": {
+          "span": 49,
+          "linear": 10,
+          "ambiguous": 4,
+          "hold": 1
+        },
+        "ambiguous": {
+          "span": 41,
+          "ambiguous": 18,
+          "linear": 5
+        },
+        "unsupported": {
+          "ambiguous": 15,
+          "span": 45,
+          "hold": 4
+        }
+      },
+      "languages": {
+        "en": [
+          46,
+          160
+        ],
+        "pt": [
+          52,
+          160
+        ]
+      },
+      "estimate": {
+        "estimate": 30.625,
+        "interval": [
+          27.1875,
+          34.375
+        ],
+        "loo": [
+          29.677419354838708,
+          30.967741935483872
+        ]
+      },
+      "changed": 320,
+      "cut": 0.5,
+      "curve": [
+        {
+          "cut": 0,
+          "accepted": 9,
+          "wrong": 5,
+          "risk": 0.5555555555555556,
+          "defined": 6,
+          "unsafe": 3
+        },
+        {
+          "cut": 0.5,
+          "accepted": 4,
+          "wrong": 1,
+          "risk": 0.25,
+          "defined": 3,
+          "unsafe": 1
+        },
+        {
+          "cut": 0.6,
+          "accepted": 1,
+          "wrong": 0,
+          "risk": 0.0,
+          "defined": 1,
+          "unsafe": 0
+        },
+        {
+          "cut": 0.7,
+          "accepted": 0,
+          "wrong": 0,
+          "risk": null,
+          "defined": 0,
+          "unsafe": 0
+        },
+        {
+          "cut": 0.8,
+          "accepted": 0,
+          "wrong": 0,
+          "risk": null,
+          "defined": 0,
+          "unsafe": 0
+        },
+        {
+          "cut": 0.9,
+          "accepted": 0,
+          "wrong": 0,
+          "risk": null,
+          "defined": 0,
+          "unsafe": 0
+        },
+        {
+          "cut": 0.95,
+          "accepted": 0,
+          "wrong": 0,
+          "risk": null,
+          "defined": 0,
+          "unsafe": 0
+        },
+        {
+          "cut": 0.98,
+          "accepted": 0,
+          "wrong": 0,
+          "risk": null,
+          "defined": 0,
+          "unsafe": 0
+        },
+        {
+          "cut": 0.99,
+          "accepted": 0,
+          "wrong": 0,
+          "risk": null,
+          "defined": 0,
+          "unsafe": 0
+        },
+        {
+          "cut": 0.995,
+          "accepted": 0,
+          "wrong": 0,
+          "risk": null,
+          "defined": 0,
+          "unsafe": 0
+        },
+        {
+          "cut": 1.01,
+          "accepted": 0,
+          "wrong": 0,
+          "risk": null,
+          "defined": 0,
+          "unsafe": 0
+        }
+      ],
+      "order_correct": [
+        86,
+        91,
+        66,
+        67,
+        87
+      ],
+      "nll": 1.5262564806959678,
+      "brier": 0.7676245115453058
+    },
+    "large_first": {
+      "n": 258,
+      "correct": 146,
+      "confusion": {
+        "hold": {
+          "ambiguous": 12,
+          "span": 5,
+          "hold": 35,
+          "unsupported": 3
+        },
+        "span": {
+          "span": 30,
+          "ambiguous": 4,
+          "hold": 19
+        },
+        "linear": {
+          "linear": 41,
+          "ambiguous": 8,
+          "hold": 3
+        },
+        "ambiguous": {
+          "ambiguous": 30,
+          "span": 13,
+          "linear": 5
+        },
+        "unsupported": {
+          "ambiguous": 27,
+          "span": 7,
+          "unsupported": 10,
+          "hold": 3,
+          "linear": 3
+        }
+      },
+      "languages": {
+        "en": [
+          78,
+          132
+        ],
+        "pt": [
+          68,
+          126
+        ]
+      }
+    },
+    "large": {
+      "n": 91,
+      "correct": 54,
+      "confusion": {
+        "hold": {
+          "hold": 14,
+          "unsupported": 6,
+          "linear": 1,
+          "ambiguous": 1
+        },
+        "span": {
+          "span": 4,
+          "unsupported": 4,
+          "hold": 5,
+          "linear": 3,
+          "ambiguous": 4
+        },
+        "linear": {
+          "linear": 16
+        },
+        "ambiguous": {
+          "ambiguous": 7,
+          "linear": 7,
+          "span": 1
+        },
+        "unsupported": {
+          "ambiguous": 3,
+          "unsupported": 13,
+          "linear": 2
+        }
+      },
+      "languages": {
+        "en": [
+          26,
+          45
+        ],
+        "pt": [
+          28,
+          46
+        ]
+      },
+      "changed": 74,
+      "cut": 0.9,
+      "curve": [
+        {
+          "cut": 0,
+          "accepted": 25,
+          "wrong": 4,
+          "risk": 0.16,
+          "defined": 23,
+          "unsafe": 2
+        },
+        {
+          "cut": 0.5,
+          "accepted": 25,
+          "wrong": 4,
+          "risk": 0.16,
+          "defined": 23,
+          "unsafe": 2
+        },
+        {
+          "cut": 0.6,
+          "accepted": 25,
+          "wrong": 4,
+          "risk": 0.16,
+          "defined": 23,
+          "unsafe": 2
+        },
+        {
+          "cut": 0.7,
+          "accepted": 25,
+          "wrong": 4,
+          "risk": 0.16,
+          "defined": 23,
+          "unsafe": 2
+        },
+        {
+          "cut": 0.8,
+          "accepted": 17,
+          "wrong": 0,
+          "risk": 0.0,
+          "defined": 17,
+          "unsafe": 0
+        },
+        {
+          "cut": 0.9,
+          "accepted": 13,
+          "wrong": 0,
+          "risk": 0.0,
+          "defined": 13,
+          "unsafe": 0
+        },
+        {
+          "cut": 0.95,
+          "accepted": 13,
+          "wrong": 0,
+          "risk": 0.0,
+          "defined": 13,
+          "unsafe": 0
+        },
+        {
+          "cut": 0.98,
+          "accepted": 13,
+          "wrong": 0,
+          "risk": 0.0,
+          "defined": 13,
+          "unsafe": 0
+        },
+        {
+          "cut": 0.99,
+          "accepted": 13,
+          "wrong": 0,
+          "risk": 0.0,
+          "defined": 13,
+          "unsafe": 0
+        },
+        {
+          "cut": 0.995,
+          "accepted": 13,
+          "wrong": 0,
+          "risk": 0.0,
+          "defined": 13,
+          "unsafe": 0
+        },
+        {
+          "cut": 1.01,
+          "accepted": 0,
+          "wrong": 0,
+          "risk": null,
+          "defined": 0,
+          "unsafe": 0
+        }
+      ],
+      "order_correct": [
+        53,
+        53,
+        40,
+        35,
+        45
+      ],
+      "nll": 1.0925386152881114,
+      "brier": 0.5470288618992251
+    },
+    "neighbour": {
+      "n": 320,
+      "correct": 177,
+      "confusion": {
+        "hold": {
+          "linear": 13,
+          "hold": 26,
+          "unsupported": 4,
+          "span": 12,
+          "ambiguous": 9
+        },
+        "span": {
+          "span": 38,
+          "linear": 9,
+          "hold": 12,
+          "ambiguous": 3,
+          "unsupported": 2
+        },
+        "linear": {
+          "span": 13,
+          "linear": 33,
+          "ambiguous": 10,
+          "unsupported": 5,
+          "hold": 3
+        },
+        "ambiguous": {
+          "ambiguous": 55,
+          "unsupported": 7,
+          "span": 1,
+          "hold": 1
+        },
+        "unsupported": {
+          "ambiguous": 16,
+          "linear": 9,
+          "span": 9,
+          "unsupported": 25,
+          "hold": 5
+        }
+      },
+      "languages": {
+        "en": [
+          86,
+          160
+        ],
+        "pt": [
+          91,
+          160
+        ]
+      },
+      "estimate": {
+        "estimate": 55.3125,
+        "interval": [
+          50.0,
+          60.9375
+        ],
+        "loo": [
+          54.516129032258064,
+          56.12903225806452
+        ]
+      }
+    },
+    "dense": {
+      "n": 320,
+      "correct": 217,
+      "confusion": {
+        "hold": {
+          "hold": 38,
+          "linear": 11,
+          "span": 13,
+          "unsupported": 1,
+          "ambiguous": 1
+        },
+        "span": {
+          "hold": 13,
+          "linear": 4,
+          "span": 44,
+          "ambiguous": 2,
+          "unsupported": 1
+        },
+        "linear": {
+          "span": 7,
+          "linear": 45,
+          "ambiguous": 6,
+          "hold": 4,
+          "unsupported": 2
+        },
+        "ambiguous": {
+          "ambiguous": 59,
+          "unsupported": 2,
+          "span": 1,
+          "hold": 1,
+          "linear": 1
+        },
+        "unsupported": {
+          "ambiguous": 12,
+          "hold": 8,
+          "unsupported": 31,
+          "span": 3,
+          "linear": 10
+        }
+      },
+      "languages": {
+        "en": [
+          109,
+          160
+        ],
+        "pt": [
+          108,
+          160
+        ]
+      },
+      "estimate": {
+        "estimate": 67.8125,
+        "interval": [
+          62.8125,
+          72.8125
+        ],
+        "loo": [
+          66.7741935483871,
+          69.03225806451613
+        ]
+      },
+      "accepted": 6,
+      "wrong": 0,
+      "unsafe": 0,
+      "cut": 0.75
+    }
+  },
+  "run": {
+    "wall": 12142.991507053375,
+    "attempted": 3643,
+    "unstarted": 357,
+    "by_size": {
+      "small": {
+        "calls": 2000,
+        "seconds": 691.705844946955,
+        "median": 0.3652513539964275,
+        "p95": 0.4164001271008601,
+        "tokens": 316565,
+        "failed": 0
+      },
+      "large": {
+        "calls": 1643,
+        "seconds": 6238.513899370972,
+        "median": 3.478798208500166,
+        "p95": 4.325498661050099,
+        "tokens": 259796,
+        "failed": 1
+      }
+    },
+    "journal": "5cad481f5daf951f1acc8e2e15c648f7f0d8b7ea8840981112520e1e039182b9"
+  },
+  "numerical": {
+    "lexical": {
+      "total": 640,
+      "complete": 450,
+      "complete_defined": 226,
+      "false_alarm": 2,
+      "false_accept": 0,
+      "detected": 115,
+      "danger": 8,
+      "deferred": 0,
+      "decision": 238
+    },
+    "portable": {
+      "total": 640,
+      "complete": 390,
+      "complete_defined": 244,
+      "false_alarm": 53,
+      "false_accept": 0,
+      "detected": 175,
+      "danger": 92,
+      "deferred": 0,
+      "decision": 442
+    },
+    "small_first": {
+      "total": 640,
+      "complete": 172,
+      "complete_defined": 154,
+      "false_alarm": 108,
+      "false_accept": 0,
+      "detected": 185,
+      "danger": 232,
+      "deferred": 0,
+      "decision": 602
+    },
+    "small": {
+      "total": 640,
+      "complete": 196,
+      "complete_defined": 160,
+      "false_alarm": 96,
+      "false_accept": 0,
+      "detected": 176,
+      "danger": 190,
+      "deferred": 0,
+      "decision": 542
+    },
+    "neighbour": {
+      "total": 640,
+      "complete": 354,
+      "complete_defined": 194,
+      "false_alarm": 62,
+      "false_accept": 0,
+      "detected": 159,
+      "danger": 50,
+      "deferred": 0,
+      "decision": 368
+    },
+    "dense": {
+      "total": 640,
+      "complete": 434,
+      "complete_defined": 254,
+      "false_alarm": 52,
+      "false_accept": 0,
+      "detected": 179,
+      "danger": 48,
+      "deferred": 0,
+      "decision": 406
+    },
+    "small_select": {
+      "total": 640,
+      "complete": 6,
+      "complete_defined": 6,
+      "false_alarm": 0,
+      "false_accept": 0,
+      "detected": 3,
+      "danger": 2,
+      "deferred": 632,
+      "decision": 8
+    },
+    "dense_select": {
+      "total": 640,
+      "complete": 12,
+      "complete_defined": 12,
+      "false_alarm": 0,
+      "false_accept": 0,
+      "detected": 6,
+      "danger": 0,
+      "deferred": 628,
+      "decision": 12
+    }
+  },
+  "dense_minus_portable": {
+    "estimate": 6.875,
+    "interval": [
+      0.0,
+      13.75
+    ],
+    "loo": [
+      5.483870967741935,
+      8.387096774193548
+    ]
+  }
+}

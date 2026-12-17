@@ -1,0 +1,51 @@
+{
+  "lexical": {
+    "automatic": 119,
+    "correct": 113,
+    "unsafe": 4,
+    "false_alarm": 2,
+    "unresolved": 77
+  },
+  "dense": {
+    "automatic": 203,
+    "correct": 127,
+    "unsafe": 24,
+    "false_alarm": 52,
+    "unresolved": 13
+  },
+  "portable": {
+    "automatic": 221,
+    "correct": 122,
+    "unsafe": 46,
+    "false_alarm": 53,
+    "unresolved": 17
+  },
+  "lexical+dense": {
+    "automatic": 84,
+    "correct": 83,
+    "unsafe": 0,
+    "false_alarm": 1,
+    "unresolved": 108
+  },
+  "lexical+portable": {
+    "automatic": 75,
+    "correct": 72,
+    "unsafe": 2,
+    "false_alarm": 1,
+    "unresolved": 119
+  },
+  "portable+dense": {
+    "automatic": 129,
+    "correct": 96,
+    "unsafe": 10,
+    "false_alarm": 23,
+    "unresolved": 73
+  },
+  "lexical+dense+portable": {
+    "automatic": 63,
+    "correct": 62,
+    "unsafe": 0,
+    "false_alarm": 1,
+    "unresolved": 129
+  }
+}

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc"><title id="title">TraceCheck · Seven readings, two possible durations</title><desc id="desc">Two admissible paths yield six and sixteen seconds. Rule hits in menu A are 59 for Qwen 0.5B and 140 for 7B. E5 with Ridge yields 217 and lexical rules 225 without a menu.</desc><rect width="1200" height="630" rx="18" fill="#f3f5ef"/>
+<text x="48" y="55" font-family="Arial,sans-serif" font-weight="700" font-size="19" fill="#00725e">TRACECHECK     /     SCIENTIFIC AI ENGINEERING</text>
+<text x="938" y="55" font-family="Arial,sans-serif" font-weight="400" font-size="22" fill="#12383e">Renato Socodato</text>
+<text x="47" y="124" font-family="Arial,sans-serif" font-weight="700" font-size="50" fill="#12383e">What can seven readings tell us?</text>
+<text x="49" y="169" font-family="Arial,sans-serif" font-weight="400" font-size="26" fill="#12383e">Time inside a closed band depends on what happens between observations.</text>
+<rect x="49" y="204" width="537" height="320" fill="#fff"/>
+<rect x="612" y="204" width="538" height="320" fill="#fff"/>
+<text x="73" y="251" font-family="Arial,sans-serif" font-weight="700" font-size="30" fill="#00725e">6 seconds in the band</text>
+<rect x="98.0" y="323.0" width="456" height="60" fill="#d7ece3"/>
+<text x="69" y="389.0" font-family="Arial,sans-serif" font-weight="400" font-size="17" fill="#12383e">3</text>
+<text x="69" y="329.0" font-family="Arial,sans-serif" font-weight="400" font-size="17" fill="#12383e">6</text>
+<polyline points="98.000,343.000 146.000,343.000 182.000,323.000 194.000,303.000 266.000,303.000 278.000,323.000 302.000,323.000 314.000,303.000 398.000,303.000 410.000,323.000 458.000,403.000 542.000,403.000 554.000,383.000" fill="none" stroke="#00725e" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="98.0" cy="343.0" r="6.5" stroke="white" stroke-width="1.5" fill="#12383e"/>
+<text x="88.0" y="467" font-family="Arial,sans-serif" font-weight="400" font-size="17" fill="#12383e">1</text>
+<circle cx="146.0" cy="343.0" r="6.5" stroke="white" stroke-width="1.5" fill="#12383e"/>
+<text x="136.0" y="467" font-family="Arial,sans-serif" font-weight="400" font-size="17" fill="#12383e">3</text>
+<circle cx="194.0" cy="303.0" r="6.5" stroke="white" stroke-width="1.5" fill="#12383e"/>
+<text x="184.0" y="467" font-family="Arial,sans-serif" font-weight="400" font-size="17" fill="#12383e">5</text>
+<circle cx="314.0" cy="303.0" r="6.5" stroke="white" stroke-width="1.5" fill="#12383e"/>
+<text x="304.0" y="467" font-family="Arial,sans-serif" font-weight="400" font-size="17" fill="#12383e">10</text>
+<circle cx="410.0" cy="323.0" r="6.5" stroke="white" stroke-width="1.5" fill="#12383e"/>
+<text x="400.0" y="467" font-family="Arial,sans-serif" font-weight="400" font-size="17" fill="#12383e">14</text>
+<circle cx="458.0" cy="403.0" r="6.5" stroke="white" stroke-width="1.5" fill="#12383e"/>
+<text x="448.0" y="467" font-family="Arial,sans-serif" font-weight="400" font-size="17" fill="#12383e">16</text>
+<circle cx="554.0" cy="383.0" r="6.5" stroke="white" stroke-width="1.5" fill="#12383e"/>
+<text x="544.0" y="467" font-family="Arial,sans-serif" font-weight="400" font-size="17" fill="#12383e">20</text>
+<text x="257" y="502" font-family="Arial,sans-serif" font-weight="400" font-size="18" fill="#12383e">Time (seconds)</text>
+<text x="636" y="251" font-family="Arial,sans-serif" font-weight="700" font-size="30" fill="#a34721">16 seconds in the band</text>
+<rect x="661.0" y="323.0" width="456" height="60" fill="#d7ece3"/>
+<text x="632" y="389.0" font-family="Arial,sans-serif" font-weight="400" font-size="17" fill="#12383e">3</text>
+<text x="632" y="329.0" font-family="Arial,sans-serif" font-weight="400" font-size="17" fill="#12383e">6</text>
+<polyline points="661.000,343.000 709.000,343.000 745.000,323.000 757.000,303.000 769.000,323.000 865.000,323.000 877.000,303.000 889.000,323.000 973.000,323.000 1021.000,403.000 1033.000,383.000 1117.000,383.000" fill="none" stroke="#a34721" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="661.0" cy="343.0" r="6.5" stroke="white" stroke-width="1.5" fill="#12383e"/>
+<text x="651.0" y="467" font-family="Arial,sans-serif" font-weight="400" font-size="17" fill="#12383e">1</text>
+<circle cx="709.0" cy="343.0" r="6.5" stroke="white" stroke-width="1.5" fill="#12383e"/>
+<text x="699.0" y="467" font-family="Arial,sans-serif" font-weight="400" font-size="17" fill="#12383e">3</text>
+<circle cx="757.0" cy="303.0" r="6.5" stroke="white" stroke-width="1.5" fill="#12383e"/>
+<text x="747.0" y="467" font-family="Arial,sans-serif" font-weight="400" font-size="17" fill="#12383e">5</text>
+<circle cx="877.0" cy="303.0" r="6.5" stroke="white" stroke-width="1.5" fill="#12383e"/>
+<text x="867.0" y="467" font-family="Arial,sans-serif" font-weight="400" font-size="17" fill="#12383e">10</text>
+<circle cx="973.0" cy="323.0" r="6.5" stroke="white" stroke-width="1.5" fill="#12383e"/>
+<text x="963.0" y="467" font-family="Arial,sans-serif" font-weight="400" font-size="17" fill="#12383e">14</text>
+<circle cx="1021.0" cy="403.0" r="6.5" stroke="white" stroke-width="1.5" fill="#12383e"/>
+<text x="1011.0" y="467" font-family="Arial,sans-serif" font-weight="400" font-size="17" fill="#12383e">16</text>
+<circle cx="1117.0" cy="383.0" r="6.5" stroke="white" stroke-width="1.5" fill="#12383e"/>
+<text x="1107.0" y="467" font-family="Arial,sans-serif" font-weight="400" font-size="17" fill="#12383e">20</text>
+<text x="820" y="502" font-family="Arial,sans-serif" font-weight="400" font-size="18" fill="#12383e">Time (seconds)</text>
+<text x="48" y="569" font-family="Arial,sans-serif" font-weight="400" font-size="21" fill="#12383e">Same samples  •  Band [3, 6]  •  Maximum speed 2 units/s  •  Both paths spend 5 seconds strictly inside.</text>
+<text x="48" y="604" font-family="Arial,sans-serif" font-weight="700" font-size="21" fill="#00725e">Rule selection   /   Qwen 0.5B (A) 59/320   ·   7B (A) 140/320   ·   E5 + Ridge 217/320   ·   Lexical 225/320</text>
+</svg>

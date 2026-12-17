@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite the software version used. Cite the source data separately when using the public tracks."
+title: "TraceCheck: Verifying AI decisions about time in a signal band"
+type: software
+authors:
+  - family-names: Socodato
+    given-names: Renato
+version: "0.3.0"
+license: Apache-2.0
+keywords:
+  - scientific AI
+  - mathematical modeling
+  - signal analysis
+  - partial identification
+  - agent evaluation
+abstract: "TraceCheck separates interpretation, exact calculation and trajectory reconstruction in sampled signals. It includes matched bilingual Qwen2.5 0.5B and 7B evaluations, multilingual E5 with ridge regression, a sampling proof, counterexample paths, two scalar transfer problems and offline replay."

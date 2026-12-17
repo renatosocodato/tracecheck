@@ -1,0 +1,33 @@
+{
+  "instruction": "Time a sequence of valid displays only up to the timestamp of its final valid display, beginning at its first.",
+  "trace": {
+    "time": [
+      0,
+      1,
+      5,
+      6,
+      12,
+      14,
+      17
+    ],
+    "signal": [
+      16,
+      19,
+      20,
+      24,
+      18,
+      27,
+      19
+    ],
+    "band": [
+      18,
+      21
+    ],
+    "unit": "s"
+  },
+  "method": "span",
+  "claim": {
+    "unit": "s",
+    "value": 7
+  }
+}

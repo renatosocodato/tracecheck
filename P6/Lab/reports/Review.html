@@ -1,0 +1,136 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>TraceCheck · Local review</title>
+<style>body{margin:6vw auto;max-width:880px;padding:20px;color:#153b43;font:17px/1.5 system-ui}small,h2{color:#00695c}blockquote{font:24px/1.35 Georgia;border-left:3px solid #00695c;padding-left:17px;margin-left:0}table{border-collapse:collapse;width:100%}td,th{text-align:left;border-bottom:1px solid #ccc;padding:9px;overflow-wrap:anywhere}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px}strong{color:#9e451d}</style>
+<small>RENATO SOCODATO · TRACECHECK LAB</small>
+<h1>Review of a duration claim</h1><blockquote>Time a sequence of valid displays only up to the timestamp of its final valid display, beginning at its first.</blockquote>
+<p><strong>Check the measurement convention before relying on this result.</strong></p>
+<p>The input specifies span. Under that choice the claim of 7 ± 0 s receives the verdict <b>contradicted</b>.</p>
+<h2>Numerical evidence</h2><table><tr><th>Rule</th><th>Duration</th><th>Verdict</th><th>Intervals</th></tr><tr><th>hold</th><td>7 s</td><td>supported</td><td>1 to 5, 5 to 6, 12 to 14</td></tr><tr><th>span</th><td>4 s</td><td>contradicted</td><td>1 to 5</td></tr><tr><th>linear</th><td>9 s</td><td>contradicted</td><td>2/3 to 1, 1 to 5, 5 to 21/4, 9 to 12, 12 to 38/3, 65/4 to 17</td></tr></table>
+<h2>Advisory readings</h2><ul><li>rules · hold</li><li>portable · hold</li><li>E5 · hold</li></ul><p>Closest calibration example within the E5 choice</p><blockquote>Não use a leitura de fecho para validar o intervalo. Só a leitura de abertura decide.</blockquote>
+<p>The certificate is conditional on the explicit input method. Agreement does not validate its meaning.</p><details><summary>Reproducible certificate</summary><pre>{
+  &quot;record&quot;: {
+    &quot;instruction&quot;: &quot;Time a sequence of valid displays only up to the timestamp of its final valid display, beginning at its first.&quot;,
+    &quot;trace&quot;: {
+      &quot;time&quot;: [
+        0,
+        1,
+        5,
+        6,
+        12,
+        14,
+        17
+      ],
+      &quot;signal&quot;: [
+        16,
+        19,
+        20,
+        24,
+        18,
+        27,
+        19
+      ],
+      &quot;band&quot;: [
+        18,
+        21
+      ],
+      &quot;unit&quot;: &quot;s&quot;
+    },
+    &quot;method&quot;: &quot;span&quot;,
+    &quot;claim&quot;: {
+      &quot;unit&quot;: &quot;s&quot;,
+      &quot;value&quot;: 7
+    }
+  },
+  &quot;result&quot;: {
+    &quot;version&quot;: &quot;0.2.0&quot;,
+    &quot;record_sha256&quot;: &quot;b556b8c6d387cae6e130179787d9aa929ec7c232616af80e9d5fd4060cd123f8&quot;,
+    &quot;method&quot;: &quot;span&quot;,
+    &quot;verdict&quot;: &quot;contradicted&quot;,
+    &quot;unit&quot;: &quot;s&quot;,
+    &quot;value&quot;: &quot;7&quot;,
+    &quot;tolerance&quot;: &quot;0&quot;,
+    &quot;amplitude_error&quot;: &quot;0&quot;,
+    &quot;alternatives&quot;: {
+      &quot;hold&quot;: {
+        &quot;duration&quot;: &quot;7&quot;,
+        &quot;envelope&quot;: [
+          &quot;7&quot;,
+          &quot;7&quot;
+        ],
+        &quot;evidence&quot;: [
+          [
+            1,
+            &quot;1&quot;,
+            &quot;5&quot;
+          ],
+          [
+            2,
+            &quot;5&quot;,
+            &quot;6&quot;
+          ],
+          [
+            4,
+            &quot;12&quot;,
+            &quot;14&quot;
+          ]
+        ],
+        &quot;verdict&quot;: &quot;supported&quot;
+      },
+      &quot;span&quot;: {
+        &quot;duration&quot;: &quot;4&quot;,
+        &quot;envelope&quot;: [
+          &quot;4&quot;,
+          &quot;4&quot;
+        ],
+        &quot;evidence&quot;: [
+          [
+            1,
+            &quot;1&quot;,
+            &quot;5&quot;
+          ]
+        ],
+        &quot;verdict&quot;: &quot;contradicted&quot;
+      },
+      &quot;linear&quot;: {
+        &quot;duration&quot;: &quot;9&quot;,
+        &quot;envelope&quot;: [
+          &quot;9&quot;,
+          &quot;9&quot;
+        ],
+        &quot;evidence&quot;: [
+          [
+            0,
+            &quot;2/3&quot;,
+            &quot;1&quot;
+          ],
+          [
+            1,
+            &quot;1&quot;,
+            &quot;5&quot;
+          ],
+          [
+            2,
+            &quot;5&quot;,
+            &quot;21/4&quot;
+          ],
+          [
+            3,
+            &quot;9&quot;,
+            &quot;12&quot;
+          ],
+          [
+            4,
+            &quot;12&quot;,
+            &quot;38/3&quot;
+          ],
+          [
+            5,
+            &quot;65/4&quot;,
+            &quot;17&quot;
+          ]
+        ],
+        &quot;verdict&quot;: &quot;contradicted&quot;
+      }
+    }
+  },
+  &quot;sha256&quot;: &quot;a50bc9d5164c2a97fe84806b16ce42ddaf8f68e05f793fe2e1e822083ad88329&quot;
+}</pre></details></html>

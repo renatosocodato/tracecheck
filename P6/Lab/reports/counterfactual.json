@@ -1,0 +1,43 @@
+{
+  "dense": {
+    "eligible": 384,
+    "same_value": 0,
+    "contradicted": 306,
+    "supported": 52,
+    "no_decision": 26
+  },
+  "dense_select": {
+    "eligible": 384,
+    "same_value": 0,
+    "no_decision": 372,
+    "contradicted": 12
+  },
+  "lexical": {
+    "eligible": 384,
+    "same_value": 0,
+    "no_decision": 154,
+    "contradicted": 228,
+    "supported": 2
+  },
+  "neighbour": {
+    "eligible": 384,
+    "same_value": 0,
+    "contradicted": 256,
+    "supported": 62,
+    "no_decision": 66
+  },
+  "portable": {
+    "eligible": 384,
+    "same_value": 0,
+    "contradicted": 297,
+    "supported": 53,
+    "no_decision": 34
+  },
+  "small": {
+    "eligible": 384,
+    "same_value": 0,
+    "no_decision": 32,
+    "supported": 96,
+    "contradicted": 256
+  }
+}

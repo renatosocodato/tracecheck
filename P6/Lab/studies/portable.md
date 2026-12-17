@@ -1,0 +1,5 @@
+# Additional deployment comparison
+
+Added during data collection before reading model outputs. This is a separate supervised comparison. The portable router fits a kernel ridge model to only the 80 human-readable instruction labels from the eight calibration families. The two Qwen models never see labeled demonstrations. The test corpus is synthetic and known to its author, so the comparison is descriptive and is not an external benchmark.
+
+Use Unicode accent folding, words, character 3–5 grams inside words, consecutive bigrams, sublinear count, smoothed IDF, relative weights 2/1/1.4, unit L2 normalization and fixed ridge penalty 0.3. Zero overlap gives no suggestion. Report top-one accuracy and confusion on the same held-out families. A top-two difference in linear scores is not a probability. The browser never uses this recommendation to authorize a numerical decision. The model's text weights are stored locally. Report the exact effects of deleting each word in turn on the leading class score as an exploratory explanation. Do not equate this with the reasons for any LLM answer.

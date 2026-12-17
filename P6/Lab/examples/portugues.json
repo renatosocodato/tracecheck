@@ -1,0 +1,1 @@
+{"instruction":"Use interpolação linear entre medições sucessivas e calcule a permanência na faixa.","method":"linear","trace":{"time":[0,12],"signal":[-2,4],"band":[0,2],"unit":"s"},"claim":{"value":4,"unit":"s"}}

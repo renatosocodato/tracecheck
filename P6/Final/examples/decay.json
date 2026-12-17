@@ -1,0 +1,16 @@
+{
+  "task": "decay",
+  "initial": 100,
+  "rates": [
+    0.1,
+    0.5
+  ],
+  "observations": [
+    [
+      2,
+      50,
+      10
+    ]
+  ],
+  "at": 4
+}

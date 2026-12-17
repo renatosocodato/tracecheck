@@ -1,0 +1,54 @@
+{
+  "A": {
+    "observed": 31,
+    "fixed_letter": [
+      40,
+      40,
+      40,
+      40,
+      40,
+      40,
+      40,
+      40
+    ],
+    "expected_uniform": 40,
+    "family_shuffle_mean": 33.9781,
+    "range95": [
+      26.0,
+      42.0
+    ],
+    "excess_over_fixed": -9,
+    "fraction_at_least": 0.7955
+  },
+  "B": {
+    "observed": 36,
+    "fixed_letter": [
+      40,
+      40,
+      40,
+      40,
+      40,
+      40,
+      40,
+      40
+    ],
+    "expected_uniform": 40,
+    "family_shuffle_mean": 35.5756,
+    "range95": [
+      29.0,
+      43.0
+    ],
+    "excess_over_fixed": -4,
+    "fraction_at_least": 0.4989
+  },
+  "change": {
+    "lexical_exact": 9,
+    "A_mode": 0,
+    "B_mode": 1
+  },
+  "retain": {
+    "lexical_exact": 12,
+    "A_mode": 1,
+    "B_mode": 0
+  }
+}

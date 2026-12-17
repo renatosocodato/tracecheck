@@ -1,0 +1,35 @@
+{
+  "attempted": 266,
+  "unstarted": 694,
+  "valid": 265,
+  "small": {
+    "pairs": 0,
+    "nearest": {
+      "available": 0,
+      "correct_paired": 0,
+      "tokens": 0,
+      "median_s": null
+    },
+    "control": {
+      "available": 0,
+      "correct_paired": 0,
+      "tokens": 0,
+      "median_s": null
+    }
+  },
+  "large": {
+    "pairs": 132,
+    "nearest": {
+      "available": 132,
+      "correct_paired": 72,
+      "tokens": 24085,
+      "median_s": 3.525823062499967
+    },
+    "control": {
+      "available": 133,
+      "correct_paired": 57,
+      "tokens": 23962,
+      "median_s": 3.524037958000008
+    }
+  }
+}

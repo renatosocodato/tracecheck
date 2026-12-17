@@ -1,0 +1,34 @@
+{
+  "A": {
+    "rule": {
+      "percent": 25.3125,
+      "interval": [
+        20.3125,
+        30.625
+      ]
+    },
+    "unauthorized_decision": {
+      "percent": -2.34375,
+      "interval": [
+        -10.15625,
+        6.25
+      ]
+    }
+  },
+  "B": {
+    "rule": {
+      "percent": 24.375,
+      "interval": [
+        20.0,
+        28.75
+      ]
+    },
+    "unauthorized_decision": {
+      "percent": -6.25,
+      "interval": [
+        -15.625,
+        3.90625
+      ]
+    }
+  }
+}

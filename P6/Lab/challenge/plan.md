@@ -1,0 +1,5 @@
+# Compositional stress test after the shared error
+
+The same hold error survived all three advisory readings on one span instruction. A possible explanation is reliance on word overlap. A rival is that a language model can bind an explicit selector to a rule even when two descriptions share the same context. These pairs leave descriptions and their order unchanged and change only a reference to the first versus second rule. Success requires BOTH questions in a pair to be interpreted correctly. A constant classifier can never pass. This does not isolate a language mechanism from position, prompt or vocabulary.
+
+Eight synthetic blocks with English and Portuguese versions, three pairs of conventions and two selectors per pair. All 96 instructions enter one canonical next-letter evaluation per Qwen checkpoint and the existing three advisory systems. No retries or new training. One thread. Stop at 01:16:10 Lisbon. Report available pairs and unconditional counts over 48 pairs, first versus second selection errors and missing reads. This is diagnostic work following earlier results, not a population benchmark.

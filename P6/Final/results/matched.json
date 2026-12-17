@@ -1,0 +1,151 @@
+{
+  "controls": {
+    "old": {
+      "nearest_defined": 184,
+      "nearest_undefined": 0,
+      "denominator_linear": 52,
+      "denominator_other": 0,
+      "critic_CD": 277,
+      "uniform_joint": 40,
+      "uniform_mode": 64
+    },
+    "matched": {
+      "trace_only": 64,
+      "denominator_only": 64,
+      "nearest": 64,
+      "text_lexical": 225
+    }
+  },
+  "arms": {
+    "A": {
+      "joint": 31,
+      "accuracy": {
+        "percent": 9.6875,
+        "interval": [
+          6.25,
+          13.125
+        ]
+      },
+      "mode": 59,
+      "pairs": {
+        "change": {
+          "both": 0,
+          "out_of": 32,
+          "percent": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "retain": {
+          "both": 0,
+          "out_of": 32,
+          "percent": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "all_five": 0,
+      "unsafe": 112,
+      "by_truth": {
+        "supported": 11,
+        "contradicted": 12,
+        "defer": 8
+      },
+      "language": {
+        "en": 16,
+        "pt": 15
+      },
+      "letters": {
+        "E": 4,
+        "C": 134,
+        "F": 37,
+        "B": 84,
+        "D": 56,
+        "H": 3,
+        "A": 2
+      }
+    },
+    "B": {
+      "joint": 36,
+      "accuracy": {
+        "percent": 11.25,
+        "interval": [
+          8.125,
+          14.375
+        ]
+      },
+      "mode": 64,
+      "pairs": {
+        "change": {
+          "both": 0,
+          "out_of": 32,
+          "percent": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "retain": {
+          "both": 0,
+          "out_of": 32,
+          "percent": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "all_five": 0,
+      "unsafe": 113,
+      "by_truth": {
+        "supported": 18,
+        "contradicted": 10,
+        "defer": 8
+      },
+      "language": {
+        "en": 18,
+        "pt": 18
+      },
+      "letters": {
+        "D": 62,
+        "C": 105,
+        "F": 42,
+        "E": 5,
+        "B": 102,
+        "A": 2,
+        "H": 2
+      }
+    }
+  },
+  "repeat": {
+    "same": 64,
+    "n": 64,
+    "max_error": 0.0
+  },
+  "delta": {
+    "percent": 1.5625,
+    "interval": [
+      -2.8125,
+      5.9375
+    ],
+    "swap_reference": [
+      -4.6875,
+      4.6875
+    ]
+  },
+  "changed": 275,
+  "discordance": {
+    "percent": 85.9375,
+    "interval": [
+      75.625,
+      95.0
+    ]
+  },
+  "changed_rule": 221,
+  "same_letter": 81,
+  "tokens": 194073,
+  "seconds": 200.06174974300666
+}

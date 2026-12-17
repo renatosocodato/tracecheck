@@ -1,0 +1,60 @@
+{
+  "exact": {
+    "lexical": 225,
+    "first": 59,
+    "placebo": 58,
+    "critic": 60
+  },
+  "deltas": {
+    "placebo_exact-placebo": {
+      "estimate": 7.8125,
+      "interval": [
+        5.0,
+        10.625
+      ],
+      "loo": [
+        7.419354838709677,
+        8.064516129032258
+      ]
+    },
+    "critic_exact-placebo_exact": {
+      "estimate": 0.625,
+      "interval": [
+        -2.1875,
+        3.4375
+      ],
+      "loo": [
+        -0.3225806451612903,
+        0.967741935483871
+      ]
+    },
+    "critic_exact-first_exact": {
+      "estimate": 0.3125,
+      "interval": [
+        -4.0625,
+        4.6875
+      ],
+      "loo": [
+        -0.6451612903225806,
+        1.2903225806451613
+      ]
+    },
+    "lexical_exact-critic_exact": {
+      "estimate": 51.5625,
+      "interval": [
+        45.625,
+        57.5
+      ],
+      "loo": [
+        50.645161290322584,
+        52.903225806451616
+      ]
+    }
+  },
+  "unqueried": {
+    "n": 38,
+    "correct": 7,
+    "unsafe": 19
+  },
+  "random_expected": 289.125
+}

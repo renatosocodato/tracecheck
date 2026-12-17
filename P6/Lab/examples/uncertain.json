@@ -1,0 +1,1 @@
+{"trace":{"time":[0,1,2],"signal":["0.95","1.01","1.10"],"unit":"s","band":[1,2]},"method":"hold","claim":{"value":1,"unit":"s"},"amplitude_error":"0.05"}

@@ -1,0 +1,52 @@
+{
+  "portable": {
+    "available": 48,
+    "both": 0,
+    "changed": 0,
+    "first_errors": 32,
+    "second_errors": 31,
+    "missing": 0,
+    "direct": 0,
+    "exclusion": 0
+  },
+  "lexical": {
+    "available": 48,
+    "both": 0,
+    "changed": 0,
+    "first_errors": 34,
+    "second_errors": 34,
+    "missing": 0,
+    "direct": 0,
+    "exclusion": 0
+  },
+  "dense": {
+    "available": 48,
+    "both": 0,
+    "changed": 4,
+    "first_errors": 26,
+    "second_errors": 29,
+    "missing": 0,
+    "direct": 0,
+    "exclusion": 0
+  },
+  "small": {
+    "available": 48,
+    "both": 5,
+    "changed": 24,
+    "first_errors": 30,
+    "second_errors": 30,
+    "missing": 0,
+    "direct": 4,
+    "exclusion": 1
+  },
+  "large": {
+    "available": 48,
+    "both": 16,
+    "changed": 31,
+    "first_errors": 20,
+    "second_errors": 18,
+    "missing": 0,
+    "direct": 13,
+    "exclusion": 3
+  }
+}
