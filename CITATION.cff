@@ -14,3 +14,6 @@ keywords:
   - partial identification
   - agent evaluation
 abstract: "TraceCheck separates interpretation, exact calculation and trajectory reconstruction in sampled signals. It includes paired counterfactual duration claims, matched bilingual Qwen2.5 0.5B and 7B evaluations, multilingual E5 with ridge regression, a sampling proof, counterexample paths, two scalar transfer problems and offline replay."
+doi: "10.5281/zenodo.25452914"
+repository-code: "https://github.com/renatosocodato/tracecheck"
+date-released: "2026-12-20"
