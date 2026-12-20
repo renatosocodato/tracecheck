@@ -1,4 +1,4 @@
-"""Reproduce the two generations of evidence in an isolated temporary copy."""
+"""Reproduce all generations of evidence in an isolated temporary copy."""
 from pathlib import Path
 import hashlib, json, os, shutil, subprocess, sys, tempfile
 if not __debug__:sys.exit('Run without -O')
@@ -47,3 +47,6 @@ with tempfile.TemporaryDirectory() as tmp:
     assert sum(r['correct']['verified'] for r in rows)==60
     assert (282+38*60/320)==load(final/'results/controls.json')['random_expected']
     print('Both exhibits, fourteen result files and the clarification breakdown reproduced.')
+    pairs=Path(tmp)/'pairs'
+    run(pairs,'-m','pytest','-q','test_pairs.py')
+    run(pairs,'view.py')

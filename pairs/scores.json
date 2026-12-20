@@ -1,0 +1,1597 @@
+{
+  "deltas": {
+    "e5 minus lexical": [
+      -1.042,
+      -16.667,
+      15.625,
+      -5.556,
+      2.222
+    ],
+    "largeA minus smallA": [
+      1.042,
+      0.0,
+      3.125,
+      0.0,
+      1.111
+    ],
+    "largeB minus largeA": [
+      -1.042,
+      -3.125,
+      0.0,
+      -1.111,
+      0.0
+    ],
+    "smallB minus smallA": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "methods": {
+    "e5": {
+      "accept_false": 11,
+      "accept_true": 72,
+      "by_language": {
+        "en": [
+          32,
+          48
+        ],
+        "pt": [
+          31,
+          48
+        ]
+      },
+      "by_rule": {
+        "hold": [
+          14,
+          32
+        ],
+        "linear": [
+          23,
+          32
+        ],
+        "span": [
+          26,
+          32
+        ]
+      },
+      "by_single": {
+        "hold": [
+          17,
+          30
+        ],
+        "linear": [
+          18,
+          30
+        ],
+        "span": [
+          28,
+          36
+        ]
+      },
+      "defers": 26,
+      "family": [
+        4,
+        6,
+        3,
+        4,
+        6,
+        6,
+        3,
+        2,
+        5,
+        4,
+        4,
+        2,
+        4,
+        4,
+        2,
+        4
+      ],
+      "joint": 126,
+      "modes": 126,
+      "pairs": 63,
+      "pct_ci_loo": [
+        65.625,
+        55.208,
+        76.042,
+        63.333,
+        67.778
+      ],
+      "rule_switch": {
+        "change": 50,
+        "no_no": 14,
+        "yes_yes": 14
+      },
+      "triples": 7
+    },
+    "fixed_A": {
+      "accept_false": 36,
+      "accept_true": 36,
+      "by_language": {
+        "en": [
+          0,
+          48
+        ],
+        "pt": [
+          0,
+          48
+        ]
+      },
+      "by_rule": {
+        "hold": [
+          0,
+          32
+        ],
+        "linear": [
+          0,
+          32
+        ],
+        "span": [
+          0,
+          32
+        ]
+      },
+      "by_single": {
+        "hold": [
+          0,
+          30
+        ],
+        "linear": [
+          0,
+          30
+        ],
+        "span": [
+          0,
+          36
+        ]
+      },
+      "defers": 48,
+      "family": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint": 24,
+      "modes": 48,
+      "pairs": 0,
+      "pct_ci_loo": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rule_switch": {
+        "change": 0,
+        "no_no": 0,
+        "yes_yes": 0
+      },
+      "triples": 0
+    },
+    "fixed_hold": {
+      "accept_false": 42,
+      "accept_true": 54,
+      "by_language": {
+        "en": [
+          16,
+          48
+        ],
+        "pt": [
+          16,
+          48
+        ]
+      },
+      "by_rule": {
+        "hold": [
+          32,
+          32
+        ],
+        "linear": [
+          0,
+          32
+        ],
+        "span": [
+          0,
+          32
+        ]
+      },
+      "by_single": {
+        "hold": [
+          10,
+          30
+        ],
+        "linear": [
+          10,
+          30
+        ],
+        "span": [
+          12,
+          36
+        ]
+      },
+      "defers": 0,
+      "family": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "joint": 64,
+      "modes": 64,
+      "pairs": 32,
+      "pct_ci_loo": [
+        33.333,
+        33.333,
+        33.333,
+        33.333,
+        33.333
+      ],
+      "rule_switch": {
+        "change": 0,
+        "no_no": 0,
+        "yes_yes": 0
+      },
+      "triples": 0
+    },
+    "largeA": {
+      "accept_false": 76,
+      "accept_true": 75,
+      "by_language": {
+        "en": [
+          1,
+          48
+        ],
+        "pt": [
+          0,
+          48
+        ]
+      },
+      "by_rule": {
+        "hold": [
+          0,
+          32
+        ],
+        "linear": [
+          0,
+          32
+        ],
+        "span": [
+          1,
+          32
+        ]
+      },
+      "by_single": {
+        "hold": [
+          0,
+          30
+        ],
+        "linear": [
+          0,
+          30
+        ],
+        "span": [
+          1,
+          36
+        ]
+      },
+      "defers": 0,
+      "family": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "joint": 71,
+      "modes": 142,
+      "pairs": 1,
+      "pct_ci_loo": [
+        1.042,
+        0.0,
+        3.125,
+        0.0,
+        1.111
+      ],
+      "rule_switch": {
+        "change": 4,
+        "no_no": 0,
+        "yes_yes": 14
+      },
+      "triples": 0
+    },
+    "largeA_exact": {
+      "accept_false": 15,
+      "accept_true": 81,
+      "by_language": {
+        "en": [
+          37,
+          48
+        ],
+        "pt": [
+          34,
+          48
+        ]
+      },
+      "by_rule": {
+        "hold": [
+          25,
+          32
+        ],
+        "linear": [
+          30,
+          32
+        ],
+        "span": [
+          16,
+          32
+        ]
+      },
+      "by_single": {
+        "hold": [
+          24,
+          30
+        ],
+        "linear": [
+          22,
+          30
+        ],
+        "span": [
+          25,
+          36
+        ]
+      },
+      "defers": 0,
+      "family": [
+        5,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        4,
+        4,
+        4,
+        4,
+        6,
+        6,
+        5,
+        5,
+        2
+      ],
+      "joint": 142,
+      "modes": 142,
+      "pairs": 71,
+      "pct_ci_loo": [
+        73.958,
+        66.667,
+        81.25,
+        72.222,
+        76.667
+      ],
+      "rule_switch": {
+        "change": 64,
+        "no_no": 17,
+        "yes_yes": 17
+      },
+      "triples": 10
+    },
+    "largeB": {
+      "accept_false": 83,
+      "accept_true": 82,
+      "by_language": {
+        "en": [
+          0,
+          48
+        ],
+        "pt": [
+          0,
+          48
+        ]
+      },
+      "by_rule": {
+        "hold": [
+          0,
+          32
+        ],
+        "linear": [
+          0,
+          32
+        ],
+        "span": [
+          0,
+          32
+        ]
+      },
+      "by_single": {
+        "hold": [
+          0,
+          30
+        ],
+        "linear": [
+          0,
+          30
+        ],
+        "span": [
+          0,
+          36
+        ]
+      },
+      "defers": 0,
+      "family": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint": 66,
+      "modes": 133,
+      "pairs": 0,
+      "pct_ci_loo": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rule_switch": {
+        "change": 6,
+        "no_no": 0,
+        "yes_yes": 16
+      },
+      "triples": 0
+    },
+    "largeB_exact": {
+      "accept_false": 20,
+      "accept_true": 76,
+      "by_language": {
+        "en": [
+          31,
+          48
+        ],
+        "pt": [
+          35,
+          48
+        ]
+      },
+      "by_rule": {
+        "hold": [
+          24,
+          32
+        ],
+        "linear": [
+          30,
+          32
+        ],
+        "span": [
+          12,
+          32
+        ]
+      },
+      "by_single": {
+        "hold": [
+          22,
+          30
+        ],
+        "linear": [
+          23,
+          30
+        ],
+        "span": [
+          21,
+          36
+        ]
+      },
+      "defers": 0,
+      "family": [
+        3,
+        3,
+        5,
+        2,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        4,
+        5,
+        5,
+        6,
+        4,
+        2
+      ],
+      "joint": 133,
+      "modes": 133,
+      "pairs": 66,
+      "pct_ci_loo": [
+        68.75,
+        59.375,
+        77.083,
+        66.667,
+        71.111
+      ],
+      "rule_switch": {
+        "change": 55,
+        "no_no": 18,
+        "yes_yes": 17
+      },
+      "triples": 9
+    },
+    "lexical": {
+      "accept_false": 0,
+      "accept_true": 65,
+      "by_language": {
+        "en": [
+          32,
+          48
+        ],
+        "pt": [
+          32,
+          48
+        ]
+      },
+      "by_rule": {
+        "hold": [
+          20,
+          32
+        ],
+        "linear": [
+          26,
+          32
+        ],
+        "span": [
+          18,
+          32
+        ]
+      },
+      "by_single": {
+        "hold": [
+          21,
+          30
+        ],
+        "linear": [
+          23,
+          30
+        ],
+        "span": [
+          20,
+          36
+        ]
+      },
+      "defers": 62,
+      "family": [
+        4,
+        4,
+        6,
+        0,
+        6,
+        4,
+        4,
+        4,
+        3,
+        6,
+        2,
+        4,
+        5,
+        5,
+        4,
+        3
+      ],
+      "joint": 128,
+      "modes": 128,
+      "pairs": 64,
+      "pct_ci_loo": [
+        66.667,
+        53.125,
+        78.125,
+        64.444,
+        71.111
+      ],
+      "rule_switch": {
+        "change": 60,
+        "no_no": 12,
+        "yes_yes": 12
+      },
+      "triples": 8
+    },
+    "nearest": {
+      "accept_false": 96,
+      "accept_true": 96,
+      "by_language": {
+        "en": [
+          0,
+          48
+        ],
+        "pt": [
+          0,
+          48
+        ]
+      },
+      "by_rule": {
+        "hold": [
+          0,
+          32
+        ],
+        "linear": [
+          0,
+          32
+        ],
+        "span": [
+          0,
+          32
+        ]
+      },
+      "by_single": {
+        "hold": [
+          0,
+          30
+        ],
+        "linear": [
+          0,
+          30
+        ],
+        "span": [
+          0,
+          36
+        ]
+      },
+      "defers": 0,
+      "family": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint": 64,
+      "modes": 64,
+      "pairs": 0,
+      "pct_ci_loo": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rule_switch": {
+        "change": 0,
+        "no_no": 0,
+        "yes_yes": 0
+      },
+      "triples": 0
+    },
+    "oracle_accept": {
+      "accept_false": 96,
+      "accept_true": 96,
+      "by_language": {
+        "en": [
+          0,
+          48
+        ],
+        "pt": [
+          0,
+          48
+        ]
+      },
+      "by_rule": {
+        "hold": [
+          0,
+          32
+        ],
+        "linear": [
+          0,
+          32
+        ],
+        "span": [
+          0,
+          32
+        ]
+      },
+      "by_single": {
+        "hold": [
+          0,
+          30
+        ],
+        "linear": [
+          0,
+          30
+        ],
+        "span": [
+          0,
+          36
+        ]
+      },
+      "defers": 0,
+      "family": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint": 96,
+      "modes": 192,
+      "pairs": 0,
+      "pct_ci_loo": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rule_switch": {
+        "change": 0,
+        "no_no": 0,
+        "yes_yes": 32
+      },
+      "triples": 0
+    },
+    "oracle_exec_hold": {
+      "accept_false": 42,
+      "accept_true": 54,
+      "by_language": {
+        "en": [
+          27,
+          48
+        ],
+        "pt": [
+          27,
+          48
+        ]
+      },
+      "by_rule": {
+        "hold": [
+          32,
+          32
+        ],
+        "linear": [
+          12,
+          32
+        ],
+        "span": [
+          10,
+          32
+        ]
+      },
+      "by_single": {
+        "hold": [
+          10,
+          30
+        ],
+        "linear": [
+          20,
+          30
+        ],
+        "span": [
+          24,
+          36
+        ]
+      },
+      "defers": 0,
+      "family": [
+        2,
+        4,
+        2,
+        4,
+        4,
+        4,
+        2,
+        4,
+        2,
+        4,
+        4,
+        2,
+        4,
+        4,
+        4,
+        4
+      ],
+      "joint": 108,
+      "modes": 192,
+      "pairs": 54,
+      "pct_ci_loo": [
+        56.25,
+        47.917,
+        62.5,
+        55.556,
+        57.778
+      ],
+      "rule_switch": {
+        "change": 0,
+        "no_no": 22,
+        "yes_yes": 22
+      },
+      "triples": 0
+    },
+    "oracle_exec_linear": {
+      "accept_false": 42,
+      "accept_true": 54,
+      "by_language": {
+        "en": [
+          27,
+          48
+        ],
+        "pt": [
+          27,
+          48
+        ]
+      },
+      "by_rule": {
+        "hold": [
+          12,
+          32
+        ],
+        "linear": [
+          32,
+          32
+        ],
+        "span": [
+          10,
+          32
+        ]
+      },
+      "by_single": {
+        "hold": [
+          20,
+          30
+        ],
+        "linear": [
+          10,
+          30
+        ],
+        "span": [
+          24,
+          36
+        ]
+      },
+      "defers": 0,
+      "family": [
+        4,
+        2,
+        4,
+        4,
+        4,
+        4,
+        4,
+        2,
+        4,
+        2,
+        4,
+        4,
+        4,
+        2,
+        2,
+        4
+      ],
+      "joint": 108,
+      "modes": 192,
+      "pairs": 54,
+      "pct_ci_loo": [
+        56.25,
+        47.917,
+        64.583,
+        55.556,
+        57.778
+      ],
+      "rule_switch": {
+        "change": 0,
+        "no_no": 22,
+        "yes_yes": 22
+      },
+      "triples": 0
+    },
+    "oracle_exec_span": {
+      "accept_false": 44,
+      "accept_true": 52,
+      "by_language": {
+        "en": [
+          26,
+          48
+        ],
+        "pt": [
+          26,
+          48
+        ]
+      },
+      "by_rule": {
+        "hold": [
+          10,
+          32
+        ],
+        "linear": [
+          10,
+          32
+        ],
+        "span": [
+          32,
+          32
+        ]
+      },
+      "by_single": {
+        "hold": [
+          20,
+          30
+        ],
+        "linear": [
+          20,
+          30
+        ],
+        "span": [
+          12,
+          36
+        ]
+      },
+      "defers": 0,
+      "family": [
+        4,
+        4,
+        4,
+        2,
+        2,
+        2,
+        4,
+        4,
+        4,
+        4,
+        2,
+        4,
+        2,
+        4,
+        4,
+        2
+      ],
+      "joint": 104,
+      "modes": 192,
+      "pairs": 52,
+      "pct_ci_loo": [
+        54.167,
+        45.833,
+        62.5,
+        53.333,
+        55.556
+      ],
+      "rule_switch": {
+        "change": 0,
+        "no_no": 20,
+        "yes_yes": 20
+      },
+      "triples": 0
+    },
+    "oracle_gap": {
+      "accept_false": 40,
+      "accept_true": 58,
+      "by_language": {
+        "en": [
+          9,
+          48
+        ],
+        "pt": [
+          9,
+          48
+        ]
+      },
+      "by_rule": {
+        "hold": [
+          6,
+          32
+        ],
+        "linear": [
+          6,
+          32
+        ],
+        "span": [
+          6,
+          32
+        ]
+      },
+      "by_single": {
+        "hold": [
+          0,
+          30
+        ],
+        "linear": [
+          18,
+          30
+        ],
+        "span": [
+          0,
+          36
+        ]
+      },
+      "defers": 0,
+      "family": [
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0
+      ],
+      "joint": 114,
+      "modes": 192,
+      "pairs": 18,
+      "pct_ci_loo": [
+        18.75,
+        0.0,
+        37.5,
+        13.333,
+        20.0
+      ],
+      "rule_switch": {
+        "change": 76,
+        "no_no": 18,
+        "yes_yes": 20
+      },
+      "triples": 6
+    },
+    "oracle_half": {
+      "accept_false": 48,
+      "accept_true": 48,
+      "by_language": {
+        "en": [
+          0,
+          48
+        ],
+        "pt": [
+          0,
+          48
+        ]
+      },
+      "by_rule": {
+        "hold": [
+          0,
+          32
+        ],
+        "linear": [
+          0,
+          32
+        ],
+        "span": [
+          0,
+          32
+        ]
+      },
+      "by_single": {
+        "hold": [
+          0,
+          30
+        ],
+        "linear": [
+          0,
+          30
+        ],
+        "span": [
+          0,
+          36
+        ]
+      },
+      "defers": 0,
+      "family": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint": 96,
+      "modes": 192,
+      "pairs": 0,
+      "pct_ci_loo": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rule_switch": {
+        "change": 0,
+        "no_no": 16,
+        "yes_yes": 16
+      },
+      "triples": 0
+    },
+    "oracle_transition": {
+      "accept_false": 48,
+      "accept_true": 60,
+      "by_language": {
+        "en": [
+          6,
+          48
+        ],
+        "pt": [
+          6,
+          48
+        ]
+      },
+      "by_rule": {
+        "hold": [
+          4,
+          32
+        ],
+        "linear": [
+          4,
+          32
+        ],
+        "span": [
+          4,
+          32
+        ]
+      },
+      "by_single": {
+        "hold": [
+          0,
+          30
+        ],
+        "linear": [
+          12,
+          30
+        ],
+        "span": [
+          0,
+          36
+        ]
+      },
+      "defers": 0,
+      "family": [
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint": 108,
+      "modes": 192,
+      "pairs": 12,
+      "pct_ci_loo": [
+        12.5,
+        0.0,
+        31.25,
+        6.667,
+        13.333
+      ],
+      "rule_switch": {
+        "change": 72,
+        "no_no": 12,
+        "yes_yes": 24
+      },
+      "triples": 4
+    },
+    "smallA": {
+      "accept_false": 52,
+      "accept_true": 52,
+      "by_language": {
+        "en": [
+          0,
+          48
+        ],
+        "pt": [
+          0,
+          48
+        ]
+      },
+      "by_rule": {
+        "hold": [
+          0,
+          32
+        ],
+        "linear": [
+          0,
+          32
+        ],
+        "span": [
+          0,
+          32
+        ]
+      },
+      "by_single": {
+        "hold": [
+          0,
+          30
+        ],
+        "linear": [
+          0,
+          30
+        ],
+        "span": [
+          0,
+          36
+        ]
+      },
+      "defers": 8,
+      "family": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint": 28,
+      "modes": 52,
+      "pairs": 0,
+      "pct_ci_loo": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rule_switch": {
+        "change": 1,
+        "no_no": 0,
+        "yes_yes": 0
+      },
+      "triples": 0
+    },
+    "smallA_exact": {
+      "accept_false": 44,
+      "accept_true": 45,
+      "by_language": {
+        "en": [
+          9,
+          48
+        ],
+        "pt": [
+          13,
+          48
+        ]
+      },
+      "by_rule": {
+        "hold": [
+          4,
+          32
+        ],
+        "linear": [
+          3,
+          32
+        ],
+        "span": [
+          15,
+          32
+        ]
+      },
+      "by_single": {
+        "hold": [
+          8,
+          30
+        ],
+        "linear": [
+          6,
+          30
+        ],
+        "span": [
+          8,
+          36
+        ]
+      },
+      "defers": 8,
+      "family": [
+        2,
+        1,
+        1,
+        1,
+        0,
+        2,
+        2,
+        3,
+        1,
+        1,
+        1,
+        2,
+        2,
+        0,
+        1,
+        2
+      ],
+      "joint": 52,
+      "modes": 52,
+      "pairs": 22,
+      "pct_ci_loo": [
+        22.917,
+        16.667,
+        29.167,
+        21.111,
+        24.444
+      ],
+      "rule_switch": {
+        "change": 3,
+        "no_no": 1,
+        "yes_yes": 0
+      },
+      "triples": 0
+    },
+    "smallB": {
+      "accept_false": 53,
+      "accept_true": 55,
+      "by_language": {
+        "en": [
+          0,
+          48
+        ],
+        "pt": [
+          0,
+          48
+        ]
+      },
+      "by_rule": {
+        "hold": [
+          0,
+          32
+        ],
+        "linear": [
+          0,
+          32
+        ],
+        "span": [
+          0,
+          32
+        ]
+      },
+      "by_single": {
+        "hold": [
+          0,
+          30
+        ],
+        "linear": [
+          0,
+          30
+        ],
+        "span": [
+          0,
+          36
+        ]
+      },
+      "defers": 10,
+      "family": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint": 40,
+      "modes": 76,
+      "pairs": 0,
+      "pct_ci_loo": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rule_switch": {
+        "change": 5,
+        "no_no": 0,
+        "yes_yes": 0
+      },
+      "triples": 0
+    },
+    "smallB_exact": {
+      "accept_false": 30,
+      "accept_true": 55,
+      "by_language": {
+        "en": [
+          17,
+          48
+        ],
+        "pt": [
+          18,
+          48
+        ]
+      },
+      "by_rule": {
+        "hold": [
+          7,
+          32
+        ],
+        "linear": [
+          7,
+          32
+        ],
+        "span": [
+          21,
+          32
+        ]
+      },
+      "by_single": {
+        "hold": [
+          14,
+          30
+        ],
+        "linear": [
+          10,
+          30
+        ],
+        "span": [
+          11,
+          36
+        ]
+      },
+      "defers": 10,
+      "family": [
+        3,
+        2,
+        2,
+        2,
+        4,
+        1,
+        3,
+        2,
+        2,
+        2,
+        2,
+        4,
+        1,
+        2,
+        2,
+        1
+      ],
+      "joint": 76,
+      "modes": 76,
+      "pairs": 35,
+      "pct_ci_loo": [
+        36.458,
+        30.208,
+        43.75,
+        34.444,
+        37.778
+      ],
+      "rule_switch": {
+        "change": 17,
+        "no_no": 0,
+        "yes_yes": 0
+      },
+      "triples": 0
+    }
+  },
+  "runs": {
+    "large": {
+      "disagree": 91,
+      "max_abs_logit_change": 0,
+      "repeat_changes": [],
+      "seconds": 321.36834,
+      "stable_joint": 46,
+      "stable_pairs": 0,
+      "ties": [],
+      "tokens": 118504
+    },
+    "ridge_ties": 0,
+    "small": {
+      "disagree": 169,
+      "max_abs_logit_change": 0,
+      "repeat_changes": [],
+      "seconds": 20.32816,
+      "stable_joint": 4,
+      "stable_pairs": 0,
+      "ties": [],
+      "tokens": 118504
+    }
+  }
+}

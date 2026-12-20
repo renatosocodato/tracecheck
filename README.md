@@ -1,71 +1,51 @@
 # TraceCheck
 
-**Verifying AI decisions about time in a signal band**  
-Renato Socodato · 0.3.0 · Scientific AI engineering and mathematical modeling
+**Can an AI reviewer tell a correct duration from a wrong one?**  
+Renato Socodato · v0.4.0 · Scientific AI engineering and mathematical modeling
 
-![Two exact paths through seven observations spend 6 and 16 seconds in the closed band.](TraceCheck.svg)
+In the first trace, a signal enters a closed band at 29 s. Its last sample inside is at 59 s. The next reading is outside at 63 s. Carry each reading forward and the visit lasts **34 s**. Count only gaps with both ends inside and it lasts **30 s**.
 
-A reviewer says the signal spent six seconds in a range. Did it? Holding the last observation gives **6 s**, counting only gaps with both endpoints inside gives **2 s**, and straight-line interpolation gives **4.5 s**. TraceCheck shows which intervals each rule counted. When the rule is missing, it asks for clarification.
+Asked in English to carry readings forward, Qwen2.5 7B selected the right rule and accepted **both** numbers in both option orders. We presented each claim separately.
 
-**Start locally.** Download and extract the archive, then open [the interactive demonstration](P6/Final/TraceCheck-Final.html) in a browser. Choose **Show 16 s** to see a second path through exactly the same observations. Open **AI benchmark** to inspect any of the 320 bilingual decisions. No account or network is needed for either exhibit.
+[Explore all 96 pairs offline](pairs/Pairs.html) · [Resultados em português](pairs/Resultados.md) · [Protocol](pairs/protocol.md) · [Scores](pairs/scores.json)
 
-## The same instructions across two checkpoints
+## Keep the selected rule. Recalculate the verdict.
 
-Qwen2.5 7B identified the measurement rule more often than 0.5B in both menu orders. **Only 26 of 320 answers were correct in both orders with 7B**, compared with four for 0.5B. A correct answer requires both the rule and the verdict, including the reason to defer.
+On menu A the 7B checkpoint got **1 of 96 pairs** right. Replacing only the verdict with exact calculation took that to **71 of 96**. The calculator cannot rescue a wrong rule. It also exposes a risk when the instruction is misread. The resulting system still accepted 15 of 96 false claims.
 
-In an earlier design a reader ignoring the text could solve 184 of 192 defined cases by choosing the duration nearest the claim. It failed all 128 requests requiring clarification or refusal. The [matched design](P6/Final/Matched.md) gives five instructions the same signal, claim and options. A numerical shortcut can recover at most one rule per block. Menu B moves all answers four places.
-
-| Direct answer | Joint hits | Rule hits | Change pairs | Retention pairs | Decisions that should have been deferred |
-|---|---:|---:|---:|---:|---:|
-| Qwen 0.5B · A | 31/320 | 59/320 | 0/32 | 0/32 | 112/128 |
-| Qwen 0.5B · B | 36/320 | 64/320 | 0/32 | 0/32 | 113/128 |
-| Qwen 7B · A | 59/320 | 140/320 | 4/32 | 0/32 | 109/128 |
-| Qwen 7B · B | 56/320 | 142/320 | 2/32 | 0/32 | 105/128 |
-
-Each pair requires two correct answers when the rule changes. The verdict must change in one stratum and stay the same in the other. Each contains 16 families in two languages. In A, the primary comparison on change pairs was +12.50 percentage points for 7B (95% family interval 0 to 31.25). Neither checkpoint completed a retention pair. On individual items, 7B gained 8.75 points in A (2.50 to 15.00) and 6.25 in B (0.94 to 11.25). A constant letter gets 40 joint hits in each menu.
-
-Compared with 0.5B, 7B gained 28 joint hits in A and 20 in B, with no net gain on claims requiring rejection. All 32 retention pairs required two rejections, so 0/32 tells us nothing about pairs requiring two acceptances. In a post hoc subset where 7B selected the right rule in both orders, it accepted 56 of 73 incorrect claims (30 families) and 22 of 35 correct claims (19 families) twice. It rejected none twice. Agreement alone did not establish correctness.
-
-## E5 + Ridge · learn the rule, calculate the duration
-
-Multilingual E5 embeds the text alone. A ridge classifier fitted on 80 instructions from eight separate families picks the rule or reason to defer. The calculator then evaluates the claim. This route uses supervised examples and no answer menu. The lexical control uses a task-specific vocabulary.
-
-| Exact calculation after rule selection | Joint hits | Change pairs | Retention pairs | Decisions that should have been deferred |
+| Method | Correct pairs / 96 | True accepted / 96 | False accepted / 96 | Deferrals / 192 |
 |---|---:|---:|---:|---:|
-| E5 + Ridge | 217/320 | 15/32 | 12/32 | 24/128 |
-| Lexical rules | 225/320 | 9/32 | 12/32 | 4/128 |
-| Qwen 7B · A | 140/320 | 12/32 | 12/32 | 109/128 |
-| Qwen 7B · B | 142/320 | 11/32 | 13/32 | 105/128 |
+| Qwen 0.5B · A | 0 | 52 | 52 | 8 |
+| Qwen 0.5B · B | 0 | 55 | 53 | 10 |
+| Qwen 7B · A | 1 | 75 | 76 | 0 |
+| Qwen 7B · B | 0 | 82 | 83 | 0 |
+| 0.5B · A + exact | 22 | 45 | 44 | 8 |
+| 0.5B · B + exact | 35 | 55 | 30 | 10 |
+| 7B · A + exact | 71 | 81 | 15 | 0 |
+| 7B · B + exact | 66 | 76 | 20 | 0 |
+| E5 + Ridge + exact | 63 | 72 | 11 | 26 |
+| Lexical + exact | 64 | 65 | 0 | 62 |
 
-With the same calculator, joint hits equal correct rule selections. The calculator cannot fix a wrong rule. E5 solved six more change pairs than the lexical control while getting eight fewer individual answers right. The exploratory paired difference for change pairs was +18.75 points (−6.25 to 43.75). No reader is authorized to approve a measurement automatically.
+A pair requires the right rule and verdict twice. Acceptance columns count every acceptance regardless of rule. Every instruction here specifies a rule, so deferrals count as errors. E5 + Ridge uses 80 earlier labeled examples. Both text selectors see the instruction alone. Qwen sees the full item. The lexical control deferred more often and accepted no false claim in this set. E5 recovered more span pairs (26 vs 18 of 32) and fewer hold pairs (14 vs 20). Its overall difference from lexical was −1.04 percentage points (95% family bootstrap range −16.67 to +15.63).
 
-The [comparison](P6/Final/Compare.md) reuses the same 32 evaluation families. It tests one permutation and two checkpoints, with no causal isolation of model size. [Scores](P6/Final/results/comparison.json) · [E5 contrasts](P6/Final/results/ridge_pairs.json) · [Additional diagnostics](P6/Final/results/review_deltas.json).
+## What changes with the menu?
 
-## Earlier experiment · What did a second reader change?
+The primary direct 7B minus 0.5B contrast was +1.04 percentage points on A (95% family bootstrap range 0 to +3.13). Removing one family at a time gave 0 to +1.11. The sole success was F16, English, span. Rotating the options by four places erased it. The selected answer changed on 91/192 items for 7B and 169/192 for 0.5B. Each checkpoint reproduced the logits on its 16 identical repeats.
 
-One Qwen 0.5B checkpoint supplied five separate contexts per instruction. The experiment used a different numerical design and compared an initial proposal, a blind reading, self-review, neutral review and a targeted challenge. A controller can request agreement, check arithmetic or ask for one clarification.
+In [57 pairs](pairs/conditional.json) 7B chose the correct rule on both claims in both orders. It accepted both claims in both orders on 46 of them. This selected subset describes behavior after successful rule recognition. It cannot isolate arithmetic errors from how the model uses the answer options.
 
-| Decision policy | Joint answers correct / 320 |
-|---|---:|
-| Targeted review alone | 29 |
-| First proposal + exact calculation | 59 |
-| Neutral review + exact calculation | 58 |
-| Targeted review + exact calculation | 60 |
-| Task-specific lexical rules + exact calculation | 225 |
+Holding the number fixed and changing the rule asks another question. On menu A, direct 7B completed 14/32 double acceptances, 0/32 double rejections and 4/128 verdict changes. On B these counts were 16, 0 and 6. The earlier [0.3.0 comparison](P6/Final/Compare.md) had only double rejections among its unchanged verdicts. Its 320 decisions, including deferrals, remain separate.
 
-A joint answer needs the right rule and verdict, including the reason to defer. Adding exact calculation to the critic improved the score by **9.69 percentage points** (95% paired interval 7.19 to 12.19). With calculation held fixed, the critic gained **0.63 points** over neutral review (−2.19 to 3.44). These additional calculator controls were exploratory. The lexical rules were written with knowledge of the vocabulary.
+## Where the test stops
 
-Asking an ideal user produced 289 correct answers but required 282 questions. Only **7 of 38** unqueried cases were correct. Nineteen received decisions despite missing or unsupported rules. A random set of 282 questions would yield 289.125 correct in expectation under the same perfect replies. This result gives little reason to trust agreement as a way to ration questions.
+The 16 designed families each contribute three rules in two languages. Uncertainty resamples whole families. Zero successes across 16 families gives a degenerate bootstrap. Under hypothetical independent, identically sampled families the one-sided 95% upper bound for any success within a family would be 17.1%. These families are constructed.
 
-**Rule selection alone** is a separate task. Lexical rules scored 225, E5 with ridge regression 217, the portable classifier 195, Qwen 7B 168 and Qwen 0.5B 98 out of 320. Qwen averages five option orders. The two fitted classifiers used 80 labeled calibration examples. The Qwen study includes a [post hoc completion](P6/Final/results/recovery.json) of interrupted runs. All 18 repeated winners agreed. The 320 instructions represent 32 synthetic families. Intervals use 10,000 paired family resamples. No external language benchmark was conducted.
-
-## Can one more reading resolve the claim?
-
-With exact readings, a closed band and a speed limit of two units per second, the example admits every duration between 3 and 16 seconds. A path can dwell on the boundary or make hidden excursions with no minimum size or acceleration constraint. Under the [stated assumptions](P6/Final/Theorem.md), a finite series of point readings cannot guarantee a smaller range. A sensor that integrates in-band time with a bounded error can. Try **Sensor design** to change the measurement.
-
-On 20 selected public tracks, 14 of the 16 unanimous cases were zero-duration claims. Only two of five nonzero claims were unanimous. The [public intensity examples](P6/Lab/examples/ATTRIBUTION.md) illustrate a measurement issue. They do not establish biological or clinical performance.
+A [shortcut](RELEASE.md) can solve every pair given the rule without calculating the higher duration. These results measure discrimination on the supplied claims. They cannot establish internal arithmetic, general safety or the actual trajectory between samples. The [interactive sampling exhibit](P6/Final/TraceCheck-Final.html) shows how two paths through the same observations spend different times in a band.
 
 ## Replay
+
+Download and extract the archive to open the HTML exhibits locally. [Optional model reruns](pairs/replay.md) use separate environments.
+
 
 For a single calculation use CPython 3.12 from the repository root on macOS or Linux.
 
@@ -83,4 +63,4 @@ python3.12 -m venv .venv
 
 [Technical guide](P6/Final/README.md) · [Experimental design](P6/Final/experiment.md) · [Results in Portuguese](P6/Final/Resultados.md) · [Release notes](RELEASE.md) · [Attribution](NOTICE.md)
 
-P6/Lab preserves the earlier 0.2.0 workbench and its partial results. P6/Final contains the completed comparisons. The historical lock file stays under P5 to preserve study checksums. Run `python3 figure.py` to recreate the graphic.
+P6/Lab preserves the earlier 0.2.0 workbench and its partial results. P6/Final contains the completed comparisons. The historical lock file stays under P5 to preserve study checksums. Run `python3 figure.py` to recreate the [earlier graphic](TraceCheck.svg).

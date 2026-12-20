@@ -5,7 +5,7 @@ type: software
 authors:
   - family-names: Socodato
     given-names: Renato
-version: "0.3.0"
+version: "0.4.0"
 license: Apache-2.0
 keywords:
   - scientific AI
@@ -13,7 +13,4 @@ keywords:
   - signal analysis
   - partial identification
   - agent evaluation
-abstract: "TraceCheck separates interpretation, exact calculation and trajectory reconstruction in sampled signals. It includes matched bilingual Qwen2.5 0.5B and 7B evaluations, multilingual E5 with ridge regression, a sampling proof, counterexample paths, two scalar transfer problems and offline replay."
-doi: "10.5281/zenodo.25322379"
-repository-code: "https://github.com/renatosocodato/tracecheck"
-date-released: "2026-12-17"
+abstract: "TraceCheck separates interpretation, exact calculation and trajectory reconstruction in sampled signals. It includes paired counterfactual duration claims, matched bilingual Qwen2.5 0.5B and 7B evaluations, multilingual E5 with ridge regression, a sampling proof, counterexample paths, two scalar transfer problems and offline replay."

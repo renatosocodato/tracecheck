@@ -1,28 +1,17 @@
-# TraceCheck 0.3.0 · Verifying AI decisions about time in a signal band
+# TraceCheck v0.4.0 · One rule, two claims
 
-Can a second AI reader spot a measurement error? TraceCheck lets you inspect the proposed rule, replay the calculation and construct a counterexample through the same observations.
+Investigate whether a system can accept a correct duration and reject its alternative for the same signal. The [casebook](pairs/Pairs.html) places the two answers side by side after separate evaluations. The [protocol](pairs/protocol.md) specifies 16 synthetic families, 96 English and Portuguese claim pairs, two Qwen checkpoints, two option orders, two text selectors and exact arithmetic. [Replay instructions](pairs/replay.md) cover saved evidence and optional fresh inference.
 
-## Matched instructions
+Version 0.3.0 tested pairs requiring two rejections. This experiment also tests two acceptances and changes of verdict. The two studies have different tasks and denominators. The [previous experiments](P6/Final/README.md), their recorded outputs and the command-line calculator are unchanged. No model weights or new runtime dependencies are bundled.
 
-Qwen2.5 7B identified more rules than 0.5B on identical inputs. With the original option order it recovered both joint answers in 4 of 32 pairs requiring a change of verdict and none of 32 requiring retention. Shifting every answer four places changed 209 of its 320 decisions. Only 26 answers were correct in both orders.
+## A shortcut that works on every pair
 
-Compared with 0.5B, 7B gained 28 joint hits in A and 20 in B, with no net gain on claims requiring rejection. All 32 retention pairs required two rejections, so 0/32 tells us nothing about pairs requiring two acceptances. In a post hoc subset where 7B selected the right rule in both orders, it accepted 56 of 73 incorrect claims (30 families) and 22 of 35 correct claims (19 families) twice. It rejected none twice. Agreement alone did not establish correctness.
+This limitation emerged after the protocol was fixed. Each trace makes one visit. Subtract the time of the first observation inside the band from the last one inside. That gives the lower duration. Hold exceeds it if there is an exit. In these constructed traces, linear exceeds it if a crossing contributes a partial interval. The requested rule therefore tells a reader which side to expect. Each claim can only be one of two durations. For a rule that takes the higher value, accepting anything different from the lower value suffices.
 
-A supervised alternative uses multilingual E5 and ridge regression to choose the rule, then calculates the verdict exactly. It recovered 217 rules out of 320, compared with 225 for task-specific lexical rules. E5 completed 15 change pairs and the lexical approach completed nine. Each completed 12 retention pairs. These exploratory results use 32 synthetic families and do not establish superiority on new instructions.
+On F01 the lower duration is 59 − 29 = 30 s. Hold extends to 63 s and gives 34 s. The shortcut correctly accepts 34 and rejects 30. It would also accept **31 s**, which is false. The [executable counterexample](pairs/test_pairs.py) checks all 192 items and this out-of-design failure. The shortcut receives the rule, never the paired claim. It differs from the frozen any-gap diagnostic. No inference about which strategy a model actually used follows from this construction.
 
-## Highlights
+## Reading the uncertainty estimates
 
-- Explore 53 exact trajectories through the same seven samples, then compare point sampling with an ideal duration sensor.
-- Inspect 320 English and Portuguese instructions and 1,600 recorded calls across five roles, plus 704 matched and repeat calls per checkpoint. Review corrections, regressions, deferrals, tokens and latency.
-- Compare two scalar transfer problems against nine separately authored synthetic cases.
-- Replay the earlier workbench and the completed comparisons with one command.
+Both checkpoints belong to Qwen2.5. We score a single answer token with no generated reasoning. The false duration is always correct under a rival rule. The 17.1% illustration for zero successful families does not apply to 7B on A, which succeeded in one family.
 
-In the earlier study, with exact calculation, targeted and neutral review scored 60 and 58 out of 320 joint decisions. The paired difference was +0.63 percentage points (95% interval −2.19 to +3.44). The task-specific lexical baseline plus calculation scored 225. No advantage of targeted review was established.
-
-## Getting started
-
-Extract the ZIP and open P6/Final/TraceCheck-Final.html locally. For full replay, follow README.md. Pretrained model weights are excluded. The 0.2.0 workbench is retained for comparison. The new exhibit and the JSON command line use the 0.3.0 distribution. The historical pip package remains at 0.2.0.
-
-## Scope
-
-All language families are synthetic. Public intensity tracks illustrate numerical conventions. Prior runs were completed post hoc while preserving the original journals. The test cases supplied by a model reviewer are not an independent field study. This software is intended for research and education.
+A post hoc check explains a difference in the simulated bootstrap endpoints of two privileged controls. With the true label supplied, always calculating hold or always calculating linear gives four hits in 11 families and two in five. The family identities differ. For either control the exact resampling count is 32 + 2K with K binomial(16, 11/16). Its 97.5th percentile is 60/96 (62.5%). The fixed 10,000 draws give 62.5% and 64.58% respectively. The difference is Monte Carlo variation. The recorded estimates are preserved.

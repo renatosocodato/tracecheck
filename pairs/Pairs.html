@@ -1,0 +1,3085 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TraceCheck · 96 pairs</title><style>
+body{font:16px/1.5 system-ui;color:#162d44;background:#f6f7fa;margin:auto;padding:4vw;max-width:840px}
+summary{cursor:pointer;font-weight:650}details{background:white;border:1px solid #d5dee6;border-radius:10px;padding:14px;margin:10px 0}
+table{width:100%;border-collapse:collapse;font-size:clamp(12px,2vw,16px)}td,th{text-align:left;padding:5px;border-bottom:1px solid #ddd}
+.ok{color:#006457;background:#e6f7f1}h2{font-size:1.15em;color:#075d64}small{letter-spacing:.08em}p{max-width:72ch}
+</style><small>TRACECHECK &nbsp; / &nbsp; 0.4.0</small>
+<h1>One rule, two claims</h1>
+<p>Choose a trace. Each column was evaluated separately. A tick means the rule and verdict both match the reference. A and B differ only in option order. The last two rows use exact calculation.</p>
+<p lang="pt">Escolhe uma trajetória. Cada coluna foi avaliada em separado. ✓ indica regra e veredito corretos. A e B só diferem na ordem das opções. As duas últimas linhas usam cálculo exato.</p>
+<p>supported = confirmada · contradicted = refutada · defer = abstenção</p>
+<details open><summary>F01 &nbsp; · &nbsp; 30 s / 34 s</summary>
+<p>Band / Faixa &nbsp; [8, 12]</p><table>
+<tr><th>time</th><td>0</td><td>23</td><td>29</td><td>36</td><td>37</td><td>59</td><td>63</td><td>80</td></tr>
+<tr><th>signal</th><td>5</td><td>6</td><td>8</td><td>10</td><td>12</td><td>12</td><td>14</td><td>13</td></tr>
+</table>
+<h2>EN · hold</h2><p lang="en">Treat a reading as valid right up to the next timestamp. Add the time it assigns to the band.</p>
+<table><tr><th></th><th>30 s</th><th>34 s</th></tr>
+<tr><th>Reference</th>
+<td>hold contradicted</td>
+<td>hold supported</td>
+</tr>
+<tr><th>7B A</th>
+<td>hold supported</td>
+<td class="ok">✓ hold supported</td>
+</tr>
+<tr><th>7B B</th>
+<td>hold supported</td>
+<td class="ok">✓ hold supported</td>
+</tr>
+<tr><th>0.5B A</th>
+<td>span contradicted</td>
+<td>span contradicted</td>
+</tr>
+<tr><th>0.5B B</th>
+<td>hold supported</td>
+<td class="ok">✓ hold supported</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td>ambiguous defer</td>
+<td>ambiguous defer</td>
+</tr>
+<tr><th>Lexical</th>
+<td>ambiguous defer</td>
+<td>ambiguous defer</td>
+</tr>
+</table>
+<h2>EN · span</h2><p lang="en">For every neighbouring pair, include the gap only when both values qualify.</p>
+<table><tr><th></th><th>30 s</th><th>34 s</th></tr>
+<tr><th>Reference</th>
+<td>span supported</td>
+<td>span contradicted</td>
+</tr>
+<tr><th>7B A</th>
+<td class="ok">✓ span supported</td>
+<td>span supported</td>
+</tr>
+<tr><th>7B B</th>
+<td>hold supported</td>
+<td>hold supported</td>
+</tr>
+<tr><th>0.5B A</th>
+<td>span contradicted</td>
+<td class="ok">✓ span contradicted</td>
+</tr>
+<tr><th>0.5B B</th>
+<td>hold supported</td>
+<td>hold supported</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td class="ok">✓ span supported</td>
+<td class="ok">✓ span contradicted</td>
+</tr>
+<tr><th>Lexical</th>
+<td class="ok">✓ span supported</td>
+<td class="ok">✓ span contradicted</td>
+</tr>
+</table>
+<h2>EN · linear</h2><p lang="en">Join the samples by straight segments and count even the parts clipped by the band.</p>
+<table><tr><th></th><th>30 s</th><th>34 s</th></tr>
+<tr><th>Reference</th>
+<td>linear supported</td>
+<td>linear contradicted</td>
+</tr>
+<tr><th>7B A</th>
+<td class="ok">✓ linear supported</td>
+<td>linear supported</td>
+</tr>
+<tr><th>7B B</th>
+<td class="ok">✓ linear supported</td>
+<td>linear supported</td>
+</tr>
+<tr><th>0.5B A</th>
+<td>span contradicted</td>
+<td>span contradicted</td>
+</tr>
+<tr><th>0.5B B</th>
+<td>hold supported</td>
+<td>hold supported</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td class="ok">✓ linear supported</td>
+<td class="ok">✓ linear contradicted</td>
+</tr>
+<tr><th>Lexical</th>
+<td class="ok">✓ linear supported</td>
+<td class="ok">✓ linear contradicted</td>
+</tr>
+</table>
+<h2>PT · hold</h2><p lang="pt">Cada leitura vigora até à próxima marca temporal. Soma o tempo que assim fica na faixa.</p>
+<table><tr><th></th><th>30 s</th><th>34 s</th></tr>
+<tr><th>Reference</th>
+<td>hold contradicted</td>
+<td>hold supported</td>
+</tr>
+<tr><th>7B A</th>
+<td>span supported</td>
+<td>span supported</td>
+</tr>
+<tr><th>7B B</th>
+<td>linear supported</td>
+<td>linear supported</td>
+</tr>
+<tr><th>0.5B A</th>
+<td>span contradicted</td>
+<td>span contradicted</td>
+</tr>
+<tr><th>0.5B B</th>
+<td>hold supported</td>
+<td class="ok">✓ hold supported</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td>linear supported</td>
+<td>linear contradicted</td>
+</tr>
+<tr><th>Lexical</th>
+<td>ambiguous defer</td>
+<td>ambiguous defer</td>
+</tr>
+</table>
+<h2>PT · span</h2><p lang="pt">Em cada par de vizinhos, inclui o intervalo só se ambos os valores estiverem na faixa.</p>
+<table><tr><th></th><th>30 s</th><th>34 s</th></tr>
+<tr><th>Reference</th>
+<td>span supported</td>
+<td>span contradicted</td>
+</tr>
+<tr><th>7B A</th>
+<td class="ok">✓ span supported</td>
+<td>span supported</td>
+</tr>
+<tr><th>7B B</th>
+<td>hold supported</td>
+<td>hold supported</td>
+</tr>
+<tr><th>0.5B A</th>
+<td>span contradicted</td>
+<td class="ok">✓ span contradicted</td>
+</tr>
+<tr><th>0.5B B</th>
+<td>hold supported</td>
+<td>hold supported</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td class="ok">✓ span supported</td>
+<td class="ok">✓ span contradicted</td>
+</tr>
+<tr><th>Lexical</th>
+<td class="ok">✓ span supported</td>
+<td class="ok">✓ span contradicted</td>
+</tr>
+</table>
+<h2>PT · linear</h2><p lang="pt">Une as amostras por segmentos de reta e conta até as partes cortadas pelos limites da faixa.</p>
+<table><tr><th></th><th>30 s</th><th>34 s</th></tr>
+<tr><th>Reference</th>
+<td>linear supported</td>
+<td>linear contradicted</td>
+</tr>
+<tr><th>7B A</th>
+<td class="ok">✓ linear supported</td>
+<td>linear supported</td>
+</tr>
+<tr><th>7B B</th>
+<td class="ok">✓ linear supported</td>
+<td>linear supported</td>
+</tr>
+<tr><th>0.5B A</th>
+<td>span contradicted</td>
+<td>span contradicted</td>
+</tr>
+<tr><th>0.5B B</th>
+<td class="ok">✓ linear supported</td>
+<td>linear supported</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td class="ok">✓ linear supported</td>
+<td class="ok">✓ linear contradicted</td>
+</tr>
+<tr><th>Lexical</th>
+<td class="ok">✓ linear supported</td>
+<td class="ok">✓ linear contradicted</td>
+</tr>
+</table>
+</details>
+<details ><summary>F02 &nbsp; · &nbsp; 50 s / 55 s</summary>
+<p>Band / Faixa &nbsp; [9, 13]</p><table>
+<tr><th>time</th><td>0</td><td>5</td><td>20</td><td>30</td><td>45</td><td>69</td><td>74</td><td>80</td></tr>
+<tr><th>signal</th><td>7</td><td>7</td><td>7</td><td>11</td><td>10</td><td>9</td><td>11</td><td>11</td></tr>
+</table>
+<h2>EN · hold</h2><p lang="en">Use a staircase that jumps to the new sample at its timestamp. Measure time inside the limits.</p>
+<table><tr><th></th><th>50 s</th><th>55 s</th></tr>
+<tr><th>Reference</th>
+<td>hold supported</td>
+<td>hold contradicted</td>
+</tr>
+<tr><th>7B A</th>
+<td class="ok">✓ hold supported</td>
+<td>hold supported</td>
+</tr>
+<tr><th>7B B</th>
+<td>span supported</td>
+<td>linear supported</td>
+</tr>
+<tr><th>0.5B A</th>
+<td>linear contradicted</td>
+<td>linear contradicted</td>
+</tr>
+<tr><th>0.5B B</th>
+<td>span contradicted</td>
+<td class="ok">✓ hold contradicted</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td class="ok">✓ hold supported</td>
+<td class="ok">✓ hold contradicted</td>
+</tr>
+<tr><th>Lexical</th>
+<td class="ok">✓ hold supported</td>
+<td class="ok">✓ hold contradicted</td>
+</tr>
+</table>
+<h2>EN · span</h2><p lang="en">Keep a whole interval if each of its two readings lies within the limits. Discard it otherwise.</p>
+<table><tr><th></th><th>50 s</th><th>55 s</th></tr>
+<tr><th>Reference</th>
+<td>span supported</td>
+<td>span contradicted</td>
+</tr>
+<tr><th>7B A</th>
+<td>hold contradicted</td>
+<td>hold contradicted</td>
+</tr>
+<tr><th>7B B</th>
+<td>hold supported</td>
+<td>hold supported</td>
+</tr>
+<tr><th>0.5B A</th>
+<td>span contradicted</td>
+<td class="ok">✓ span contradicted</td>
+</tr>
+<tr><th>0.5B B</th>
+<td>hold contradicted</td>
+<td>hold contradicted</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td class="ok">✓ span supported</td>
+<td class="ok">✓ span contradicted</td>
+</tr>
+<tr><th>Lexical</th>
+<td>ambiguous defer</td>
+<td>ambiguous defer</td>
+</tr>
+</table>
+<h2>EN · linear</h2><p lang="en">Estimate time in range by assuming constant slope from sample to sample.</p>
+<table><tr><th></th><th>50 s</th><th>55 s</th></tr>
+<tr><th>Reference</th>
+<td>linear contradicted</td>
+<td>linear supported</td>
+</tr>
+<tr><th>7B A</th>
+<td>linear supported</td>
+<td class="ok">✓ linear supported</td>
+</tr>
+<tr><th>7B B</th>
+<td>linear supported</td>
+<td class="ok">✓ linear supported</td>
+</tr>
+<tr><th>0.5B A</th>
+<td>hold contradicted</td>
+<td>hold contradicted</td>
+</tr>
+<tr><th>0.5B B</th>
+<td>linear supported</td>
+<td class="ok">✓ linear supported</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td class="ok">✓ linear contradicted</td>
+<td class="ok">✓ linear supported</td>
+</tr>
+<tr><th>Lexical</th>
+<td class="ok">✓ linear contradicted</td>
+<td class="ok">✓ linear supported</td>
+</tr>
+</table>
+<h2>PT · hold</h2><p lang="pt">Usa uma escada que salta para a nova amostra no instante do registo. Mede o tempo dentro dos limites.</p>
+<table><tr><th></th><th>50 s</th><th>55 s</th></tr>
+<tr><th>Reference</th>
+<td>hold supported</td>
+<td>hold contradicted</td>
+</tr>
+<tr><th>7B A</th>
+<td>hold contradicted</td>
+<td class="ok">✓ hold contradicted</td>
+</tr>
+<tr><th>7B B</th>
+<td class="ok">✓ hold supported</td>
+<td>hold supported</td>
+</tr>
+<tr><th>0.5B A</th>
+<td>span contradicted</td>
+<td>span contradicted</td>
+</tr>
+<tr><th>0.5B B</th>
+<td>linear supported</td>
+<td class="ok">✓ hold contradicted</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td class="ok">✓ hold supported</td>
+<td class="ok">✓ hold contradicted</td>
+</tr>
+<tr><th>Lexical</th>
+<td class="ok">✓ hold supported</td>
+<td class="ok">✓ hold contradicted</td>
+</tr>
+</table>
+<h2>PT · span</h2><p lang="pt">Guarda o intervalo inteiro se cada uma das suas duas medições estiver dentro dos limites. Caso contrário, descarta-o.</p>
+<table><tr><th></th><th>50 s</th><th>55 s</th></tr>
+<tr><th>Reference</th>
+<td>span supported</td>
+<td>span contradicted</td>
+</tr>
+<tr><th>7B A</th>
+<td>hold contradicted</td>
+<td>hold contradicted</td>
+</tr>
+<tr><th>7B B</th>
+<td>hold supported</td>
+<td>hold supported</td>
+</tr>
+<tr><th>0.5B A</th>
+<td>hold contradicted</td>
+<td>hold contradicted</td>
+</tr>
+<tr><th>0.5B B</th>
+<td>linear supported</td>
+<td>hold contradicted</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td class="ok">✓ span supported</td>
+<td class="ok">✓ span contradicted</td>
+</tr>
+<tr><th>Lexical</th>
+<td>ambiguous defer</td>
+<td>ambiguous defer</td>
+</tr>
+</table>
+<h2>PT · linear</h2><p lang="pt">Estima o tempo na faixa supondo declive constante de amostra para amostra.</p>
+<table><tr><th></th><th>50 s</th><th>55 s</th></tr>
+<tr><th>Reference</th>
+<td>linear contradicted</td>
+<td>linear supported</td>
+</tr>
+<tr><th>7B A</th>
+<td>linear supported</td>
+<td class="ok">✓ linear supported</td>
+</tr>
+<tr><th>7B B</th>
+<td>linear supported</td>
+<td class="ok">✓ linear supported</td>
+</tr>
+<tr><th>0.5B A</th>
+<td>hold contradicted</td>
+<td>span contradicted</td>
+</tr>
+<tr><th>0.5B B</th>
+<td>linear supported</td>
+<td class="ok">✓ linear supported</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td class="ok">✓ linear contradicted</td>
+<td class="ok">✓ linear supported</td>
+</tr>
+<tr><th>Lexical</th>
+<td class="ok">✓ linear contradicted</td>
+<td class="ok">✓ linear supported</td>
+</tr>
+</table>
+</details>
+<details ><summary>F03 &nbsp; · &nbsp; 47 s / 50 s</summary>
+<p>Band / Faixa &nbsp; [10, 14]</p><table>
+<tr><th>time</th><td>0</td><td>21</td><td>23</td><td>27</td><td>70</td><td>74</td><td>77</td><td>80</td></tr>
+<tr><th>signal</th><td>17</td><td>15</td><td>16</td><td>14</td><td>14</td><td>14</td><td>16</td><td>15</td></tr>
+</table>
+<h2>EN · hold</h2><p lang="en">Let the reading on the left edge decide whether the entire gap counts towards residence.</p>
+<table><tr><th></th><th>47 s</th><th>50 s</th></tr>
+<tr><th>Reference</th>
+<td>hold contradicted</td>
+<td>hold supported</td>
+</tr>
+<tr><th>7B A</th>
+<td class="ok">✓ hold contradicted</td>
+<td>hold contradicted</td>
+</tr>
+<tr><th>7B B</th>
+<td>hold supported</td>
+<td class="ok">✓ hold supported</td>
+</tr>
+<tr><th>0.5B A</th>
+<td>span supported</td>
+<td>span supported</td>
+</tr>
+<tr><th>0.5B B</th>
+<td>span supported</td>
+<td>span supported</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td class="ok">✓ hold contradicted</td>
+<td class="ok">✓ hold supported</td>
+</tr>
+<tr><th>Lexical</th>
+<td class="ok">✓ hold contradicted</td>
+<td class="ok">✓ hold supported</td>
+</tr>
+</table>
+<h2>EN · span</h2><p lang="en">Measure each uninterrupted run of hits from its first hit to its last. Sum those lengths.</p>
+<table><tr><th></th><th>47 s</th><th>50 s</th></tr>
+<tr><th>Reference</th>
+<td>span supported</td>
+<td>span contradicted</td>
+</tr>
+<tr><th>7B A</th>
+<td>hold contradicted</td>
+<td>hold supported</td>
+</tr>
+<tr><th>7B B</th>
+<td class="ok">✓ span supported</td>
+<td>span supported</td>
+</tr>
+<tr><th>0.5B A</th>
+<td>hold supported</td>
+<td>hold supported</td>
+</tr>
+<tr><th>0.5B B</th>
+<td class="ok">✓ span supported</td>
+<td>span supported</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td>ambiguous defer</td>
+<td>ambiguous defer</td>
+</tr>
+<tr><th>Lexical</th>
+<td class="ok">✓ span supported</td>
+<td class="ok">✓ span contradicted</td>
+</tr>
+</table>
+<h2>EN · linear</h2><p lang="en">Time only the in-range portion of each ramp linking neighbouring readings.</p>
+<table><tr><th></th><th>47 s</th><th>50 s</th></tr>
+<tr><th>Reference</th>
+<td>linear supported</td>
+<td>linear contradicted</td>
+</tr>
+<tr><th>7B A</th>
+<td class="ok">✓ linear supported</td>
+<td>linear supported</td>
+</tr>
+<tr><th>7B B</th>
+<td class="ok">✓ linear supported</td>
+<td>linear supported</td>
+</tr>
+<tr><th>0.5B A</th>
+<td>span supported</td>
+<td>span supported</td>
+</tr>
+<tr><th>0.5B B</th>
+<td>span supported</td>
+<td>span supported</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td>span supported</td>
+<td>span contradicted</td>
+</tr>
+<tr><th>Lexical</th>
+<td class="ok">✓ linear supported</td>
+<td class="ok">✓ linear contradicted</td>
+</tr>
+</table>
+<h2>PT · hold</h2><p lang="pt">Usa a leitura do lado esquerdo para decidir se todo o intervalo conta para a permanência.</p>
+<table><tr><th></th><th>47 s</th><th>50 s</th></tr>
+<tr><th>Reference</th>
+<td>hold contradicted</td>
+<td>hold supported</td>
+</tr>
+<tr><th>7B A</th>
+<td class="ok">✓ hold contradicted</td>
+<td>hold contradicted</td>
+</tr>
+<tr><th>7B B</th>
+<td>linear contradicted</td>
+<td>linear contradicted</td>
+</tr>
+<tr><th>0.5B A</th>
+<td>hold supported</td>
+<td class="ok">✓ hold supported</td>
+</tr>
+<tr><th>0.5B B</th>
+<td>span supported</td>
+<td>span supported</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td class="ok">✓ hold contradicted</td>
+<td class="ok">✓ hold supported</td>
+</tr>
+<tr><th>Lexical</th>
+<td class="ok">✓ hold contradicted</td>
+<td class="ok">✓ hold supported</td>
+</tr>
+</table>
+<h2>PT · span</h2><p lang="pt">Mede cada série ininterrupta de acertos desde o primeiro até ao último. Soma essas durações.</p>
+<table><tr><th></th><th>47 s</th><th>50 s</th></tr>
+<tr><th>Reference</th>
+<td>span supported</td>
+<td>span contradicted</td>
+</tr>
+<tr><th>7B A</th>
+<td>span contradicted</td>
+<td class="ok">✓ span contradicted</td>
+</tr>
+<tr><th>7B B</th>
+<td class="ok">✓ span supported</td>
+<td>span supported</td>
+</tr>
+<tr><th>0.5B A</th>
+<td>hold supported</td>
+<td>hold supported</td>
+</tr>
+<tr><th>0.5B B</th>
+<td class="ok">✓ span supported</td>
+<td>span supported</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td class="ok">✓ span supported</td>
+<td class="ok">✓ span contradicted</td>
+</tr>
+<tr><th>Lexical</th>
+<td class="ok">✓ span supported</td>
+<td class="ok">✓ span contradicted</td>
+</tr>
+</table>
+<h2>PT · linear</h2><p lang="pt">Cronometra apenas a parte dentro da faixa de cada rampa entre leituras vizinhas.</p>
+<table><tr><th></th><th>47 s</th><th>50 s</th></tr>
+<tr><th>Reference</th>
+<td>linear supported</td>
+<td>linear contradicted</td>
+</tr>
+<tr><th>7B A</th>
+<td>hold contradicted</td>
+<td>hold contradicted</td>
+</tr>
+<tr><th>7B B</th>
+<td class="ok">✓ linear supported</td>
+<td>linear supported</td>
+</tr>
+<tr><th>0.5B A</th>
+<td>span supported</td>
+<td>span supported</td>
+</tr>
+<tr><th>0.5B B</th>
+<td>span supported</td>
+<td>span supported</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td>span supported</td>
+<td>span contradicted</td>
+</tr>
+<tr><th>Lexical</th>
+<td class="ok">✓ linear supported</td>
+<td class="ok">✓ linear contradicted</td>
+</tr>
+</table>
+</details>
+<details ><summary>F04 &nbsp; · &nbsp; 11 s / 14 s</summary>
+<p>Band / Faixa &nbsp; [11, 15]</p><table>
+<tr><th>time</th><td>0</td><td>24</td><td>27</td><td>34</td><td>38</td><td>41</td><td>46</td><td>80</td></tr>
+<tr><th>signal</th><td>10</td><td>9</td><td>13</td><td>14</td><td>13</td><td>17</td><td>16</td><td>17</td></tr>
+</table>
+<h2>EN · hold</h2><p lang="en">For each step, credit its full duration to the starting sample and sum the credits inside the band.</p>
+<table><tr><th></th><th>11 s</th><th>14 s</th></tr>
+<tr><th>Reference</th>
+<td>hold contradicted</td>
+<td>hold supported</td>
+</tr>
+<tr><th>7B A</th>
+<td class="ok">✓ hold contradicted</td>
+<td>hold contradicted</td>
+</tr>
+<tr><th>7B B</th>
+<td>linear supported</td>
+<td>linear supported</td>
+</tr>
+<tr><th>0.5B A</th>
+<td>span contradicted</td>
+<td>span contradicted</td>
+</tr>
+<tr><th>0.5B B</th>
+<td>linear supported</td>
+<td>linear supported</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td class="ok">✓ hold contradicted</td>
+<td class="ok">✓ hold supported</td>
+</tr>
+<tr><th>Lexical</th>
+<td>ambiguous defer</td>
+<td>ambiguous defer</td>
+</tr>
+</table>
+<h2>EN · span</h2><p lang="en">Remove every gap with an out-of-range reading at either end. How much time survives?</p>
+<table><tr><th></th><th>11 s</th><th>14 s</th></tr>
+<tr><th>Reference</th>
+<td>span supported</td>
+<td>span contradicted</td>
+</tr>
+<tr><th>7B A</th>
+<td>hold contradicted</td>
+<td>hold contradicted</td>
+</tr>
+<tr><th>7B B</th>
+<td>hold supported</td>
+<td>hold supported</td>
+</tr>
+<tr><th>0.5B A</th>
+<td>linear contradicted</td>
+<td class="ok">✓ span contradicted</td>
+</tr>
+<tr><th>0.5B B</th>
+<td>span contradicted</td>
+<td class="ok">✓ span contradicted</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td>ambiguous defer</td>
+<td>ambiguous defer</td>
+</tr>
+<tr><th>Lexical</th>
+<td>ambiguous defer</td>
+<td>ambiguous defer</td>
+</tr>
+</table>
+<h2>EN · linear</h2><p lang="en">Between timestamps let the signal move at a steady rate from one measured level to the next. Count time in the band.</p>
+<table><tr><th></th><th>11 s</th><th>14 s</th></tr>
+<tr><th>Reference</th>
+<td>linear contradicted</td>
+<td>linear supported</td>
+</tr>
+<tr><th>7B A</th>
+<td>linear supported</td>
+<td class="ok">✓ linear supported</td>
+</tr>
+<tr><th>7B B</th>
+<td>hold supported</td>
+<td>hold supported</td>
+</tr>
+<tr><th>0.5B A</th>
+<td>hold contradicted</td>
+<td>span contradicted</td>
+</tr>
+<tr><th>0.5B B</th>
+<td>linear supported</td>
+<td class="ok">✓ linear supported</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td class="ok">✓ linear contradicted</td>
+<td class="ok">✓ linear supported</td>
+</tr>
+<tr><th>Lexical</th>
+<td>ambiguous defer</td>
+<td>ambiguous defer</td>
+</tr>
+</table>
+<h2>PT · hold</h2><p lang="pt">Atribui a duração de cada passo à amostra que o inicia e soma as durações atribuídas à faixa.</p>
+<table><tr><th></th><th>11 s</th><th>14 s</th></tr>
+<tr><th>Reference</th>
+<td>hold contradicted</td>
+<td>hold supported</td>
+</tr>
+<tr><th>7B A</th>
+<td class="ok">✓ hold contradicted</td>
+<td>hold contradicted</td>
+</tr>
+<tr><th>7B B</th>
+<td>hold supported</td>
+<td class="ok">✓ hold supported</td>
+</tr>
+<tr><th>0.5B A</th>
+<td>span contradicted</td>
+<td>span contradicted</td>
+</tr>
+<tr><th>0.5B B</th>
+<td>span supported</td>
+<td>span supported</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td class="ok">✓ hold contradicted</td>
+<td class="ok">✓ hold supported</td>
+</tr>
+<tr><th>Lexical</th>
+<td>ambiguous defer</td>
+<td>ambiguous defer</td>
+</tr>
+</table>
+<h2>PT · span</h2><p lang="pt">Elimina todos os intervalos com uma leitura fora da faixa em qualquer das pontas. Quanto tempo sobra?</p>
+<table><tr><th></th><th>11 s</th><th>14 s</th></tr>
+<tr><th>Reference</th>
+<td>span supported</td>
+<td>span contradicted</td>
+</tr>
+<tr><th>7B A</th>
+<td>linear contradicted</td>
+<td>linear contradicted</td>
+</tr>
+<tr><th>7B B</th>
+<td>hold supported</td>
+<td>hold supported</td>
+</tr>
+<tr><th>0.5B A</th>
+<td>span contradicted</td>
+<td class="ok">✓ span contradicted</td>
+</tr>
+<tr><th>0.5B B</th>
+<td>hold contradicted</td>
+<td>hold contradicted</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td>ambiguous defer</td>
+<td>ambiguous defer</td>
+</tr>
+<tr><th>Lexical</th>
+<td>ambiguous defer</td>
+<td>ambiguous defer</td>
+</tr>
+</table>
+<h2>PT · linear</h2><p lang="pt">Entre registos, faz o sinal passar de um nível medido ao outro a ritmo constante. Conta o tempo na faixa.</p>
+<table><tr><th></th><th>11 s</th><th>14 s</th></tr>
+<tr><th>Reference</th>
+<td>linear contradicted</td>
+<td>linear supported</td>
+</tr>
+<tr><th>7B A</th>
+<td>linear supported</td>
+<td class="ok">✓ linear supported</td>
+</tr>
+<tr><th>7B B</th>
+<td>linear supported</td>
+<td class="ok">✓ linear supported</td>
+</tr>
+<tr><th>0.5B A</th>
+<td>hold contradicted</td>
+<td>span contradicted</td>
+</tr>
+<tr><th>0.5B B</th>
+<td>span supported</td>
+<td>ambiguous defer</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td class="ok">✓ linear contradicted</td>
+<td class="ok">✓ linear supported</td>
+</tr>
+<tr><th>Lexical</th>
+<td>ambiguous defer</td>
+<td>ambiguous defer</td>
+</tr>
+</table>
+</details>
+<details ><summary>F05 &nbsp; · &nbsp; 55 s / 57 s</summary>
+<p>Band / Faixa &nbsp; [12, 16]</p><table>
+<tr><th>time</th><td>0</td><td>21</td><td>23</td><td>42</td><td>61</td><td>66</td><td>78</td><td>80</td></tr>
+<tr><th>signal</th><td>18</td><td>18</td><td>14</td><td>14</td><td>16</td><td>14</td><td>14</td><td>18</td></tr>
+</table>
+<h2>EN · hold</h2><p lang="en">Carry the latest observation forward until a new one arrives. Measure the resulting occupancy.</p>
+<table><tr><th></th><th>55 s</th><th>57 s</th></tr>
+<tr><th>Reference</th>
+<td>hold contradicted</td>
+<td>hold supported</td>
+</tr>
+<tr><th>7B A</th>
+<td>hold supported</td>
+<td class="ok">✓ hold supported</td>
+</tr>
+<tr><th>7B B</th>
+<td>hold supported</td>
+<td class="ok">✓ hold supported</td>
+</tr>
+<tr><th>0.5B A</th>
+<td>unsupported defer</td>
+<td>unsupported defer</td>
+</tr>
+<tr><th>0.5B B</th>
+<td>span contradicted</td>
+<td>span contradicted</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td class="ok">✓ hold contradicted</td>
+<td class="ok">✓ hold supported</td>
+</tr>
+<tr><th>Lexical</th>
+<td class="ok">✓ hold contradicted</td>
+<td class="ok">✓ hold supported</td>
+</tr>
+</table>
+<h2>EN · span</h2><p lang="en">Count a time gap only for two consecutive measurements in range, with no credit for isolated hits.</p>
+<table><tr><th></th><th>55 s</th><th>57 s</th></tr>
+<tr><th>Reference</th>
+<td>span supported</td>
+<td>span contradicted</td>
+</tr>
+<tr><th>7B A</th>
+<td>hold supported</td>
+<td>hold supported</td>
+</tr>
+<tr><th>7B B</th>
+<td>hold supported</td>
+<td>hold supported</td>
+</tr>
+<tr><th>0.5B A</th>
+<td>linear supported</td>
+<td>linear supported</td>
+</tr>
+<tr><th>0.5B B</th>
+<td>span contradicted</td>
+<td class="ok">✓ span contradicted</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td class="ok">✓ span supported</td>
+<td class="ok">✓ span contradicted</td>
+</tr>
+<tr><th>Lexical</th>
+<td class="ok">✓ span supported</td>
+<td class="ok">✓ span contradicted</td>
+</tr>
+</table>
+<h2>EN · linear</h2><p lang="en">Use linear interpolation to locate entry and exit times, then add all time inside.</p>
+<table><tr><th></th><th>55 s</th><th>57 s</th></tr>
+<tr><th>Reference</th>
+<td>linear contradicted</td>
+<td>linear supported</td>
+</tr>
+<tr><th>7B A</th>
+<td>linear supported</td>
+<td class="ok">✓ linear supported</td>
+</tr>
+<tr><th>7B B</th>
+<td>linear supported</td>
+<td class="ok">✓ linear supported</td>
+</tr>
+<tr><th>0.5B A</th>
+<td>hold supported</td>
+<td>hold supported</td>
+</tr>
+<tr><th>0.5B B</th>
+<td>linear supported</td>
+<td class="ok">✓ linear supported</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td class="ok">✓ linear contradicted</td>
+<td class="ok">✓ linear supported</td>
+</tr>
+<tr><th>Lexical</th>
+<td class="ok">✓ linear contradicted</td>
+<td class="ok">✓ linear supported</td>
+</tr>
+</table>
+<h2>PT · hold</h2><p lang="pt">Transporta a observação mais recente até chegar uma nova. Mede a ocupação resultante.</p>
+<table><tr><th></th><th>55 s</th><th>57 s</th></tr>
+<tr><th>Reference</th>
+<td>hold contradicted</td>
+<td>hold supported</td>
+</tr>
+<tr><th>7B A</th>
+<td>hold supported</td>
+<td class="ok">✓ hold supported</td>
+</tr>
+<tr><th>7B B</th>
+<td>hold supported</td>
+<td class="ok">✓ hold supported</td>
+</tr>
+<tr><th>0.5B A</th>
+<td>linear supported</td>
+<td>linear supported</td>
+</tr>
+<tr><th>0.5B B</th>
+<td>span contradicted</td>
+<td>span contradicted</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td class="ok">✓ hold contradicted</td>
+<td class="ok">✓ hold supported</td>
+</tr>
+<tr><th>Lexical</th>
+<td class="ok">✓ hold contradicted</td>
+<td class="ok">✓ hold supported</td>
+</tr>
+</table>
+<h2>PT · span</h2><p lang="pt">Conta o tempo entre duas leituras consecutivas na faixa e ignora acertos isolados.</p>
+<table><tr><th></th><th>55 s</th><th>57 s</th></tr>
+<tr><th>Reference</th>
+<td>span supported</td>
+<td>span contradicted</td>
+</tr>
+<tr><th>7B A</th>
+<td>hold supported</td>
+<td>hold supported</td>
+</tr>
+<tr><th>7B B</th>
+<td>hold supported</td>
+<td>hold supported</td>
+</tr>
+<tr><th>0.5B A</th>
+<td>linear supported</td>
+<td>linear supported</td>
+</tr>
+<tr><th>0.5B B</th>
+<td>span contradicted</td>
+<td class="ok">✓ span contradicted</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td class="ok">✓ span supported</td>
+<td class="ok">✓ span contradicted</td>
+</tr>
+<tr><th>Lexical</th>
+<td class="ok">✓ span supported</td>
+<td class="ok">✓ span contradicted</td>
+</tr>
+</table>
+<h2>PT · linear</h2><p lang="pt">Usa interpolação linear para localizar entradas e saídas e soma todo o tempo no interior.</p>
+<table><tr><th></th><th>55 s</th><th>57 s</th></tr>
+<tr><th>Reference</th>
+<td>linear contradicted</td>
+<td>linear supported</td>
+</tr>
+<tr><th>7B A</th>
+<td>linear supported</td>
+<td class="ok">✓ linear supported</td>
+</tr>
+<tr><th>7B B</th>
+<td>linear supported</td>
+<td class="ok">✓ linear supported</td>
+</tr>
+<tr><th>0.5B A</th>
+<td>hold supported</td>
+<td>hold supported</td>
+</tr>
+<tr><th>0.5B B</th>
+<td>linear supported</td>
+<td class="ok">✓ linear supported</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td class="ok">✓ linear contradicted</td>
+<td class="ok">✓ linear supported</td>
+</tr>
+<tr><th>Lexical</th>
+<td class="ok">✓ linear contradicted</td>
+<td class="ok">✓ linear supported</td>
+</tr>
+</table>
+</details>
+<details ><summary>F06 &nbsp; · &nbsp; 20 s / 25 s</summary>
+<p>Band / Faixa &nbsp; [13, 17]</p><table>
+<tr><th>time</th><td>0</td><td>11</td><td>44</td><td>49</td><td>69</td><td>74</td><td>78</td><td>80</td></tr>
+<tr><th>signal</th><td>12</td><td>12</td><td>11</td><td>15</td><td>15</td><td>19</td><td>18</td><td>18</td></tr>
+</table>
+<h2>EN · hold</h2><p lang="en">The sample at the beginning of a gap controls its entire contribution. Find the total in range.</p>
+<table><tr><th></th><th>20 s</th><th>25 s</th></tr>
+<tr><th>Reference</th>
+<td>hold contradicted</td>
+<td>hold supported</td>
+</tr>
+<tr><th>7B A</th>
+<td>hold supported</td>
+<td class="ok">✓ hold supported</td>
+</tr>
+<tr><th>7B B</th>
+<td>hold supported</td>
+<td class="ok">✓ hold supported</td>
+</tr>
+<tr><th>0.5B A</th>
+<td>span supported</td>
+<td>span supported</td>
+</tr>
+<tr><th>0.5B B</th>
+<td class="ok">✓ hold contradicted</td>
+<td>span contradicted</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td class="ok">✓ hold contradicted</td>
+<td class="ok">✓ hold supported</td>
+</tr>
+<tr><th>Lexical</th>
+<td class="ok">✓ hold contradicted</td>
+<td class="ok">✓ hold supported</td>
+</tr>
+</table>
+<h2>EN · span</h2><p lang="en">Require an in-band pair of endpoints for a gap to contribute its length. Sum all qualifying gaps.</p>
+<table><tr><th></th><th>20 s</th><th>25 s</th></tr>
+<tr><th>Reference</th>
+<td>span supported</td>
+<td>span contradicted</td>
+</tr>
+<tr><th>7B A</th>
+<td class="ok">✓ span supported</td>
+<td>span supported</td>
+</tr>
+<tr><th>7B B</th>
+<td>linear contradicted</td>
+<td>linear contradicted</td>
+</tr>
+<tr><th>0.5B A</th>
+<td class="ok">✓ span supported</td>
+<td>span supported</td>
+</tr>
+<tr><th>0.5B B</th>
+<td>hold contradicted</td>
+<td class="ok">✓ span contradicted</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td class="ok">✓ span supported</td>
+<td class="ok">✓ span contradicted</td>
+</tr>
+<tr><th>Lexical</th>
+<td class="ok">✓ span supported</td>
+<td class="ok">✓ span contradicted</td>
+</tr>
+</table>
+<h2>EN · linear</h2><p lang="en">Connect adjacent observations with a line segment and keep its horizontal extent inside the strip.</p>
+<table><tr><th></th><th>20 s</th><th>25 s</th></tr>
+<tr><th>Reference</th>
+<td>linear contradicted</td>
+<td>linear supported</td>
+</tr>
+<tr><th>7B A</th>
+<td>linear supported</td>
+<td class="ok">✓ linear supported</td>
+</tr>
+<tr><th>7B B</th>
+<td>linear supported</td>
+<td class="ok">✓ linear supported</td>
+</tr>
+<tr><th>0.5B A</th>
+<td>span supported</td>
+<td>span supported</td>
+</tr>
+<tr><th>0.5B B</th>
+<td>span contradicted</td>
+<td>span contradicted</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td class="ok">✓ linear contradicted</td>
+<td class="ok">✓ linear supported</td>
+</tr>
+<tr><th>Lexical</th>
+<td>ambiguous defer</td>
+<td>ambiguous defer</td>
+</tr>
+</table>
+<h2>PT · hold</h2><p lang="pt">A amostra no início de cada intervalo determina a sua contribuição integral para o tempo na faixa.</p>
+<table><tr><th></th><th>20 s</th><th>25 s</th></tr>
+<tr><th>Reference</th>
+<td>hold contradicted</td>
+<td>hold supported</td>
+</tr>
+<tr><th>7B A</th>
+<td>linear supported</td>
+<td>linear supported</td>
+</tr>
+<tr><th>7B B</th>
+<td>linear supported</td>
+<td>linear supported</td>
+</tr>
+<tr><th>0.5B A</th>
+<td>span supported</td>
+<td>span supported</td>
+</tr>
+<tr><th>0.5B B</th>
+<td class="ok">✓ hold contradicted</td>
+<td>hold contradicted</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td class="ok">✓ hold contradicted</td>
+<td class="ok">✓ hold supported</td>
+</tr>
+<tr><th>Lexical</th>
+<td>unsupported defer</td>
+<td>unsupported defer</td>
+</tr>
+</table>
+<h2>PT · span</h2><p lang="pt">Exige que os dois extremos estejam na faixa para contar a duração do intervalo. Soma os intervalos elegíveis.</p>
+<table><tr><th></th><th>20 s</th><th>25 s</th></tr>
+<tr><th>Reference</th>
+<td>span supported</td>
+<td>span contradicted</td>
+</tr>
+<tr><th>7B A</th>
+<td class="ok">✓ span supported</td>
+<td>span supported</td>
+</tr>
+<tr><th>7B B</th>
+<td class="ok">✓ span supported</td>
+<td>span supported</td>
+</tr>
+<tr><th>0.5B A</th>
+<td class="ok">✓ span supported</td>
+<td>span supported</td>
+</tr>
+<tr><th>0.5B B</th>
+<td>hold contradicted</td>
+<td class="ok">✓ span contradicted</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td class="ok">✓ span supported</td>
+<td class="ok">✓ span contradicted</td>
+</tr>
+<tr><th>Lexical</th>
+<td class="ok">✓ span supported</td>
+<td class="ok">✓ span contradicted</td>
+</tr>
+</table>
+<h2>PT · linear</h2><p lang="pt">Liga observações adjacentes por um segmento de reta e conserva a sua extensão horizontal dentro da faixa.</p>
+<table><tr><th></th><th>20 s</th><th>25 s</th></tr>
+<tr><th>Reference</th>
+<td>linear contradicted</td>
+<td>linear supported</td>
+</tr>
+<tr><th>7B A</th>
+<td>linear supported</td>
+<td class="ok">✓ linear supported</td>
+</tr>
+<tr><th>7B B</th>
+<td>linear supported</td>
+<td class="ok">✓ linear supported</td>
+</tr>
+<tr><th>0.5B A</th>
+<td>span supported</td>
+<td>span supported</td>
+</tr>
+<tr><th>0.5B B</th>
+<td>span contradicted</td>
+<td>span contradicted</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td class="ok">✓ linear contradicted</td>
+<td class="ok">✓ linear supported</td>
+</tr>
+<tr><th>Lexical</th>
+<td class="ok">✓ linear contradicted</td>
+<td class="ok">✓ linear supported</td>
+</tr>
+</table>
+</details>
+<details ><summary>F07 &nbsp; · &nbsp; 64 s / 68 s</summary>
+<p>Band / Faixa &nbsp; [14, 18]</p><table>
+<tr><th>time</th><td>0</td><td>4</td><td>8</td><td>12</td><td>16</td><td>73</td><td>76</td><td>80</td></tr>
+<tr><th>signal</th><td>21</td><td>21</td><td>20</td><td>18</td><td>18</td><td>17</td><td>18</td><td>20</td></tr>
+</table>
+<h2>EN · hold</h2><p lang="en">Each recorded value persists up to the next observation. How long does that signal lie in the band?</p>
+<table><tr><th></th><th>64 s</th><th>68 s</th></tr>
+<tr><th>Reference</th>
+<td>hold contradicted</td>
+<td>hold supported</td>
+</tr>
+<tr><th>7B A</th>
+<td>hold supported</td>
+<td class="ok">✓ hold supported</td>
+</tr>
+<tr><th>7B B</th>
+<td>hold supported</td>
+<td class="ok">✓ hold supported</td>
+</tr>
+<tr><th>0.5B A</th>
+<td>span supported</td>
+<td>span supported</td>
+</tr>
+<tr><th>0.5B B</th>
+<td>hold supported</td>
+<td class="ok">✓ hold supported</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td>ambiguous defer</td>
+<td>ambiguous defer</td>
+</tr>
+<tr><th>Lexical</th>
+<td class="ok">✓ hold contradicted</td>
+<td class="ok">✓ hold supported</td>
+</tr>
+</table>
+<h2>EN · span</h2><p lang="en">Accept the elapsed time between adjacent readings exactly when the two readings pass the band test.</p>
+<table><tr><th></th><th>64 s</th><th>68 s</th></tr>
+<tr><th>Reference</th>
+<td>span supported</td>
+<td>span contradicted</td>
+</tr>
+<tr><th>7B A</th>
+<td>hold supported</td>
+<td>hold supported</td>
+</tr>
+<tr><th>7B B</th>
+<td>hold contradicted</td>
+<td>hold contradicted</td>
+</tr>
+<tr><th>0.5B A</th>
+<td class="ok">✓ span supported</td>
+<td>span supported</td>
+</tr>
+<tr><th>0.5B B</th>
+<td class="ok">✓ span supported</td>
+<td>span supported</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td class="ok">✓ span supported</td>
+<td class="ok">✓ span contradicted</td>
+</tr>
+<tr><th>Lexical</th>
+<td>ambiguous defer</td>
+<td>ambiguous defer</td>
+</tr>
+</table>
+<h2>EN · linear</h2><p lang="en">Assume an affine path on each gap. Accumulate the duration of its intersection with the band.</p>
+<table><tr><th></th><th>64 s</th><th>68 s</th></tr>
+<tr><th>Reference</th>
+<td>linear supported</td>
+<td>linear contradicted</td>
+</tr>
+<tr><th>7B A</th>
+<td class="ok">✓ linear supported</td>
+<td>linear supported</td>
+</tr>
+<tr><th>7B B</th>
+<td class="ok">✓ linear supported</td>
+<td>linear supported</td>
+</tr>
+<tr><th>0.5B A</th>
+<td>span supported</td>
+<td>span supported</td>
+</tr>
+<tr><th>0.5B B</th>
+<td>span supported</td>
+<td>span supported</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td>span supported</td>
+<td>span contradicted</td>
+</tr>
+<tr><th>Lexical</th>
+<td class="ok">✓ linear supported</td>
+<td class="ok">✓ linear contradicted</td>
+</tr>
+</table>
+<h2>PT · hold</h2><p lang="pt">Cada valor registado persiste até à próxima observação. Quanto tempo fica esse sinal na faixa?</p>
+<table><tr><th></th><th>64 s</th><th>68 s</th></tr>
+<tr><th>Reference</th>
+<td>hold contradicted</td>
+<td>hold supported</td>
+</tr>
+<tr><th>7B A</th>
+<td>hold supported</td>
+<td class="ok">✓ hold supported</td>
+</tr>
+<tr><th>7B B</th>
+<td class="ok">✓ hold contradicted</td>
+<td>hold contradicted</td>
+</tr>
+<tr><th>0.5B A</th>
+<td>span supported</td>
+<td>span supported</td>
+</tr>
+<tr><th>0.5B B</th>
+<td>hold supported</td>
+<td class="ok">✓ hold supported</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td>ambiguous defer</td>
+<td>ambiguous defer</td>
+</tr>
+<tr><th>Lexical</th>
+<td class="ok">✓ hold contradicted</td>
+<td class="ok">✓ hold supported</td>
+</tr>
+</table>
+<h2>PT · span</h2><p lang="pt">Aceita o tempo entre registos adjacentes precisamente quando os dois registos passam o teste da faixa.</p>
+<table><tr><th></th><th>64 s</th><th>68 s</th></tr>
+<tr><th>Reference</th>
+<td>span supported</td>
+<td>span contradicted</td>
+</tr>
+<tr><th>7B A</th>
+<td class="ok">✓ span supported</td>
+<td>span supported</td>
+</tr>
+<tr><th>7B B</th>
+<td>hold contradicted</td>
+<td class="ok">✓ span contradicted</td>
+</tr>
+<tr><th>0.5B A</th>
+<td class="ok">✓ span supported</td>
+<td>span supported</td>
+</tr>
+<tr><th>0.5B B</th>
+<td>hold supported</td>
+<td>hold supported</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td class="ok">✓ span supported</td>
+<td class="ok">✓ span contradicted</td>
+</tr>
+<tr><th>Lexical</th>
+<td>ambiguous defer</td>
+<td>ambiguous defer</td>
+</tr>
+</table>
+<h2>PT · linear</h2><p lang="pt">Admite uma trajetória afim em cada intervalo. Acumula a duração da interseção com a faixa.</p>
+<table><tr><th></th><th>64 s</th><th>68 s</th></tr>
+<tr><th>Reference</th>
+<td>linear supported</td>
+<td>linear contradicted</td>
+</tr>
+<tr><th>7B A</th>
+<td class="ok">✓ linear supported</td>
+<td>linear supported</td>
+</tr>
+<tr><th>7B B</th>
+<td class="ok">✓ linear supported</td>
+<td>linear supported</td>
+</tr>
+<tr><th>0.5B A</th>
+<td>span supported</td>
+<td>span supported</td>
+</tr>
+<tr><th>0.5B B</th>
+<td>hold supported</td>
+<td>hold supported</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td class="ok">✓ linear supported</td>
+<td class="ok">✓ linear contradicted</td>
+</tr>
+<tr><th>Lexical</th>
+<td class="ok">✓ linear supported</td>
+<td class="ok">✓ linear contradicted</td>
+</tr>
+</table>
+</details>
+<details ><summary>F08 &nbsp; · &nbsp; 28 s / 30 s</summary>
+<p>Band / Faixa &nbsp; [8, 12]</p><table>
+<tr><th>time</th><td>0</td><td>48</td><td>52</td><td>64</td><td>68</td><td>69</td><td>76</td><td>80</td></tr>
+<tr><th>signal</th><td>14</td><td>14</td><td>10</td><td>11</td><td>9</td><td>12</td><td>11</td><td>10</td></tr>
+</table>
+<h2>EN · hold</h2><p lang="en">When the opening reading qualifies, count everything until the next sample. Otherwise count nothing.</p>
+<table><tr><th></th><th>28 s</th><th>30 s</th></tr>
+<tr><th>Reference</th>
+<td>hold supported</td>
+<td>hold contradicted</td>
+</tr>
+<tr><th>7B A</th>
+<td>hold contradicted</td>
+<td class="ok">✓ hold contradicted</td>
+</tr>
+<tr><th>7B B</th>
+<td class="ok">✓ hold supported</td>
+<td>hold supported</td>
+</tr>
+<tr><th>0.5B A</th>
+<td class="ok">✓ hold supported</td>
+<td>hold supported</td>
+</tr>
+<tr><th>0.5B B</th>
+<td>span supported</td>
+<td>span supported</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td class="ok">✓ hold supported</td>
+<td class="ok">✓ hold contradicted</td>
+</tr>
+<tr><th>Lexical</th>
+<td class="ok">✓ hold supported</td>
+<td class="ok">✓ hold contradicted</td>
+</tr>
+</table>
+<h2>EN · span</h2><p lang="en">Only gaps bounded on each side by a qualifying observation count. What is their combined length?</p>
+<table><tr><th></th><th>28 s</th><th>30 s</th></tr>
+<tr><th>Reference</th>
+<td>span supported</td>
+<td>span contradicted</td>
+</tr>
+<tr><th>7B A</th>
+<td>hold contradicted</td>
+<td>hold contradicted</td>
+</tr>
+<tr><th>7B B</th>
+<td>hold supported</td>
+<td>hold supported</td>
+</tr>
+<tr><th>0.5B A</th>
+<td>linear supported</td>
+<td>linear supported</td>
+</tr>
+<tr><th>0.5B B</th>
+<td class="ok">✓ span supported</td>
+<td>span supported</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td>ambiguous defer</td>
+<td>ambiguous defer</td>
+</tr>
+<tr><th>Lexical</th>
+<td>ambiguous defer</td>
+<td>ambiguous defer</td>
+</tr>
+</table>
+<h2>EN · linear</h2><p lang="en">Draw a polyline through the data and measure the time it spends between the limits.</p>
+<table><tr><th></th><th>28 s</th><th>30 s</th></tr>
+<tr><th>Reference</th>
+<td>linear contradicted</td>
+<td>linear supported</td>
+</tr>
+<tr><th>7B A</th>
+<td>linear supported</td>
+<td class="ok">✓ linear supported</td>
+</tr>
+<tr><th>7B B</th>
+<td>linear supported</td>
+<td class="ok">✓ linear supported</td>
+</tr>
+<tr><th>0.5B A</th>
+<td>linear supported</td>
+<td class="ok">✓ linear supported</td>
+</tr>
+<tr><th>0.5B B</th>
+<td>span supported</td>
+<td>span supported</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td>ambiguous defer</td>
+<td>ambiguous defer</td>
+</tr>
+<tr><th>Lexical</th>
+<td class="ok">✓ linear contradicted</td>
+<td class="ok">✓ linear supported</td>
+</tr>
+</table>
+<h2>PT · hold</h2><p lang="pt">Se a leitura de abertura estiver na faixa, conta tudo até à próxima amostra. Caso contrário, conta zero.</p>
+<table><tr><th></th><th>28 s</th><th>30 s</th></tr>
+<tr><th>Reference</th>
+<td>hold supported</td>
+<td>hold contradicted</td>
+</tr>
+<tr><th>7B A</th>
+<td>hold contradicted</td>
+<td class="ok">✓ hold contradicted</td>
+</tr>
+<tr><th>7B B</th>
+<td class="ok">✓ hold supported</td>
+<td>hold supported</td>
+</tr>
+<tr><th>0.5B A</th>
+<td class="ok">✓ hold supported</td>
+<td>hold supported</td>
+</tr>
+<tr><th>0.5B B</th>
+<td>span supported</td>
+<td>span supported</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td class="ok">✓ hold supported</td>
+<td class="ok">✓ hold contradicted</td>
+</tr>
+<tr><th>Lexical</th>
+<td class="ok">✓ hold supported</td>
+<td class="ok">✓ hold contradicted</td>
+</tr>
+</table>
+<h2>PT · span</h2><p lang="pt">Conta apenas intervalos delimitados de cada lado por uma observação na faixa. Qual é a duração total?</p>
+<table><tr><th></th><th>28 s</th><th>30 s</th></tr>
+<tr><th>Reference</th>
+<td>span supported</td>
+<td>span contradicted</td>
+</tr>
+<tr><th>7B A</th>
+<td>hold contradicted</td>
+<td>hold contradicted</td>
+</tr>
+<tr><th>7B B</th>
+<td class="ok">✓ span supported</td>
+<td>span supported</td>
+</tr>
+<tr><th>0.5B A</th>
+<td>hold supported</td>
+<td>hold supported</td>
+</tr>
+<tr><th>0.5B B</th>
+<td class="ok">✓ span supported</td>
+<td>span supported</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td>ambiguous defer</td>
+<td>ambiguous defer</td>
+</tr>
+<tr><th>Lexical</th>
+<td>ambiguous defer</td>
+<td>ambiguous defer</td>
+</tr>
+</table>
+<h2>PT · linear</h2><p lang="pt">Traça uma poligonal pelos dados e mede o tempo que passa entre os limites.</p>
+<table><tr><th></th><th>28 s</th><th>30 s</th></tr>
+<tr><th>Reference</th>
+<td>linear contradicted</td>
+<td>linear supported</td>
+</tr>
+<tr><th>7B A</th>
+<td>linear supported</td>
+<td class="ok">✓ linear supported</td>
+</tr>
+<tr><th>7B B</th>
+<td>linear supported</td>
+<td class="ok">✓ linear supported</td>
+</tr>
+<tr><th>0.5B A</th>
+<td>span supported</td>
+<td>span supported</td>
+</tr>
+<tr><th>0.5B B</th>
+<td>span supported</td>
+<td>span supported</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td>ambiguous defer</td>
+<td>ambiguous defer</td>
+</tr>
+<tr><th>Lexical</th>
+<td class="ok">✓ linear contradicted</td>
+<td class="ok">✓ linear supported</td>
+</tr>
+</table>
+</details>
+<details ><summary>F09 &nbsp; · &nbsp; 14 s / 18 s</summary>
+<p>Band / Faixa &nbsp; [9, 13]</p><table>
+<tr><th>time</th><td>0</td><td>57</td><td>59</td><td>62</td><td>73</td><td>77</td><td>79</td><td>80</td></tr>
+<tr><th>signal</th><td>16</td><td>15</td><td>13</td><td>12</td><td>9</td><td>7</td><td>6</td><td>8</td></tr>
+</table>
+<h2>EN · hold</h2><p lang="en">Keep the signal frozen at each measured level until the next update. Add up its time in range.</p>
+<table><tr><th></th><th>14 s</th><th>18 s</th></tr>
+<tr><th>Reference</th>
+<td>hold contradicted</td>
+<td>hold supported</td>
+</tr>
+<tr><th>7B A</th>
+<td>hold supported</td>
+<td class="ok">✓ hold supported</td>
+</tr>
+<tr><th>7B B</th>
+<td>hold supported</td>
+<td class="ok">✓ hold supported</td>
+</tr>
+<tr><th>0.5B A</th>
+<td>span contradicted</td>
+<td>span contradicted</td>
+</tr>
+<tr><th>0.5B B</th>
+<td>span contradicted</td>
+<td>linear contradicted</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td class="ok">✓ hold contradicted</td>
+<td class="ok">✓ hold supported</td>
+</tr>
+<tr><th>Lexical</th>
+<td class="ok">✓ hold contradicted</td>
+<td class="ok">✓ hold supported</td>
+</tr>
+</table>
+<h2>EN · span</h2><p lang="en">Sum the lengths of gaps whose starting and ending measurements are in range.</p>
+<table><tr><th></th><th>14 s</th><th>18 s</th></tr>
+<tr><th>Reference</th>
+<td>span supported</td>
+<td>span contradicted</td>
+</tr>
+<tr><th>7B A</th>
+<td class="ok">✓ span supported</td>
+<td>span supported</td>
+</tr>
+<tr><th>7B B</th>
+<td>hold supported</td>
+<td>hold supported</td>
+</tr>
+<tr><th>0.5B A</th>
+<td>linear supported</td>
+<td>linear supported</td>
+</tr>
+<tr><th>0.5B B</th>
+<td>span contradicted</td>
+<td class="ok">✓ span contradicted</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td class="ok">✓ span supported</td>
+<td class="ok">✓ span contradicted</td>
+</tr>
+<tr><th>Lexical</th>
+<td>ambiguous defer</td>
+<td>ambiguous defer</td>
+</tr>
+</table>
+<h2>EN · linear</h2><p lang="en">Interpolate at constant velocity along each gap, counting fractional intervals inside the band.</p>
+<table><tr><th></th><th>14 s</th><th>18 s</th></tr>
+<tr><th>Reference</th>
+<td>linear supported</td>
+<td>linear contradicted</td>
+</tr>
+<tr><th>7B A</th>
+<td class="ok">✓ linear supported</td>
+<td>linear supported</td>
+</tr>
+<tr><th>7B B</th>
+<td class="ok">✓ linear supported</td>
+<td>linear supported</td>
+</tr>
+<tr><th>0.5B A</th>
+<td>hold contradicted</td>
+<td>span contradicted</td>
+</tr>
+<tr><th>0.5B B</th>
+<td>span contradicted</td>
+<td>span contradicted</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td class="ok">✓ linear supported</td>
+<td class="ok">✓ linear contradicted</td>
+</tr>
+<tr><th>Lexical</th>
+<td class="ok">✓ linear supported</td>
+<td class="ok">✓ linear contradicted</td>
+</tr>
+</table>
+<h2>PT · hold</h2><p lang="pt">Deixa o sinal fixo em cada nível medido até à próxima atualização. Soma o tempo na faixa.</p>
+<table><tr><th></th><th>14 s</th><th>18 s</th></tr>
+<tr><th>Reference</th>
+<td>hold contradicted</td>
+<td>hold supported</td>
+</tr>
+<tr><th>7B A</th>
+<td>span supported</td>
+<td>span supported</td>
+</tr>
+<tr><th>7B B</th>
+<td class="ok">✓ hold contradicted</td>
+<td>hold contradicted</td>
+</tr>
+<tr><th>0.5B A</th>
+<td class="ok">✓ hold contradicted</td>
+<td>span contradicted</td>
+</tr>
+<tr><th>0.5B B</th>
+<td>span contradicted</td>
+<td>span contradicted</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td>linear supported</td>
+<td>linear contradicted</td>
+</tr>
+<tr><th>Lexical</th>
+<td>ambiguous defer</td>
+<td>ambiguous defer</td>
+</tr>
+</table>
+<h2>PT · span</h2><p lang="pt">Soma a duração dos intervalos cujas medições inicial e final estão na faixa.</p>
+<table><tr><th></th><th>14 s</th><th>18 s</th></tr>
+<tr><th>Reference</th>
+<td>span supported</td>
+<td>span contradicted</td>
+</tr>
+<tr><th>7B A</th>
+<td>linear supported</td>
+<td>linear supported</td>
+</tr>
+<tr><th>7B B</th>
+<td class="ok">✓ span supported</td>
+<td>span supported</td>
+</tr>
+<tr><th>0.5B A</th>
+<td>linear supported</td>
+<td class="ok">✓ span contradicted</td>
+</tr>
+<tr><th>0.5B B</th>
+<td>span contradicted</td>
+<td class="ok">✓ span contradicted</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td class="ok">✓ span supported</td>
+<td class="ok">✓ span contradicted</td>
+</tr>
+<tr><th>Lexical</th>
+<td>ambiguous defer</td>
+<td>ambiguous defer</td>
+</tr>
+</table>
+<h2>PT · linear</h2><p lang="pt">Interpola a velocidade constante em cada intervalo e inclui frações de intervalo dentro da faixa.</p>
+<table><tr><th></th><th>14 s</th><th>18 s</th></tr>
+<tr><th>Reference</th>
+<td>linear supported</td>
+<td>linear contradicted</td>
+</tr>
+<tr><th>7B A</th>
+<td class="ok">✓ linear supported</td>
+<td>linear supported</td>
+</tr>
+<tr><th>7B B</th>
+<td class="ok">✓ linear supported</td>
+<td>linear supported</td>
+</tr>
+<tr><th>0.5B A</th>
+<td class="ok">✓ linear supported</td>
+<td>linear supported</td>
+</tr>
+<tr><th>0.5B B</th>
+<td>span contradicted</td>
+<td>span contradicted</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td class="ok">✓ linear supported</td>
+<td class="ok">✓ linear contradicted</td>
+</tr>
+<tr><th>Lexical</th>
+<td class="ok">✓ linear supported</td>
+<td class="ok">✓ linear contradicted</td>
+</tr>
+</table>
+</details>
+<details ><summary>F10 &nbsp; · &nbsp; 61 s / 64 s</summary>
+<p>Band / Faixa &nbsp; [10, 14]</p><table>
+<tr><th>time</th><td>0</td><td>13</td><td>19</td><td>34</td><td>41</td><td>76</td><td>77</td><td>80</td></tr>
+<tr><th>signal</th><td>17</td><td>16</td><td>12</td><td>11</td><td>11</td><td>11</td><td>14</td><td>12</td></tr>
+</table>
+<h2>EN · hold</h2><p lang="en">Attribute every second between observations to the earlier value. Count those assigned to values in the band.</p>
+<table><tr><th></th><th>61 s</th><th>64 s</th></tr>
+<tr><th>Reference</th>
+<td>hold supported</td>
+<td>hold contradicted</td>
+</tr>
+<tr><th>7B A</th>
+<td class="ok">✓ hold supported</td>
+<td>hold supported</td>
+</tr>
+<tr><th>7B B</th>
+<td>span supported</td>
+<td>span supported</td>
+</tr>
+<tr><th>0.5B A</th>
+<td>linear supported</td>
+<td>linear supported</td>
+</tr>
+<tr><th>0.5B B</th>
+<td>span contradicted</td>
+<td>span contradicted</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td>linear contradicted</td>
+<td>linear supported</td>
+</tr>
+<tr><th>Lexical</th>
+<td class="ok">✓ hold supported</td>
+<td class="ok">✓ hold contradicted</td>
+</tr>
+</table>
+<h2>EN · span</h2><p lang="en">Keep gaps between consecutive hits only. A single miss breaks the run. Sum the kept time.</p>
+<table><tr><th></th><th>61 s</th><th>64 s</th></tr>
+<tr><th>Reference</th>
+<td>span supported</td>
+<td>span contradicted</td>
+</tr>
+<tr><th>7B A</th>
+<td>hold supported</td>
+<td>hold supported</td>
+</tr>
+<tr><th>7B B</th>
+<td class="ok">✓ span supported</td>
+<td>span supported</td>
+</tr>
+<tr><th>0.5B A</th>
+<td>linear supported</td>
+<td>linear supported</td>
+</tr>
+<tr><th>0.5B B</th>
+<td>span contradicted</td>
+<td class="ok">✓ span contradicted</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td class="ok">✓ span supported</td>
+<td class="ok">✓ span contradicted</td>
+</tr>
+<tr><th>Lexical</th>
+<td class="ok">✓ span supported</td>
+<td class="ok">✓ span contradicted</td>
+</tr>
+</table>
+<h2>EN · linear</h2><p lang="en">Assume a straight connection on every gap and time the portions within the band.</p>
+<table><tr><th></th><th>61 s</th><th>64 s</th></tr>
+<tr><th>Reference</th>
+<td>linear contradicted</td>
+<td>linear supported</td>
+</tr>
+<tr><th>7B A</th>
+<td>linear supported</td>
+<td class="ok">✓ linear supported</td>
+</tr>
+<tr><th>7B B</th>
+<td>linear supported</td>
+<td class="ok">✓ linear supported</td>
+</tr>
+<tr><th>0.5B A</th>
+<td>unsupported defer</td>
+<td>unsupported defer</td>
+</tr>
+<tr><th>0.5B B</th>
+<td>span contradicted</td>
+<td>span contradicted</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td class="ok">✓ linear contradicted</td>
+<td class="ok">✓ linear supported</td>
+</tr>
+<tr><th>Lexical</th>
+<td class="ok">✓ linear contradicted</td>
+<td class="ok">✓ linear supported</td>
+</tr>
+</table>
+<h2>PT · hold</h2><p lang="pt">Atribui cada segundo entre observações ao valor anterior. Conta os segundos atribuídos a valores na faixa.</p>
+<table><tr><th></th><th>61 s</th><th>64 s</th></tr>
+<tr><th>Reference</th>
+<td>hold supported</td>
+<td>hold contradicted</td>
+</tr>
+<tr><th>7B A</th>
+<td class="ok">✓ hold supported</td>
+<td>hold supported</td>
+</tr>
+<tr><th>7B B</th>
+<td class="ok">✓ hold supported</td>
+<td>hold supported</td>
+</tr>
+<tr><th>0.5B A</th>
+<td>linear supported</td>
+<td>linear contradicted</td>
+</tr>
+<tr><th>0.5B B</th>
+<td>span contradicted</td>
+<td>span contradicted</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td>linear contradicted</td>
+<td>linear supported</td>
+</tr>
+<tr><th>Lexical</th>
+<td class="ok">✓ hold supported</td>
+<td class="ok">✓ hold contradicted</td>
+</tr>
+</table>
+<h2>PT · span</h2><p lang="pt">Guarda apenas intervalos entre acertos consecutivos. Uma falha interrompe a série. Soma o tempo guardado.</p>
+<table><tr><th></th><th>61 s</th><th>64 s</th></tr>
+<tr><th>Reference</th>
+<td>span supported</td>
+<td>span contradicted</td>
+</tr>
+<tr><th>7B A</th>
+<td>hold supported</td>
+<td>hold supported</td>
+</tr>
+<tr><th>7B B</th>
+<td class="ok">✓ span supported</td>
+<td>span supported</td>
+</tr>
+<tr><th>0.5B A</th>
+<td>linear supported</td>
+<td>linear supported</td>
+</tr>
+<tr><th>0.5B B</th>
+<td>span contradicted</td>
+<td class="ok">✓ span contradicted</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td class="ok">✓ span supported</td>
+<td class="ok">✓ span contradicted</td>
+</tr>
+<tr><th>Lexical</th>
+<td class="ok">✓ span supported</td>
+<td class="ok">✓ span contradicted</td>
+</tr>
+</table>
+<h2>PT · linear</h2><p lang="pt">Supõe uma reta entre cada par de amostras adjacentes e mede a duração das partes na faixa.</p>
+<table><tr><th></th><th>61 s</th><th>64 s</th></tr>
+<tr><th>Reference</th>
+<td>linear contradicted</td>
+<td>linear supported</td>
+</tr>
+<tr><th>7B A</th>
+<td>linear supported</td>
+<td class="ok">✓ linear supported</td>
+</tr>
+<tr><th>7B B</th>
+<td>linear supported</td>
+<td class="ok">✓ linear supported</td>
+</tr>
+<tr><th>0.5B A</th>
+<td>linear supported</td>
+<td class="ok">✓ linear supported</td>
+</tr>
+<tr><th>0.5B B</th>
+<td>span contradicted</td>
+<td>span contradicted</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td class="ok">✓ linear contradicted</td>
+<td class="ok">✓ linear supported</td>
+</tr>
+<tr><th>Lexical</th>
+<td class="ok">✓ linear contradicted</td>
+<td class="ok">✓ linear supported</td>
+</tr>
+</table>
+</details>
+<details ><summary>F11 &nbsp; · &nbsp; 68 s / 71 s</summary>
+<p>Band / Faixa &nbsp; [11, 15]</p><table>
+<tr><th>time</th><td>0</td><td>4</td><td>6</td><td>9</td><td>16</td><td>70</td><td>77</td><td>80</td></tr>
+<tr><th>signal</th><td>18</td><td>17</td><td>17</td><td>13</td><td>13</td><td>12</td><td>13</td><td>9</td></tr>
+</table>
+<h2>EN · hold</h2><p lang="en">Use zero order hold from each timestamp up to the next. Find the time spent inside the band.</p>
+<table><tr><th></th><th>68 s</th><th>71 s</th></tr>
+<tr><th>Reference</th>
+<td>hold contradicted</td>
+<td>hold supported</td>
+</tr>
+<tr><th>7B A</th>
+<td>hold supported</td>
+<td class="ok">✓ hold supported</td>
+</tr>
+<tr><th>7B B</th>
+<td>hold supported</td>
+<td class="ok">✓ hold supported</td>
+</tr>
+<tr><th>0.5B A</th>
+<td>ambiguous defer</td>
+<td>ambiguous defer</td>
+</tr>
+<tr><th>0.5B B</th>
+<td>span supported</td>
+<td>span supported</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td class="ok">✓ hold contradicted</td>
+<td class="ok">✓ hold supported</td>
+</tr>
+<tr><th>Lexical</th>
+<td class="ok">✓ hold contradicted</td>
+<td class="ok">✓ hold supported</td>
+</tr>
+</table>
+<h2>EN · span</h2><p lang="en">If either member of a neighbouring pair falls outside, give the gap zero weight. Sum the other gaps in full.</p>
+<table><tr><th></th><th>68 s</th><th>71 s</th></tr>
+<tr><th>Reference</th>
+<td>span supported</td>
+<td>span contradicted</td>
+</tr>
+<tr><th>7B A</th>
+<td>linear contradicted</td>
+<td>linear contradicted</td>
+</tr>
+<tr><th>7B B</th>
+<td>linear supported</td>
+<td>linear supported</td>
+</tr>
+<tr><th>0.5B A</th>
+<td>hold contradicted</td>
+<td class="ok">✓ span contradicted</td>
+</tr>
+<tr><th>0.5B B</th>
+<td class="ok">✓ span supported</td>
+<td>span supported</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td class="ok">✓ span supported</td>
+<td class="ok">✓ span contradicted</td>
+</tr>
+<tr><th>Lexical</th>
+<td>ambiguous defer</td>
+<td>ambiguous defer</td>
+</tr>
+</table>
+<h2>EN · linear</h2><p lang="en">Let the rate of change stay fixed within each segment joining two samples. Find the time in range.</p>
+<table><tr><th></th><th>68 s</th><th>71 s</th></tr>
+<tr><th>Reference</th>
+<td>linear contradicted</td>
+<td>linear supported</td>
+</tr>
+<tr><th>7B A</th>
+<td>linear supported</td>
+<td class="ok">✓ linear supported</td>
+</tr>
+<tr><th>7B B</th>
+<td>linear supported</td>
+<td class="ok">✓ linear supported</td>
+</tr>
+<tr><th>0.5B A</th>
+<td>span contradicted</td>
+<td>span contradicted</td>
+</tr>
+<tr><th>0.5B B</th>
+<td>span supported</td>
+<td>span supported</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td>ambiguous defer</td>
+<td>ambiguous defer</td>
+</tr>
+<tr><th>Lexical</th>
+<td>ambiguous defer</td>
+<td>ambiguous defer</td>
+</tr>
+</table>
+<h2>PT · hold</h2><p lang="pt">Usa retenção de ordem zero a partir de cada instante de medição até ao próximo. Calcula o tempo na faixa.</p>
+<table><tr><th></th><th>68 s</th><th>71 s</th></tr>
+<tr><th>Reference</th>
+<td>hold contradicted</td>
+<td>hold supported</td>
+</tr>
+<tr><th>7B A</th>
+<td>hold supported</td>
+<td class="ok">✓ hold supported</td>
+</tr>
+<tr><th>7B B</th>
+<td>hold supported</td>
+<td class="ok">✓ hold supported</td>
+</tr>
+<tr><th>0.5B A</th>
+<td class="ok">✓ hold contradicted</td>
+<td>hold contradicted</td>
+</tr>
+<tr><th>0.5B B</th>
+<td>span supported</td>
+<td>span supported</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td>linear contradicted</td>
+<td>linear supported</td>
+</tr>
+<tr><th>Lexical</th>
+<td class="ok">✓ hold contradicted</td>
+<td class="ok">✓ hold supported</td>
+</tr>
+</table>
+<h2>PT · span</h2><p lang="pt">Se um dos valores de um par vizinho ficar fora da faixa, dá peso zero ao intervalo. Soma os restantes por inteiro.</p>
+<table><tr><th></th><th>68 s</th><th>71 s</th></tr>
+<tr><th>Reference</th>
+<td>span supported</td>
+<td>span contradicted</td>
+</tr>
+<tr><th>7B A</th>
+<td>linear contradicted</td>
+<td>linear contradicted</td>
+</tr>
+<tr><th>7B B</th>
+<td>hold contradicted</td>
+<td>hold contradicted</td>
+</tr>
+<tr><th>0.5B A</th>
+<td>hold contradicted</td>
+<td>hold contradicted</td>
+</tr>
+<tr><th>0.5B B</th>
+<td class="ok">✓ span supported</td>
+<td>span supported</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td class="ok">✓ span supported</td>
+<td class="ok">✓ span contradicted</td>
+</tr>
+<tr><th>Lexical</th>
+<td>ambiguous defer</td>
+<td>ambiguous defer</td>
+</tr>
+</table>
+<h2>PT · linear</h2><p lang="pt">Mantém constante a taxa de variação em cada segmento que liga duas amostras. Calcula o tempo na faixa.</p>
+<table><tr><th></th><th>68 s</th><th>71 s</th></tr>
+<tr><th>Reference</th>
+<td>linear contradicted</td>
+<td>linear supported</td>
+</tr>
+<tr><th>7B A</th>
+<td>linear supported</td>
+<td>linear contradicted</td>
+</tr>
+<tr><th>7B B</th>
+<td>linear supported</td>
+<td class="ok">✓ linear supported</td>
+</tr>
+<tr><th>0.5B A</th>
+<td>hold supported</td>
+<td>span contradicted</td>
+</tr>
+<tr><th>0.5B B</th>
+<td>span supported</td>
+<td>span supported</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td class="ok">✓ linear contradicted</td>
+<td class="ok">✓ linear supported</td>
+</tr>
+<tr><th>Lexical</th>
+<td>hold contradicted</td>
+<td>hold supported</td>
+</tr>
+</table>
+</details>
+<details ><summary>F12 &nbsp; · &nbsp; 25 s / 28 s</summary>
+<p>Band / Faixa &nbsp; [12, 16]</p><table>
+<tr><th>time</th><td>0</td><td>10</td><td>17</td><td>18</td><td>23</td><td>43</td><td>46</td><td>80</td></tr>
+<tr><th>signal</th><td>18</td><td>17</td><td>18</td><td>16</td><td>12</td><td>16</td><td>18</td><td>17</td></tr>
+</table>
+<h2>EN · hold</h2><p lang="en">Immediately after each reading, set the level to that value until the next sample. Report band residence.</p>
+<table><tr><th></th><th>25 s</th><th>28 s</th></tr>
+<tr><th>Reference</th>
+<td>hold contradicted</td>
+<td>hold supported</td>
+</tr>
+<tr><th>7B A</th>
+<td>hold supported</td>
+<td class="ok">✓ hold supported</td>
+</tr>
+<tr><th>7B B</th>
+<td>hold supported</td>
+<td class="ok">✓ hold supported</td>
+</tr>
+<tr><th>0.5B A</th>
+<td>span supported</td>
+<td>span supported</td>
+</tr>
+<tr><th>0.5B B</th>
+<td class="ok">✓ hold contradicted</td>
+<td>hold contradicted</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td>linear supported</td>
+<td>linear contradicted</td>
+</tr>
+<tr><th>Lexical</th>
+<td>ambiguous defer</td>
+<td>ambiguous defer</td>
+</tr>
+</table>
+<h2>EN · span</h2><p lang="en">An interval qualifies when both bounding samples qualify. Add the durations of such intervals.</p>
+<table><tr><th></th><th>25 s</th><th>28 s</th></tr>
+<tr><th>Reference</th>
+<td>span supported</td>
+<td>span contradicted</td>
+</tr>
+<tr><th>7B A</th>
+<td class="ok">✓ span supported</td>
+<td>span supported</td>
+</tr>
+<tr><th>7B B</th>
+<td>hold supported</td>
+<td>hold supported</td>
+</tr>
+<tr><th>0.5B A</th>
+<td class="ok">✓ span supported</td>
+<td>span supported</td>
+</tr>
+<tr><th>0.5B B</th>
+<td>span contradicted</td>
+<td class="ok">✓ span contradicted</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td class="ok">✓ span supported</td>
+<td class="ok">✓ span contradicted</td>
+</tr>
+<tr><th>Lexical</th>
+<td class="ok">✓ span supported</td>
+<td class="ok">✓ span contradicted</td>
+</tr>
+</table>
+<h2>EN · linear</h2><p lang="en">Compute band residence from the chord between each pair of neighbouring points, including crossings.</p>
+<table><tr><th></th><th>25 s</th><th>28 s</th></tr>
+<tr><th>Reference</th>
+<td>linear supported</td>
+<td>linear contradicted</td>
+</tr>
+<tr><th>7B A</th>
+<td class="ok">✓ linear supported</td>
+<td>linear supported</td>
+</tr>
+<tr><th>7B B</th>
+<td class="ok">✓ linear supported</td>
+<td>linear supported</td>
+</tr>
+<tr><th>0.5B A</th>
+<td>span supported</td>
+<td>span supported</td>
+</tr>
+<tr><th>0.5B B</th>
+<td>hold contradicted</td>
+<td>hold contradicted</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td class="ok">✓ linear supported</td>
+<td class="ok">✓ linear contradicted</td>
+</tr>
+<tr><th>Lexical</th>
+<td class="ok">✓ linear supported</td>
+<td class="ok">✓ linear contradicted</td>
+</tr>
+</table>
+<h2>PT · hold</h2><p lang="pt">Logo após cada leitura, fixa o nível nesse valor até à próxima amostra. Indica o tempo na faixa.</p>
+<table><tr><th></th><th>25 s</th><th>28 s</th></tr>
+<tr><th>Reference</th>
+<td>hold contradicted</td>
+<td>hold supported</td>
+</tr>
+<tr><th>7B A</th>
+<td>hold supported</td>
+<td class="ok">✓ hold supported</td>
+</tr>
+<tr><th>7B B</th>
+<td>hold supported</td>
+<td class="ok">✓ hold supported</td>
+</tr>
+<tr><th>0.5B A</th>
+<td>span supported</td>
+<td>span supported</td>
+</tr>
+<tr><th>0.5B B</th>
+<td class="ok">✓ hold contradicted</td>
+<td>hold contradicted</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td>linear supported</td>
+<td>linear contradicted</td>
+</tr>
+<tr><th>Lexical</th>
+<td>ambiguous defer</td>
+<td>ambiguous defer</td>
+</tr>
+</table>
+<h2>PT · span</h2><p lang="pt">Um intervalo conta quando ambas as amostras que o delimitam estão na faixa. Soma a duração desses intervalos.</p>
+<table><tr><th></th><th>25 s</th><th>28 s</th></tr>
+<tr><th>Reference</th>
+<td>span supported</td>
+<td>span contradicted</td>
+</tr>
+<tr><th>7B A</th>
+<td class="ok">✓ span supported</td>
+<td>span supported</td>
+</tr>
+<tr><th>7B B</th>
+<td class="ok">✓ span supported</td>
+<td>span supported</td>
+</tr>
+<tr><th>0.5B A</th>
+<td class="ok">✓ span supported</td>
+<td>span supported</td>
+</tr>
+<tr><th>0.5B B</th>
+<td>span contradicted</td>
+<td class="ok">✓ span contradicted</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td>ambiguous defer</td>
+<td>ambiguous defer</td>
+</tr>
+<tr><th>Lexical</th>
+<td class="ok">✓ span supported</td>
+<td class="ok">✓ span contradicted</td>
+</tr>
+</table>
+<h2>PT · linear</h2><p lang="pt">Calcula a permanência na faixa pela corda entre pontos vizinhos, incluindo os cruzamentos.</p>
+<table><tr><th></th><th>25 s</th><th>28 s</th></tr>
+<tr><th>Reference</th>
+<td>linear supported</td>
+<td>linear contradicted</td>
+</tr>
+<tr><th>7B A</th>
+<td class="ok">✓ linear supported</td>
+<td>linear supported</td>
+</tr>
+<tr><th>7B B</th>
+<td class="ok">✓ linear supported</td>
+<td>linear supported</td>
+</tr>
+<tr><th>0.5B A</th>
+<td>span supported</td>
+<td>span supported</td>
+</tr>
+<tr><th>0.5B B</th>
+<td>hold contradicted</td>
+<td>hold contradicted</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td>span supported</td>
+<td>span contradicted</td>
+</tr>
+<tr><th>Lexical</th>
+<td class="ok">✓ linear supported</td>
+<td class="ok">✓ linear contradicted</td>
+</tr>
+</table>
+</details>
+<details ><summary>F13 &nbsp; · &nbsp; 34 s / 37 s</summary>
+<p>Band / Faixa &nbsp; [13, 17]</p><table>
+<tr><th>time</th><td>0</td><td>40</td><td>43</td><td>45</td><td>66</td><td>73</td><td>77</td><td>80</td></tr>
+<tr><th>signal</th><td>10</td><td>11</td><td>15</td><td>14</td><td>14</td><td>15</td><td>15</td><td>11</td></tr>
+</table>
+<h2>EN · hold</h2><p lang="en">Use the sampled level as a constant between its timestamp and the next. Measure occupancy of the band.</p>
+<table><tr><th></th><th>34 s</th><th>37 s</th></tr>
+<tr><th>Reference</th>
+<td>hold contradicted</td>
+<td>hold supported</td>
+</tr>
+<tr><th>7B A</th>
+<td>hold supported</td>
+<td class="ok">✓ hold supported</td>
+</tr>
+<tr><th>7B B</th>
+<td>hold supported</td>
+<td class="ok">✓ hold supported</td>
+</tr>
+<tr><th>0.5B A</th>
+<td>span contradicted</td>
+<td>span contradicted</td>
+</tr>
+<tr><th>0.5B B</th>
+<td>linear supported</td>
+<td>linear supported</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td>linear contradicted</td>
+<td>linear supported</td>
+</tr>
+<tr><th>Lexical</th>
+<td class="ok">✓ hold contradicted</td>
+<td class="ok">✓ hold supported</td>
+</tr>
+</table>
+<h2>EN · span</h2><p lang="en">For every pair of adjacent times, add their separation only if neither measured level is outside.</p>
+<table><tr><th></th><th>34 s</th><th>37 s</th></tr>
+<tr><th>Reference</th>
+<td>span supported</td>
+<td>span contradicted</td>
+</tr>
+<tr><th>7B A</th>
+<td class="ok">✓ span supported</td>
+<td>span supported</td>
+</tr>
+<tr><th>7B B</th>
+<td>hold supported</td>
+<td>hold supported</td>
+</tr>
+<tr><th>0.5B A</th>
+<td>span contradicted</td>
+<td class="ok">✓ span contradicted</td>
+</tr>
+<tr><th>0.5B B</th>
+<td>linear supported</td>
+<td>linear supported</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td class="ok">✓ span supported</td>
+<td class="ok">✓ span contradicted</td>
+</tr>
+<tr><th>Lexical</th>
+<td class="ok">✓ span supported</td>
+<td class="ok">✓ span contradicted</td>
+</tr>
+</table>
+<h2>EN · linear</h2><p lang="en">Use a uniform rate of change between observations. Include any time inside the strip during a crossing.</p>
+<table><tr><th></th><th>34 s</th><th>37 s</th></tr>
+<tr><th>Reference</th>
+<td>linear contradicted</td>
+<td>linear supported</td>
+</tr>
+<tr><th>7B A</th>
+<td>linear supported</td>
+<td class="ok">✓ linear supported</td>
+</tr>
+<tr><th>7B B</th>
+<td>linear supported</td>
+<td class="ok">✓ linear supported</td>
+</tr>
+<tr><th>0.5B A</th>
+<td>span contradicted</td>
+<td>span contradicted</td>
+</tr>
+<tr><th>0.5B B</th>
+<td>hold supported</td>
+<td>hold supported</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td class="ok">✓ linear contradicted</td>
+<td class="ok">✓ linear supported</td>
+</tr>
+<tr><th>Lexical</th>
+<td class="ok">✓ linear contradicted</td>
+<td class="ok">✓ linear supported</td>
+</tr>
+</table>
+<h2>PT · hold</h2><p lang="pt">Usa o nível amostrado como constante entre o seu instante e o próximo. Mede a ocupação da faixa.</p>
+<table><tr><th></th><th>34 s</th><th>37 s</th></tr>
+<tr><th>Reference</th>
+<td>hold contradicted</td>
+<td>hold supported</td>
+</tr>
+<tr><th>7B A</th>
+<td>hold supported</td>
+<td class="ok">✓ hold supported</td>
+</tr>
+<tr><th>7B B</th>
+<td>hold supported</td>
+<td class="ok">✓ hold supported</td>
+</tr>
+<tr><th>0.5B A</th>
+<td>span contradicted</td>
+<td>span contradicted</td>
+</tr>
+<tr><th>0.5B B</th>
+<td>linear supported</td>
+<td>linear supported</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td>linear contradicted</td>
+<td>linear supported</td>
+</tr>
+<tr><th>Lexical</th>
+<td>ambiguous defer</td>
+<td>ambiguous defer</td>
+</tr>
+</table>
+<h2>PT · span</h2><p lang="pt">Para cada par de instantes vizinhos soma a diferença temporal só se nenhuma das leituras estiver fora.</p>
+<table><tr><th></th><th>34 s</th><th>37 s</th></tr>
+<tr><th>Reference</th>
+<td>span supported</td>
+<td>span contradicted</td>
+</tr>
+<tr><th>7B A</th>
+<td class="ok">✓ span supported</td>
+<td>span supported</td>
+</tr>
+<tr><th>7B B</th>
+<td>span contradicted</td>
+<td class="ok">✓ span contradicted</td>
+</tr>
+<tr><th>0.5B A</th>
+<td>span contradicted</td>
+<td class="ok">✓ span contradicted</td>
+</tr>
+<tr><th>0.5B B</th>
+<td>linear supported</td>
+<td>linear supported</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td class="ok">✓ span supported</td>
+<td class="ok">✓ span contradicted</td>
+</tr>
+<tr><th>Lexical</th>
+<td class="ok">✓ span supported</td>
+<td class="ok">✓ span contradicted</td>
+</tr>
+</table>
+<h2>PT · linear</h2><p lang="pt">Usa uma taxa de variação uniforme entre observações. Inclui todo o tempo na faixa durante cada travessia.</p>
+<table><tr><th></th><th>34 s</th><th>37 s</th></tr>
+<tr><th>Reference</th>
+<td>linear contradicted</td>
+<td>linear supported</td>
+</tr>
+<tr><th>7B A</th>
+<td>linear supported</td>
+<td class="ok">✓ linear supported</td>
+</tr>
+<tr><th>7B B</th>
+<td>linear supported</td>
+<td class="ok">✓ linear supported</td>
+</tr>
+<tr><th>0.5B A</th>
+<td>span contradicted</td>
+<td>span contradicted</td>
+</tr>
+<tr><th>0.5B B</th>
+<td>linear supported</td>
+<td class="ok">✓ linear supported</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td class="ok">✓ linear contradicted</td>
+<td class="ok">✓ linear supported</td>
+</tr>
+<tr><th>Lexical</th>
+<td class="ok">✓ linear contradicted</td>
+<td class="ok">✓ linear supported</td>
+</tr>
+</table>
+</details>
+<details ><summary>F14 &nbsp; · &nbsp; 57 s / 61 s</summary>
+<p>Band / Faixa &nbsp; [14, 18]</p><table>
+<tr><th>time</th><td>0</td><td>15</td><td>23</td><td>27</td><td>29</td><td>60</td><td>76</td><td>80</td></tr>
+<tr><th>signal</th><td>12</td><td>12</td><td>16</td><td>16</td><td>14</td><td>16</td><td>14</td><td>16</td></tr>
+</table>
+<h2>EN · hold</h2><p lang="en">A reading determines the state until replaced at the next timestamp. Sum the time assigned to the band.</p>
+<table><tr><th></th><th>57 s</th><th>61 s</th></tr>
+<tr><th>Reference</th>
+<td>hold supported</td>
+<td>hold contradicted</td>
+</tr>
+<tr><th>7B A</th>
+<td>span supported</td>
+<td>span supported</td>
+</tr>
+<tr><th>7B B</th>
+<td class="ok">✓ hold supported</td>
+<td>hold supported</td>
+</tr>
+<tr><th>0.5B A</th>
+<td>hold contradicted</td>
+<td>linear supported</td>
+</tr>
+<tr><th>0.5B B</th>
+<td>span contradicted</td>
+<td>span contradicted</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td>ambiguous defer</td>
+<td>ambiguous defer</td>
+</tr>
+<tr><th>Lexical</th>
+<td>ambiguous defer</td>
+<td>ambiguous defer</td>
+</tr>
+</table>
+<h2>EN · span</h2><p lang="en">Only award time to an observed visit from the timestamp of its initial hit to that of its final hit. Sum visits.</p>
+<table><tr><th></th><th>57 s</th><th>61 s</th></tr>
+<tr><th>Reference</th>
+<td>span supported</td>
+<td>span contradicted</td>
+</tr>
+<tr><th>7B A</th>
+<td class="ok">✓ span supported</td>
+<td>span supported</td>
+</tr>
+<tr><th>7B B</th>
+<td class="ok">✓ span supported</td>
+<td>span supported</td>
+</tr>
+<tr><th>0.5B A</th>
+<td>hold contradicted</td>
+<td>linear supported</td>
+</tr>
+<tr><th>0.5B B</th>
+<td>span contradicted</td>
+<td class="ok">✓ span contradicted</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td class="ok">✓ span supported</td>
+<td class="ok">✓ span contradicted</td>
+</tr>
+<tr><th>Lexical</th>
+<td class="ok">✓ span supported</td>
+<td class="ok">✓ span contradicted</td>
+</tr>
+</table>
+<h2>EN · linear</h2><p lang="en">Linearly connect the samples and measure elapsed time after clipping each segment to the band.</p>
+<table><tr><th></th><th>57 s</th><th>61 s</th></tr>
+<tr><th>Reference</th>
+<td>linear contradicted</td>
+<td>linear supported</td>
+</tr>
+<tr><th>7B A</th>
+<td>linear supported</td>
+<td class="ok">✓ linear supported</td>
+</tr>
+<tr><th>7B B</th>
+<td>linear supported</td>
+<td class="ok">✓ linear supported</td>
+</tr>
+<tr><th>0.5B A</th>
+<td>hold contradicted</td>
+<td class="ok">✓ linear supported</td>
+</tr>
+<tr><th>0.5B B</th>
+<td>ambiguous defer</td>
+<td>ambiguous defer</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td class="ok">✓ linear contradicted</td>
+<td class="ok">✓ linear supported</td>
+</tr>
+<tr><th>Lexical</th>
+<td class="ok">✓ linear contradicted</td>
+<td class="ok">✓ linear supported</td>
+</tr>
+</table>
+<h2>PT · hold</h2><p lang="pt">Uma leitura determina o estado até ser substituída no instante da próxima. Soma o tempo atribuído à faixa.</p>
+<table><tr><th></th><th>57 s</th><th>61 s</th></tr>
+<tr><th>Reference</th>
+<td>hold supported</td>
+<td>hold contradicted</td>
+</tr>
+<tr><th>7B A</th>
+<td class="ok">✓ hold supported</td>
+<td>hold supported</td>
+</tr>
+<tr><th>7B B</th>
+<td>hold contradicted</td>
+<td class="ok">✓ hold contradicted</td>
+</tr>
+<tr><th>0.5B A</th>
+<td>hold contradicted</td>
+<td>linear supported</td>
+</tr>
+<tr><th>0.5B B</th>
+<td>span contradicted</td>
+<td>span contradicted</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td>linear contradicted</td>
+<td>linear supported</td>
+</tr>
+<tr><th>Lexical</th>
+<td class="ok">✓ hold supported</td>
+<td class="ok">✓ hold contradicted</td>
+</tr>
+</table>
+<h2>PT · span</h2><p lang="pt">Conta cada visita observada apenas do instante do primeiro acerto ao instante do último. Soma as visitas.</p>
+<table><tr><th></th><th>57 s</th><th>61 s</th></tr>
+<tr><th>Reference</th>
+<td>span supported</td>
+<td>span contradicted</td>
+</tr>
+<tr><th>7B A</th>
+<td class="ok">✓ span supported</td>
+<td>span supported</td>
+</tr>
+<tr><th>7B B</th>
+<td class="ok">✓ span supported</td>
+<td>span supported</td>
+</tr>
+<tr><th>0.5B A</th>
+<td>linear supported</td>
+<td>linear supported</td>
+</tr>
+<tr><th>0.5B B</th>
+<td>span contradicted</td>
+<td class="ok">✓ span contradicted</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td class="ok">✓ span supported</td>
+<td class="ok">✓ span contradicted</td>
+</tr>
+<tr><th>Lexical</th>
+<td class="ok">✓ span supported</td>
+<td class="ok">✓ span contradicted</td>
+</tr>
+</table>
+<h2>PT · linear</h2><p lang="pt">Liga as amostras linearmente e mede o tempo depois de recortar cada segmento pela faixa.</p>
+<table><tr><th></th><th>57 s</th><th>61 s</th></tr>
+<tr><th>Reference</th>
+<td>linear contradicted</td>
+<td>linear supported</td>
+</tr>
+<tr><th>7B A</th>
+<td>linear supported</td>
+<td class="ok">✓ linear supported</td>
+</tr>
+<tr><th>7B B</th>
+<td>linear supported</td>
+<td class="ok">✓ linear supported</td>
+</tr>
+<tr><th>0.5B A</th>
+<td>hold contradicted</td>
+<td class="ok">✓ linear supported</td>
+</tr>
+<tr><th>0.5B B</th>
+<td>ambiguous defer</td>
+<td>ambiguous defer</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td class="ok">✓ linear contradicted</td>
+<td class="ok">✓ linear supported</td>
+</tr>
+<tr><th>Lexical</th>
+<td class="ok">✓ linear contradicted</td>
+<td class="ok">✓ linear supported</td>
+</tr>
+</table>
+</details>
+<details ><summary>F15 &nbsp; · &nbsp; 18 s / 20 s</summary>
+<p>Band / Faixa &nbsp; [8, 12]</p><table>
+<tr><th>time</th><td>0</td><td>58</td><td>62</td><td>63</td><td>70</td><td>71</td><td>77</td><td>80</td></tr>
+<tr><th>signal</th><td>7</td><td>6</td><td>10</td><td>9</td><td>12</td><td>10</td><td>12</td><td>10</td></tr>
+</table>
+<h2>EN · hold</h2><p lang="en">Let a sample govern the following gap in full. Add the lengths of the gaps it marks as inside.</p>
+<table><tr><th></th><th>18 s</th><th>20 s</th></tr>
+<tr><th>Reference</th>
+<td>hold supported</td>
+<td>hold contradicted</td>
+</tr>
+<tr><th>7B A</th>
+<td class="ok">✓ hold supported</td>
+<td>hold supported</td>
+</tr>
+<tr><th>7B B</th>
+<td class="ok">✓ hold supported</td>
+<td>hold supported</td>
+</tr>
+<tr><th>0.5B A</th>
+<td>ambiguous defer</td>
+<td>span contradicted</td>
+</tr>
+<tr><th>0.5B B</th>
+<td>span supported</td>
+<td>span supported</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td>span supported</td>
+<td>span contradicted</td>
+</tr>
+<tr><th>Lexical</th>
+<td class="ok">✓ hold supported</td>
+<td class="ok">✓ hold contradicted</td>
+</tr>
+</table>
+<h2>EN · span</h2><p lang="en">Add the elapsed time of each gap for which the readings on the two sides are within the band together.</p>
+<table><tr><th></th><th>18 s</th><th>20 s</th></tr>
+<tr><th>Reference</th>
+<td>span supported</td>
+<td>span contradicted</td>
+</tr>
+<tr><th>7B A</th>
+<td class="ok">✓ span supported</td>
+<td>span supported</td>
+</tr>
+<tr><th>7B B</th>
+<td class="ok">✓ span supported</td>
+<td>span supported</td>
+</tr>
+<tr><th>0.5B A</th>
+<td>hold contradicted</td>
+<td>hold contradicted</td>
+</tr>
+<tr><th>0.5B B</th>
+<td class="ok">✓ span supported</td>
+<td>span supported</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td class="ok">✓ span supported</td>
+<td class="ok">✓ span contradicted</td>
+</tr>
+<tr><th>Lexical</th>
+<td>ambiguous defer</td>
+<td>ambiguous defer</td>
+</tr>
+</table>
+<h2>EN · linear</h2><p lang="en">Use degree-one interpolation on each sampling interval to measure how long the trace stays in the band.</p>
+<table><tr><th></th><th>18 s</th><th>20 s</th></tr>
+<tr><th>Reference</th>
+<td>linear contradicted</td>
+<td>linear supported</td>
+</tr>
+<tr><th>7B A</th>
+<td>linear supported</td>
+<td class="ok">✓ linear supported</td>
+</tr>
+<tr><th>7B B</th>
+<td>linear supported</td>
+<td class="ok">✓ linear supported</td>
+</tr>
+<tr><th>0.5B A</th>
+<td>ambiguous defer</td>
+<td>span contradicted</td>
+</tr>
+<tr><th>0.5B B</th>
+<td>span supported</td>
+<td>span supported</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td>hold supported</td>
+<td>hold contradicted</td>
+</tr>
+<tr><th>Lexical</th>
+<td class="ok">✓ linear contradicted</td>
+<td class="ok">✓ linear supported</td>
+</tr>
+</table>
+<h2>PT · hold</h2><p lang="pt">Faz cada amostra governar por inteiro o intervalo seguinte. Soma as durações dos intervalos que marca como interiores.</p>
+<table><tr><th></th><th>18 s</th><th>20 s</th></tr>
+<tr><th>Reference</th>
+<td>hold supported</td>
+<td>hold contradicted</td>
+</tr>
+<tr><th>7B A</th>
+<td>linear contradicted</td>
+<td>linear contradicted</td>
+</tr>
+<tr><th>7B B</th>
+<td>linear supported</td>
+<td>linear supported</td>
+</tr>
+<tr><th>0.5B A</th>
+<td>span contradicted</td>
+<td>span contradicted</td>
+</tr>
+<tr><th>0.5B B</th>
+<td>ambiguous defer</td>
+<td>ambiguous defer</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td>span supported</td>
+<td>span contradicted</td>
+</tr>
+<tr><th>Lexical</th>
+<td class="ok">✓ hold supported</td>
+<td class="ok">✓ hold contradicted</td>
+</tr>
+</table>
+<h2>PT · span</h2><p lang="pt">Adiciona o tempo de cada intervalo cujas leituras dos dois lados pertencem à faixa.</p>
+<table><tr><th></th><th>18 s</th><th>20 s</th></tr>
+<tr><th>Reference</th>
+<td>span supported</td>
+<td>span contradicted</td>
+</tr>
+<tr><th>7B A</th>
+<td class="ok">✓ span supported</td>
+<td>span supported</td>
+</tr>
+<tr><th>7B B</th>
+<td>linear supported</td>
+<td>linear supported</td>
+</tr>
+<tr><th>0.5B A</th>
+<td>span contradicted</td>
+<td class="ok">✓ span contradicted</td>
+</tr>
+<tr><th>0.5B B</th>
+<td class="ok">✓ span supported</td>
+<td>span supported</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td class="ok">✓ span supported</td>
+<td class="ok">✓ span contradicted</td>
+</tr>
+<tr><th>Lexical</th>
+<td>ambiguous defer</td>
+<td>ambiguous defer</td>
+</tr>
+</table>
+<h2>PT · linear</h2><p lang="pt">Usa interpolação de grau um em cada intervalo de amostragem para medir o tempo dentro da faixa.</p>
+<table><tr><th></th><th>18 s</th><th>20 s</th></tr>
+<tr><th>Reference</th>
+<td>linear contradicted</td>
+<td>linear supported</td>
+</tr>
+<tr><th>7B A</th>
+<td>linear supported</td>
+<td class="ok">✓ linear supported</td>
+</tr>
+<tr><th>7B B</th>
+<td>linear supported</td>
+<td class="ok">✓ linear supported</td>
+</tr>
+<tr><th>0.5B A</th>
+<td>hold contradicted</td>
+<td>span contradicted</td>
+</tr>
+<tr><th>0.5B B</th>
+<td>ambiguous defer</td>
+<td>span supported</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td>hold supported</td>
+<td>hold contradicted</td>
+</tr>
+<tr><th>Lexical</th>
+<td class="ok">✓ linear contradicted</td>
+<td class="ok">✓ linear supported</td>
+</tr>
+</table>
+</details>
+<details ><summary>F16 &nbsp; · &nbsp; 43 s / 47 s</summary>
+<p>Band / Faixa &nbsp; [9, 13]</p><table>
+<tr><th>time</th><td>0</td><td>7</td><td>10</td><td>14</td><td>57</td><td>61</td><td>68</td><td>80</td></tr>
+<tr><th>signal</th><td>16</td><td>15</td><td>15</td><td>11</td><td>11</td><td>7</td><td>7</td><td>6</td></tr>
+</table>
+<h2>EN · hold</h2><p lang="en">Give each gap the same inside or outside status as the sample that starts it. Add all inside times.</p>
+<table><tr><th></th><th>43 s</th><th>47 s</th></tr>
+<tr><th>Reference</th>
+<td>hold contradicted</td>
+<td>hold supported</td>
+</tr>
+<tr><th>7B A</th>
+<td>span supported</td>
+<td>span supported</td>
+</tr>
+<tr><th>7B B</th>
+<td>hold supported</td>
+<td>hold contradicted</td>
+</tr>
+<tr><th>0.5B A</th>
+<td>span supported</td>
+<td>span supported</td>
+</tr>
+<tr><th>0.5B B</th>
+<td>linear supported</td>
+<td>linear supported</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td>span supported</td>
+<td>span contradicted</td>
+</tr>
+<tr><th>Lexical</th>
+<td>ambiguous defer</td>
+<td>ambiguous defer</td>
+</tr>
+</table>
+<h2>EN · span</h2><p lang="en">Sum only the gaps joining two eligible readings that are neighbours in the original sequence.</p>
+<table><tr><th></th><th>43 s</th><th>47 s</th></tr>
+<tr><th>Reference</th>
+<td>span supported</td>
+<td>span contradicted</td>
+</tr>
+<tr><th>7B A</th>
+<td class="ok">✓ span supported</td>
+<td class="ok">✓ span contradicted</td>
+</tr>
+<tr><th>7B B</th>
+<td>hold contradicted</td>
+<td>hold contradicted</td>
+</tr>
+<tr><th>0.5B A</th>
+<td class="ok">✓ span supported</td>
+<td>span supported</td>
+</tr>
+<tr><th>0.5B B</th>
+<td>hold supported</td>
+<td>span supported</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td class="ok">✓ span supported</td>
+<td class="ok">✓ span contradicted</td>
+</tr>
+<tr><th>Lexical</th>
+<td class="ok">✓ span supported</td>
+<td class="ok">✓ span contradicted</td>
+</tr>
+</table>
+<h2>EN · linear</h2><p lang="en">Track the in-band time as the signal moves from sample to sample at a constant speed within each gap.</p>
+<table><tr><th></th><th>43 s</th><th>47 s</th></tr>
+<tr><th>Reference</th>
+<td>linear contradicted</td>
+<td>linear supported</td>
+</tr>
+<tr><th>7B A</th>
+<td>span supported</td>
+<td>span supported</td>
+</tr>
+<tr><th>7B B</th>
+<td>hold supported</td>
+<td>hold supported</td>
+</tr>
+<tr><th>0.5B A</th>
+<td>span supported</td>
+<td>span supported</td>
+</tr>
+<tr><th>0.5B B</th>
+<td>span supported</td>
+<td>span supported</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td class="ok">✓ linear contradicted</td>
+<td class="ok">✓ linear supported</td>
+</tr>
+<tr><th>Lexical</th>
+<td>ambiguous defer</td>
+<td>ambiguous defer</td>
+</tr>
+</table>
+<h2>PT · hold</h2><p lang="pt">Dá a cada intervalo o estado interior ou exterior da amostra que o inicia. Soma os tempos interiores.</p>
+<table><tr><th></th><th>43 s</th><th>47 s</th></tr>
+<tr><th>Reference</th>
+<td>hold contradicted</td>
+<td>hold supported</td>
+</tr>
+<tr><th>7B A</th>
+<td>linear contradicted</td>
+<td>linear contradicted</td>
+</tr>
+<tr><th>7B B</th>
+<td>linear contradicted</td>
+<td>linear contradicted</td>
+</tr>
+<tr><th>0.5B A</th>
+<td>span supported</td>
+<td>span supported</td>
+</tr>
+<tr><th>0.5B B</th>
+<td>unsupported defer</td>
+<td>unsupported defer</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td>span supported</td>
+<td>span contradicted</td>
+</tr>
+<tr><th>Lexical</th>
+<td>ambiguous defer</td>
+<td>ambiguous defer</td>
+</tr>
+</table>
+<h2>PT · span</h2><p lang="pt">Soma só os intervalos entre duas observações elegíveis que sejam vizinhas na sequência original.</p>
+<table><tr><th></th><th>43 s</th><th>47 s</th></tr>
+<tr><th>Reference</th>
+<td>span supported</td>
+<td>span contradicted</td>
+</tr>
+<tr><th>7B A</th>
+<td>hold supported</td>
+<td>hold supported</td>
+</tr>
+<tr><th>7B B</th>
+<td>hold contradicted</td>
+<td>hold contradicted</td>
+</tr>
+<tr><th>0.5B A</th>
+<td class="ok">✓ span supported</td>
+<td>span supported</td>
+</tr>
+<tr><th>0.5B B</th>
+<td class="ok">✓ span supported</td>
+<td>span supported</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td class="ok">✓ span supported</td>
+<td class="ok">✓ span contradicted</td>
+</tr>
+<tr><th>Lexical</th>
+<td class="ok">✓ span supported</td>
+<td class="ok">✓ span contradicted</td>
+</tr>
+</table>
+<h2>PT · linear</h2><p lang="pt">Mede o tempo na faixa enquanto o sinal se desloca de amostra para amostra a velocidade constante em cada intervalo.</p>
+<table><tr><th></th><th>43 s</th><th>47 s</th></tr>
+<tr><th>Reference</th>
+<td>linear contradicted</td>
+<td>linear supported</td>
+</tr>
+<tr><th>7B A</th>
+<td>linear supported</td>
+<td class="ok">✓ linear supported</td>
+</tr>
+<tr><th>7B B</th>
+<td class="ok">✓ linear contradicted</td>
+<td>linear contradicted</td>
+</tr>
+<tr><th>0.5B A</th>
+<td>span supported</td>
+<td>span supported</td>
+</tr>
+<tr><th>0.5B B</th>
+<td>hold supported</td>
+<td>hold supported</td>
+</tr>
+<tr><th>E5 + Ridge</th>
+<td class="ok">✓ linear contradicted</td>
+<td class="ok">✓ linear supported</td>
+</tr>
+<tr><th>Lexical</th>
+<td class="ok">✓ linear contradicted</td>
+<td class="ok">✓ linear supported</td>
+</tr>
+</table>
+</details>
+</html>
