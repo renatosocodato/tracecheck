@@ -1,5 +1,7 @@
 # TraceCheck | Cinco destinos editoriais para IA científica
 
+**[Abrir os cinco planos científicos e a sequência de experiências](plans/README.md)**
+
 **Decisão editorial · 22 dezembro 2026 · v0.4.0 · f856de7**
 
 Começar pelo artigo 1. Com a regra escolhida pelo Qwen2.5 7B mantida fixa, recalcular o veredicto elevou os pares corretos de 1 para 71 em 96. Há uma ressalva decisiva. Um atalho que conhece a regra também passa no teste original. Acrescentar um terceiro valor falso revela onde esse atalho deixa de funcionar.
@@ -8,11 +10,11 @@ Começar pelo artigo 1. Com a regra escolhida pelo Qwen2.5 7B mantida fixa, reca
 
 | Artigo e destino primário | Pergunta que pertence ao artigo | Condição para avançar |
 |---|---|---|
-| [1 · Nature Machine Intelligence](#p1) | O que mede um teste de verificação científica? | Demonstrar a distinção fora das famílias e da tarefa de origem |
-| [2 · Artificial Intelligence](#p2) | Que observação permite decidir uma afirmação temporal? | Provar uma regra geral de decisão ou aquisição com limites apertados |
-| [3 · Machine Learning](#p3) | Quando deve um seletor de regras abster-se? | Demonstrar transferência com cobertura comparável |
-| [4 · Data Mining and Knowledge Discovery](#p4) | Que séries tornam duas convenções distinguíveis? | Validar a descoberta de casos informativos em coleções externas |
-| [5 · Knowledge-Based Systems](#p5) | Quando compensa pedir esclarecimento ao utilizador? | Medir o efeito de respostas humanas com orçamento fixo |
+| [1 · VELMA · Nature Machine Intelligence](#p1) | O que mede um teste de verificação científica? | Demonstrar a distinção fora das famílias e da tarefa de origem |
+| [2 · LIMEN · Artificial Intelligence](#p2) | Que observação permite decidir uma afirmação temporal? | Provar uma regra geral de decisão ou aquisição com limites apertados |
+| [3 · TESSA · Machine Learning](#p3) | Quando deve um seletor de regras abster-se? | Demonstrar transferência com cobertura comparável |
+| [4 · SIEVE · Data Mining and Knowledge Discovery](#p4) | Que séries tornam duas convenções distinguíveis? | Validar a descoberta de casos informativos em coleções externas |
+| [5 · CIRCE · Knowledge-Based Systems](#p5) | Quando compensa pedir esclarecimento ao utilizador? | Medir o efeito de respostas humanas com orçamento fixo |
 
 ## Evidência que muda a escolha
 
@@ -31,7 +33,9 @@ Uma família fornece três regras em inglês e português. Cada par exige regra 
 
 <a id="p1"></a>
 
-## 1 · When a correct verdict does not require the correct calculation
+[Plano científico de VELMA e figura de partida](plans/VELMA.md)
+
+## 1 · VELMA · When a correct verdict does not require the correct calculation
 
 **Nature Machine Intelligence · avaliação de IA científica**
 
@@ -43,7 +47,9 @@ Uma família fornece três regras em inglês e português. Cada par exige regra 
 
 <a id="p2"></a>
 
-## 2 · Which observations can resolve a temporal claim?
+[Plano científico de LIMEN e figura de partida](plans/LIMEN.md)
+
+## 2 · LIMEN · Which observations can resolve a temporal claim?
 
 **Artificial Intelligence · raciocínio sob informação incompleta**
 
@@ -55,7 +61,9 @@ Uma família fornece três regras em inglês e português. Cada par exige regra 
 
 <a id="p3"></a>
 
-## 3 · Learning when to defer rule selection across languages
+[Plano científico de TESSA e figura de partida](plans/TESSA.md)
+
+## 3 · TESSA · Learning when to defer rule selection across languages
 
 **Machine Learning · aprendizagem seletiva**
 
@@ -67,7 +75,9 @@ Uma família fornece três regras em inglês e português. Cada par exige regra 
 
 <a id="p4"></a>
 
-## 4 · Mining time series for disagreements between measurement rules
+[Plano científico de SIEVE e figura de partida](plans/SIEVE.md)
+
+## 4 · SIEVE · Mining time series for disagreements between measurement rules
 
 **Data Mining and Knowledge Discovery · mineração de séries temporais**
 
@@ -79,7 +89,9 @@ Uma família fornece três regras em inglês e português. Cada par exige regra 
 
 <a id="p5"></a>
 
-## 5 · When should a scientific assistant ask for clarification?
+[Plano científico de CIRCE e figura de partida](plans/CIRCE.md)
+
+## 5 · CIRCE · When should a scientific assistant ask for clarification?
 
 **Knowledge-Based Systems · sistemas interativos de apoio à decisão**
 

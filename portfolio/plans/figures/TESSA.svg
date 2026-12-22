@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="390" viewBox="0 0 900 390">
+<title>A vantagem muda de sentido entre regras</title><desc>Pares corretos com execução exata  ·  Abstenções contam como erros  ·  Mesmas 16 famílias.</desc>
+<rect width="900" height="390" fill="white"/>
+<text x="32" y="34" text-anchor="start" fill="#00746e" font-family="Arial, sans-serif" font-size="15" font-weight="700">TESSA    /    TRACECHECK</text>
+<text x="32" y="72" text-anchor="start" fill="#183048" font-family="Arial, sans-serif" font-size="26" font-weight="700">A vantagem muda de sentido entre regras</text>
+<text x="32" y="365" text-anchor="start" fill="#183048" font-family="Arial, sans-serif" font-size="16" font-weight="400">Pares corretos com execução exata  ·  Abstenções contam como erros  ·  Mesmas 16 famílias.</text>
+<text x="32" y="114" text-anchor="start" fill="#183048" font-family="Arial, sans-serif" font-size="17" font-weight="400">Manter   ·   E5 + ridge</text>
+<rect x="260" y="99" width="430.000" height="16" fill="#e7eef1"/>
+<rect x="260" y="99" width="188.125" height="16" fill="#00746e"/>
+<text x="710" y="114" text-anchor="start" fill="#183048" font-family="Arial, sans-serif" font-size="17" font-weight="700">14/32</text>
+<text x="32" y="148" text-anchor="start" fill="#183048" font-family="Arial, sans-serif" font-size="17" font-weight="400">Manter   ·   Lexical</text>
+<rect x="260" y="133" width="430.000" height="16" fill="#e7eef1"/>
+<rect x="260" y="133" width="268.750" height="16" fill="#183048"/>
+<text x="710" y="148" text-anchor="start" fill="#183048" font-family="Arial, sans-serif" font-size="17" font-weight="700">20/32</text>
+<text x="32" y="196" text-anchor="start" fill="#183048" font-family="Arial, sans-serif" font-size="17" font-weight="400">Extremos   ·   E5 + ridge</text>
+<rect x="260" y="181" width="430.000" height="16" fill="#e7eef1"/>
+<rect x="260" y="181" width="349.375" height="16" fill="#00746e"/>
+<text x="710" y="196" text-anchor="start" fill="#183048" font-family="Arial, sans-serif" font-size="17" font-weight="700">26/32</text>
+<text x="32" y="230" text-anchor="start" fill="#183048" font-family="Arial, sans-serif" font-size="17" font-weight="400">Extremos   ·   Lexical</text>
+<rect x="260" y="215" width="430.000" height="16" fill="#e7eef1"/>
+<rect x="260" y="215" width="241.875" height="16" fill="#183048"/>
+<text x="710" y="230" text-anchor="start" fill="#183048" font-family="Arial, sans-serif" font-size="17" font-weight="700">18/32</text>
+<text x="32" y="278" text-anchor="start" fill="#183048" font-family="Arial, sans-serif" font-size="17" font-weight="400">Linear   ·   E5 + ridge</text>
+<rect x="260" y="263" width="430.000" height="16" fill="#e7eef1"/>
+<rect x="260" y="263" width="309.062" height="16" fill="#00746e"/>
+<text x="710" y="278" text-anchor="start" fill="#183048" font-family="Arial, sans-serif" font-size="17" font-weight="700">23/32</text>
+<text x="32" y="312" text-anchor="start" fill="#183048" font-family="Arial, sans-serif" font-size="17" font-weight="400">Linear   ·   Lexical</text>
+<rect x="260" y="297" width="430.000" height="16" fill="#e7eef1"/>
+<rect x="260" y="297" width="349.375" height="16" fill="#183048"/>
+<text x="710" y="312" text-anchor="start" fill="#183048" font-family="Arial, sans-serif" font-size="17" font-weight="700">26/32</text>
+</svg>
