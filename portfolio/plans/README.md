@@ -1,5 +1,7 @@
 # TraceCheck · Cinco planos de investigação em IA científica
 
+[Primeiros resultados de VELMA, LIMEN e SIEVE](../runs/README.md)
+
 [Portefólio e revistas](../README.md) · [Dados de partida](../../README.md) · [Regenerar as figuras](figures.py)
 
 Uma resposta de 6 s pode ser correta segundo uma convenção, impossível segundo outra e compatível com várias trajetórias físicas. Cada artigo altera uma parte diferente deste problema. As figuras no início dos planos reproduzem dados ou construções já disponíveis em [4503740](https://github.com/renatosocodato/tracecheck/tree/4503740bb481a1dee73f69afc3f3b6aa54e2e104). Os ensaios, orçamentos, margens práticas e painéis seguintes são propostas. Nenhuma reserva de dados foi ainda constituída.

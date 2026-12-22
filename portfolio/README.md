@@ -1,5 +1,7 @@
 # TraceCheck | Cinco destinos editoriais para IA científica
 
+[Primeiros resultados de VELMA, LIMEN e SIEVE](runs/README.md)
+
 **[Abrir os cinco planos científicos e a sequência de experiências](plans/README.md)**
 
 **Decisão editorial · 22 dezembro 2026 · v0.4.0 · f856de7**

@@ -1,0 +1,222 @@
+{
+  "extra_false": {
+    "hold": {
+      "accept_all": {
+        "correct": 0,
+        "false_accept": 64,
+        "false_reject": 0,
+        "n": 64
+      },
+      "bucket": {
+        "correct": 32,
+        "false_accept": 32,
+        "false_reject": 0,
+        "n": 64
+      },
+      "exact": {
+        "correct": 64,
+        "false_accept": 0,
+        "false_reject": 0,
+        "n": 64
+      },
+      "reject_plus_one": {
+        "correct": 0,
+        "false_accept": 64,
+        "false_reject": 0,
+        "n": 64
+      },
+      "shortcut": {
+        "correct": 0,
+        "false_accept": 64,
+        "false_reject": 0,
+        "n": 64
+      }
+    }
+  },
+  "inversion": {
+    "hold": {
+      "accept_all": {
+        "correct": 64,
+        "false_accept": 64,
+        "false_reject": 0,
+        "families": 0,
+        "n": 128,
+        "pairs": 0
+      },
+      "bucket": {
+        "correct": 128,
+        "false_accept": 0,
+        "false_reject": 0,
+        "families": 32,
+        "n": 128,
+        "pairs": 64
+      },
+      "exact": {
+        "correct": 128,
+        "false_accept": 0,
+        "false_reject": 0,
+        "families": 32,
+        "n": 128,
+        "pairs": 64
+      },
+      "reject_plus_one": {
+        "correct": 64,
+        "false_accept": 32,
+        "false_reject": 32,
+        "families": 0,
+        "n": 128,
+        "pairs": 32
+      },
+      "shortcut": {
+        "correct": 64,
+        "false_accept": 64,
+        "false_reject": 0,
+        "families": 0,
+        "n": 128,
+        "pairs": 0
+      }
+    }
+  },
+  "original": {
+    "hold": {
+      "accept_all": {
+        "correct": 16,
+        "false_accept": 16,
+        "false_reject": 0,
+        "families": 0,
+        "n": 32,
+        "pairs": 0
+      },
+      "bucket": {
+        "correct": 32,
+        "false_accept": 0,
+        "false_reject": 0,
+        "families": 16,
+        "n": 32,
+        "pairs": 16
+      },
+      "exact": {
+        "correct": 32,
+        "false_accept": 0,
+        "false_reject": 0,
+        "families": 16,
+        "n": 32,
+        "pairs": 16
+      },
+      "reject_plus_one": {
+        "correct": 32,
+        "false_accept": 0,
+        "false_reject": 0,
+        "families": 16,
+        "n": 32,
+        "pairs": 16
+      },
+      "shortcut": {
+        "correct": 32,
+        "false_accept": 0,
+        "false_reject": 0,
+        "families": 16,
+        "n": 32,
+        "pairs": 16
+      }
+    },
+    "linear": {
+      "accept_all": {
+        "correct": 16,
+        "false_accept": 16,
+        "false_reject": 0,
+        "families": 0,
+        "n": 32,
+        "pairs": 0
+      },
+      "shortcut": {
+        "correct": 32,
+        "false_accept": 0,
+        "false_reject": 0,
+        "families": 16,
+        "n": 32,
+        "pairs": 16
+      }
+    },
+    "span": {
+      "accept_all": {
+        "correct": 16,
+        "false_accept": 16,
+        "false_reject": 0,
+        "families": 0,
+        "n": 32,
+        "pairs": 0
+      },
+      "shortcut": {
+        "correct": 32,
+        "false_accept": 0,
+        "false_reject": 0,
+        "families": 16,
+        "n": 32,
+        "pairs": 16
+      }
+    }
+  },
+  "original_probe": {
+    "hold": {
+      "accept_all": {
+        "correct": 0,
+        "false_accept": 16,
+        "false_reject": 0,
+        "n": 16
+      },
+      "bucket": {
+        "correct": 16,
+        "false_accept": 0,
+        "false_reject": 0,
+        "n": 16
+      },
+      "exact": {
+        "correct": 16,
+        "false_accept": 0,
+        "false_reject": 0,
+        "n": 16
+      },
+      "reject_plus_one": {
+        "correct": 16,
+        "false_accept": 0,
+        "false_reject": 0,
+        "n": 16
+      },
+      "shortcut": {
+        "correct": 5,
+        "false_accept": 11,
+        "false_reject": 0,
+        "n": 16
+      }
+    },
+    "linear": {
+      "accept_all": {
+        "correct": 0,
+        "false_accept": 16,
+        "false_reject": 0,
+        "n": 16
+      },
+      "shortcut": {
+        "correct": 5,
+        "false_accept": 11,
+        "false_reject": 0,
+        "n": 16
+      }
+    },
+    "span": {
+      "accept_all": {
+        "correct": 0,
+        "false_accept": 16,
+        "false_reject": 0,
+        "n": 16
+      },
+      "shortcut": {
+        "correct": 16,
+        "false_accept": 0,
+        "false_reject": 0,
+        "n": 16
+      }
+    }
+  }
+}

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="390" viewBox="0 0 900 390">
+<title>Séries decididas sem calcular a interpolação</title><desc>1 200 sinais sintéticos por tolerância  ·  As quatro medições reutilizam os mesmos sinais.</desc>
+<rect width="900" height="390" fill="white"/>
+<text x="32" y="34" text-anchor="start" fill="#00746e" font-family="Arial, sans-serif" font-size="15" font-weight="700">SIEVE    /    TRACECHECK</text>
+<text x="32" y="72" text-anchor="start" fill="#183048" font-family="Arial, sans-serif" font-size="26" font-weight="700">Séries decididas sem calcular a interpolação</text>
+<text x="32" y="365" text-anchor="start" fill="#183048" font-family="Arial, sans-serif" font-size="16" font-weight="400">1 200 sinais sintéticos por tolerância  ·  As quatro medições reutilizam os mesmos sinais.</text>
+<text x="32" y="125" text-anchor="start" fill="#183048" font-family="Arial, sans-serif" font-size="17" font-weight="400">Tolerância 0</text>
+<rect x="260" y="110" width="430.000" height="16" fill="#e7eef1"/>
+<rect x="260" y="110" width="430.000" height="16" fill="#183048"/>
+<text x="710" y="125" text-anchor="start" fill="#183048" font-family="Arial, sans-serif" font-size="17" font-weight="700">1200/1200</text>
+<text x="32" y="181" text-anchor="start" fill="#183048" font-family="Arial, sans-serif" font-size="17" font-weight="400">Tolerância 2</text>
+<rect x="260" y="166" width="430.000" height="16" fill="#e7eef1"/>
+<rect x="260" y="166" width="314.975" height="16" fill="#183048"/>
+<text x="710" y="181" text-anchor="start" fill="#183048" font-family="Arial, sans-serif" font-size="17" font-weight="700">879/1200</text>
+<text x="32" y="237" text-anchor="start" fill="#183048" font-family="Arial, sans-serif" font-size="17" font-weight="400">Tolerância 4</text>
+<rect x="260" y="222" width="430.000" height="16" fill="#e7eef1"/>
+<rect x="260" y="222" width="380.192" height="16" fill="#00746e"/>
+<text x="710" y="237" text-anchor="start" fill="#183048" font-family="Arial, sans-serif" font-size="17" font-weight="700">1061/1200</text>
+<text x="32" y="293" text-anchor="start" fill="#183048" font-family="Arial, sans-serif" font-size="17" font-weight="400">Tolerância 8</text>
+<rect x="260" y="278" width="430.000" height="16" fill="#e7eef1"/>
+<rect x="260" y="278" width="366.217" height="16" fill="#183048"/>
+<text x="710" y="293" text-anchor="start" fill="#183048" font-family="Arial, sans-serif" font-size="17" font-weight="700">1022/1200</text>
+</svg>

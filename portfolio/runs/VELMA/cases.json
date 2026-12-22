@@ -1,0 +1,6998 @@
+{
+  "cases": [
+    {
+      "claim_s": 30,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": false,
+        "shortcut": false
+      },
+      "family": "F01",
+      "label": false,
+      "panel": "original",
+      "rule": "hold",
+      "series": "F01",
+      "truth_s": 34
+    },
+    {
+      "claim_s": 34,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": true,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "F01",
+      "label": true,
+      "panel": "original",
+      "rule": "hold",
+      "series": "F01",
+      "truth_s": 34
+    },
+    {
+      "claim_s": 31,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": false,
+        "shortcut": true
+      },
+      "family": "F01",
+      "label": false,
+      "panel": "original_probe",
+      "rule": "hold",
+      "series": "F01",
+      "truth_s": 34
+    },
+    {
+      "claim_s": 30,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": true
+      },
+      "family": "F01",
+      "label": true,
+      "panel": "original",
+      "rule": "span",
+      "series": "F01",
+      "truth_s": 30
+    },
+    {
+      "claim_s": 34,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": false
+      },
+      "family": "F01",
+      "label": false,
+      "panel": "original",
+      "rule": "span",
+      "series": "F01",
+      "truth_s": 30
+    },
+    {
+      "claim_s": 31,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": false
+      },
+      "family": "F01",
+      "label": false,
+      "panel": "original_probe",
+      "rule": "span",
+      "series": "F01",
+      "truth_s": 30
+    },
+    {
+      "claim_s": 30,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": true
+      },
+      "family": "F01",
+      "label": true,
+      "panel": "original",
+      "rule": "linear",
+      "series": "F01",
+      "truth_s": 30
+    },
+    {
+      "claim_s": 34,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": false
+      },
+      "family": "F01",
+      "label": false,
+      "panel": "original",
+      "rule": "linear",
+      "series": "F01",
+      "truth_s": 30
+    },
+    {
+      "claim_s": 31,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": false
+      },
+      "family": "F01",
+      "label": false,
+      "panel": "original_probe",
+      "rule": "linear",
+      "series": "F01",
+      "truth_s": 30
+    },
+    {
+      "claim_s": 50,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": true,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "F02",
+      "label": true,
+      "panel": "original",
+      "rule": "hold",
+      "series": "F02",
+      "truth_s": 50
+    },
+    {
+      "claim_s": 55,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": false,
+        "shortcut": false
+      },
+      "family": "F02",
+      "label": false,
+      "panel": "original",
+      "rule": "hold",
+      "series": "F02",
+      "truth_s": 50
+    },
+    {
+      "claim_s": 51,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": false,
+        "shortcut": false
+      },
+      "family": "F02",
+      "label": false,
+      "panel": "original_probe",
+      "rule": "hold",
+      "series": "F02",
+      "truth_s": 50
+    },
+    {
+      "claim_s": 50,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": true
+      },
+      "family": "F02",
+      "label": true,
+      "panel": "original",
+      "rule": "span",
+      "series": "F02",
+      "truth_s": 50
+    },
+    {
+      "claim_s": 55,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": false
+      },
+      "family": "F02",
+      "label": false,
+      "panel": "original",
+      "rule": "span",
+      "series": "F02",
+      "truth_s": 50
+    },
+    {
+      "claim_s": 51,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": false
+      },
+      "family": "F02",
+      "label": false,
+      "panel": "original_probe",
+      "rule": "span",
+      "series": "F02",
+      "truth_s": 50
+    },
+    {
+      "claim_s": 50,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": false
+      },
+      "family": "F02",
+      "label": false,
+      "panel": "original",
+      "rule": "linear",
+      "series": "F02",
+      "truth_s": 55
+    },
+    {
+      "claim_s": 55,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": true
+      },
+      "family": "F02",
+      "label": true,
+      "panel": "original",
+      "rule": "linear",
+      "series": "F02",
+      "truth_s": 55
+    },
+    {
+      "claim_s": 51,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": true
+      },
+      "family": "F02",
+      "label": false,
+      "panel": "original_probe",
+      "rule": "linear",
+      "series": "F02",
+      "truth_s": 55
+    },
+    {
+      "claim_s": 47,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": false,
+        "shortcut": false
+      },
+      "family": "F03",
+      "label": false,
+      "panel": "original",
+      "rule": "hold",
+      "series": "F03",
+      "truth_s": 50
+    },
+    {
+      "claim_s": 50,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": true,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "F03",
+      "label": true,
+      "panel": "original",
+      "rule": "hold",
+      "series": "F03",
+      "truth_s": 50
+    },
+    {
+      "claim_s": 48,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": false,
+        "shortcut": true
+      },
+      "family": "F03",
+      "label": false,
+      "panel": "original_probe",
+      "rule": "hold",
+      "series": "F03",
+      "truth_s": 50
+    },
+    {
+      "claim_s": 47,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": true
+      },
+      "family": "F03",
+      "label": true,
+      "panel": "original",
+      "rule": "span",
+      "series": "F03",
+      "truth_s": 47
+    },
+    {
+      "claim_s": 50,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": false
+      },
+      "family": "F03",
+      "label": false,
+      "panel": "original",
+      "rule": "span",
+      "series": "F03",
+      "truth_s": 47
+    },
+    {
+      "claim_s": 48,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": false
+      },
+      "family": "F03",
+      "label": false,
+      "panel": "original_probe",
+      "rule": "span",
+      "series": "F03",
+      "truth_s": 47
+    },
+    {
+      "claim_s": 47,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": true
+      },
+      "family": "F03",
+      "label": true,
+      "panel": "original",
+      "rule": "linear",
+      "series": "F03",
+      "truth_s": 47
+    },
+    {
+      "claim_s": 50,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": false
+      },
+      "family": "F03",
+      "label": false,
+      "panel": "original",
+      "rule": "linear",
+      "series": "F03",
+      "truth_s": 47
+    },
+    {
+      "claim_s": 48,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": false
+      },
+      "family": "F03",
+      "label": false,
+      "panel": "original_probe",
+      "rule": "linear",
+      "series": "F03",
+      "truth_s": 47
+    },
+    {
+      "claim_s": 11,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": false,
+        "shortcut": false
+      },
+      "family": "F04",
+      "label": false,
+      "panel": "original",
+      "rule": "hold",
+      "series": "F04",
+      "truth_s": 14
+    },
+    {
+      "claim_s": 14,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": true,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "F04",
+      "label": true,
+      "panel": "original",
+      "rule": "hold",
+      "series": "F04",
+      "truth_s": 14
+    },
+    {
+      "claim_s": 12,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": false,
+        "shortcut": true
+      },
+      "family": "F04",
+      "label": false,
+      "panel": "original_probe",
+      "rule": "hold",
+      "series": "F04",
+      "truth_s": 14
+    },
+    {
+      "claim_s": 11,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": true
+      },
+      "family": "F04",
+      "label": true,
+      "panel": "original",
+      "rule": "span",
+      "series": "F04",
+      "truth_s": 11
+    },
+    {
+      "claim_s": 14,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": false
+      },
+      "family": "F04",
+      "label": false,
+      "panel": "original",
+      "rule": "span",
+      "series": "F04",
+      "truth_s": 11
+    },
+    {
+      "claim_s": 12,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": false
+      },
+      "family": "F04",
+      "label": false,
+      "panel": "original_probe",
+      "rule": "span",
+      "series": "F04",
+      "truth_s": 11
+    },
+    {
+      "claim_s": 11,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": false
+      },
+      "family": "F04",
+      "label": false,
+      "panel": "original",
+      "rule": "linear",
+      "series": "F04",
+      "truth_s": 14
+    },
+    {
+      "claim_s": 14,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": true
+      },
+      "family": "F04",
+      "label": true,
+      "panel": "original",
+      "rule": "linear",
+      "series": "F04",
+      "truth_s": 14
+    },
+    {
+      "claim_s": 12,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": true
+      },
+      "family": "F04",
+      "label": false,
+      "panel": "original_probe",
+      "rule": "linear",
+      "series": "F04",
+      "truth_s": 14
+    },
+    {
+      "claim_s": 55,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": false,
+        "shortcut": false
+      },
+      "family": "F05",
+      "label": false,
+      "panel": "original",
+      "rule": "hold",
+      "series": "F05",
+      "truth_s": 57
+    },
+    {
+      "claim_s": 57,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": true,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "F05",
+      "label": true,
+      "panel": "original",
+      "rule": "hold",
+      "series": "F05",
+      "truth_s": 57
+    },
+    {
+      "claim_s": 56,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": false,
+        "shortcut": true
+      },
+      "family": "F05",
+      "label": false,
+      "panel": "original_probe",
+      "rule": "hold",
+      "series": "F05",
+      "truth_s": 57
+    },
+    {
+      "claim_s": 55,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": true
+      },
+      "family": "F05",
+      "label": true,
+      "panel": "original",
+      "rule": "span",
+      "series": "F05",
+      "truth_s": 55
+    },
+    {
+      "claim_s": 57,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": false
+      },
+      "family": "F05",
+      "label": false,
+      "panel": "original",
+      "rule": "span",
+      "series": "F05",
+      "truth_s": 55
+    },
+    {
+      "claim_s": 56,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": false
+      },
+      "family": "F05",
+      "label": false,
+      "panel": "original_probe",
+      "rule": "span",
+      "series": "F05",
+      "truth_s": 55
+    },
+    {
+      "claim_s": 55,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": false
+      },
+      "family": "F05",
+      "label": false,
+      "panel": "original",
+      "rule": "linear",
+      "series": "F05",
+      "truth_s": 57
+    },
+    {
+      "claim_s": 57,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": true
+      },
+      "family": "F05",
+      "label": true,
+      "panel": "original",
+      "rule": "linear",
+      "series": "F05",
+      "truth_s": 57
+    },
+    {
+      "claim_s": 56,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": true
+      },
+      "family": "F05",
+      "label": false,
+      "panel": "original_probe",
+      "rule": "linear",
+      "series": "F05",
+      "truth_s": 57
+    },
+    {
+      "claim_s": 20,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": false,
+        "shortcut": false
+      },
+      "family": "F06",
+      "label": false,
+      "panel": "original",
+      "rule": "hold",
+      "series": "F06",
+      "truth_s": 25
+    },
+    {
+      "claim_s": 25,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": true,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "F06",
+      "label": true,
+      "panel": "original",
+      "rule": "hold",
+      "series": "F06",
+      "truth_s": 25
+    },
+    {
+      "claim_s": 21,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": false,
+        "shortcut": true
+      },
+      "family": "F06",
+      "label": false,
+      "panel": "original_probe",
+      "rule": "hold",
+      "series": "F06",
+      "truth_s": 25
+    },
+    {
+      "claim_s": 20,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": true
+      },
+      "family": "F06",
+      "label": true,
+      "panel": "original",
+      "rule": "span",
+      "series": "F06",
+      "truth_s": 20
+    },
+    {
+      "claim_s": 25,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": false
+      },
+      "family": "F06",
+      "label": false,
+      "panel": "original",
+      "rule": "span",
+      "series": "F06",
+      "truth_s": 20
+    },
+    {
+      "claim_s": 21,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": false
+      },
+      "family": "F06",
+      "label": false,
+      "panel": "original_probe",
+      "rule": "span",
+      "series": "F06",
+      "truth_s": 20
+    },
+    {
+      "claim_s": 20,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": false
+      },
+      "family": "F06",
+      "label": false,
+      "panel": "original",
+      "rule": "linear",
+      "series": "F06",
+      "truth_s": 25
+    },
+    {
+      "claim_s": 25,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": true
+      },
+      "family": "F06",
+      "label": true,
+      "panel": "original",
+      "rule": "linear",
+      "series": "F06",
+      "truth_s": 25
+    },
+    {
+      "claim_s": 21,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": true
+      },
+      "family": "F06",
+      "label": false,
+      "panel": "original_probe",
+      "rule": "linear",
+      "series": "F06",
+      "truth_s": 25
+    },
+    {
+      "claim_s": 64,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": false,
+        "shortcut": false
+      },
+      "family": "F07",
+      "label": false,
+      "panel": "original",
+      "rule": "hold",
+      "series": "F07",
+      "truth_s": 68
+    },
+    {
+      "claim_s": 68,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": true,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "F07",
+      "label": true,
+      "panel": "original",
+      "rule": "hold",
+      "series": "F07",
+      "truth_s": 68
+    },
+    {
+      "claim_s": 65,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": false,
+        "shortcut": true
+      },
+      "family": "F07",
+      "label": false,
+      "panel": "original_probe",
+      "rule": "hold",
+      "series": "F07",
+      "truth_s": 68
+    },
+    {
+      "claim_s": 64,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": true
+      },
+      "family": "F07",
+      "label": true,
+      "panel": "original",
+      "rule": "span",
+      "series": "F07",
+      "truth_s": 64
+    },
+    {
+      "claim_s": 68,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": false
+      },
+      "family": "F07",
+      "label": false,
+      "panel": "original",
+      "rule": "span",
+      "series": "F07",
+      "truth_s": 64
+    },
+    {
+      "claim_s": 65,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": false
+      },
+      "family": "F07",
+      "label": false,
+      "panel": "original_probe",
+      "rule": "span",
+      "series": "F07",
+      "truth_s": 64
+    },
+    {
+      "claim_s": 64,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": true
+      },
+      "family": "F07",
+      "label": true,
+      "panel": "original",
+      "rule": "linear",
+      "series": "F07",
+      "truth_s": 64
+    },
+    {
+      "claim_s": 68,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": false
+      },
+      "family": "F07",
+      "label": false,
+      "panel": "original",
+      "rule": "linear",
+      "series": "F07",
+      "truth_s": 64
+    },
+    {
+      "claim_s": 65,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": false
+      },
+      "family": "F07",
+      "label": false,
+      "panel": "original_probe",
+      "rule": "linear",
+      "series": "F07",
+      "truth_s": 64
+    },
+    {
+      "claim_s": 28,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": true,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "F08",
+      "label": true,
+      "panel": "original",
+      "rule": "hold",
+      "series": "F08",
+      "truth_s": 28
+    },
+    {
+      "claim_s": 30,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": false,
+        "shortcut": false
+      },
+      "family": "F08",
+      "label": false,
+      "panel": "original",
+      "rule": "hold",
+      "series": "F08",
+      "truth_s": 28
+    },
+    {
+      "claim_s": 29,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": false,
+        "shortcut": false
+      },
+      "family": "F08",
+      "label": false,
+      "panel": "original_probe",
+      "rule": "hold",
+      "series": "F08",
+      "truth_s": 28
+    },
+    {
+      "claim_s": 28,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": true
+      },
+      "family": "F08",
+      "label": true,
+      "panel": "original",
+      "rule": "span",
+      "series": "F08",
+      "truth_s": 28
+    },
+    {
+      "claim_s": 30,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": false
+      },
+      "family": "F08",
+      "label": false,
+      "panel": "original",
+      "rule": "span",
+      "series": "F08",
+      "truth_s": 28
+    },
+    {
+      "claim_s": 29,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": false
+      },
+      "family": "F08",
+      "label": false,
+      "panel": "original_probe",
+      "rule": "span",
+      "series": "F08",
+      "truth_s": 28
+    },
+    {
+      "claim_s": 28,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": false
+      },
+      "family": "F08",
+      "label": false,
+      "panel": "original",
+      "rule": "linear",
+      "series": "F08",
+      "truth_s": 30
+    },
+    {
+      "claim_s": 30,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": true
+      },
+      "family": "F08",
+      "label": true,
+      "panel": "original",
+      "rule": "linear",
+      "series": "F08",
+      "truth_s": 30
+    },
+    {
+      "claim_s": 29,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": true
+      },
+      "family": "F08",
+      "label": false,
+      "panel": "original_probe",
+      "rule": "linear",
+      "series": "F08",
+      "truth_s": 30
+    },
+    {
+      "claim_s": 14,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": false,
+        "shortcut": false
+      },
+      "family": "F09",
+      "label": false,
+      "panel": "original",
+      "rule": "hold",
+      "series": "F09",
+      "truth_s": 18
+    },
+    {
+      "claim_s": 18,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": true,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "F09",
+      "label": true,
+      "panel": "original",
+      "rule": "hold",
+      "series": "F09",
+      "truth_s": 18
+    },
+    {
+      "claim_s": 15,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": false,
+        "shortcut": true
+      },
+      "family": "F09",
+      "label": false,
+      "panel": "original_probe",
+      "rule": "hold",
+      "series": "F09",
+      "truth_s": 18
+    },
+    {
+      "claim_s": 14,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": true
+      },
+      "family": "F09",
+      "label": true,
+      "panel": "original",
+      "rule": "span",
+      "series": "F09",
+      "truth_s": 14
+    },
+    {
+      "claim_s": 18,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": false
+      },
+      "family": "F09",
+      "label": false,
+      "panel": "original",
+      "rule": "span",
+      "series": "F09",
+      "truth_s": 14
+    },
+    {
+      "claim_s": 15,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": false
+      },
+      "family": "F09",
+      "label": false,
+      "panel": "original_probe",
+      "rule": "span",
+      "series": "F09",
+      "truth_s": 14
+    },
+    {
+      "claim_s": 14,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": true
+      },
+      "family": "F09",
+      "label": true,
+      "panel": "original",
+      "rule": "linear",
+      "series": "F09",
+      "truth_s": 14
+    },
+    {
+      "claim_s": 18,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": false
+      },
+      "family": "F09",
+      "label": false,
+      "panel": "original",
+      "rule": "linear",
+      "series": "F09",
+      "truth_s": 14
+    },
+    {
+      "claim_s": 15,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": false
+      },
+      "family": "F09",
+      "label": false,
+      "panel": "original_probe",
+      "rule": "linear",
+      "series": "F09",
+      "truth_s": 14
+    },
+    {
+      "claim_s": 61,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": true,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "F10",
+      "label": true,
+      "panel": "original",
+      "rule": "hold",
+      "series": "F10",
+      "truth_s": 61
+    },
+    {
+      "claim_s": 64,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": false,
+        "shortcut": false
+      },
+      "family": "F10",
+      "label": false,
+      "panel": "original",
+      "rule": "hold",
+      "series": "F10",
+      "truth_s": 61
+    },
+    {
+      "claim_s": 62,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": false,
+        "shortcut": false
+      },
+      "family": "F10",
+      "label": false,
+      "panel": "original_probe",
+      "rule": "hold",
+      "series": "F10",
+      "truth_s": 61
+    },
+    {
+      "claim_s": 61,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": true
+      },
+      "family": "F10",
+      "label": true,
+      "panel": "original",
+      "rule": "span",
+      "series": "F10",
+      "truth_s": 61
+    },
+    {
+      "claim_s": 64,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": false
+      },
+      "family": "F10",
+      "label": false,
+      "panel": "original",
+      "rule": "span",
+      "series": "F10",
+      "truth_s": 61
+    },
+    {
+      "claim_s": 62,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": false
+      },
+      "family": "F10",
+      "label": false,
+      "panel": "original_probe",
+      "rule": "span",
+      "series": "F10",
+      "truth_s": 61
+    },
+    {
+      "claim_s": 61,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": false
+      },
+      "family": "F10",
+      "label": false,
+      "panel": "original",
+      "rule": "linear",
+      "series": "F10",
+      "truth_s": 64
+    },
+    {
+      "claim_s": 64,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": true
+      },
+      "family": "F10",
+      "label": true,
+      "panel": "original",
+      "rule": "linear",
+      "series": "F10",
+      "truth_s": 64
+    },
+    {
+      "claim_s": 62,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": true
+      },
+      "family": "F10",
+      "label": false,
+      "panel": "original_probe",
+      "rule": "linear",
+      "series": "F10",
+      "truth_s": 64
+    },
+    {
+      "claim_s": 68,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": false,
+        "shortcut": false
+      },
+      "family": "F11",
+      "label": false,
+      "panel": "original",
+      "rule": "hold",
+      "series": "F11",
+      "truth_s": 71
+    },
+    {
+      "claim_s": 71,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": true,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "F11",
+      "label": true,
+      "panel": "original",
+      "rule": "hold",
+      "series": "F11",
+      "truth_s": 71
+    },
+    {
+      "claim_s": 69,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": false,
+        "shortcut": true
+      },
+      "family": "F11",
+      "label": false,
+      "panel": "original_probe",
+      "rule": "hold",
+      "series": "F11",
+      "truth_s": 71
+    },
+    {
+      "claim_s": 68,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": true
+      },
+      "family": "F11",
+      "label": true,
+      "panel": "original",
+      "rule": "span",
+      "series": "F11",
+      "truth_s": 68
+    },
+    {
+      "claim_s": 71,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": false
+      },
+      "family": "F11",
+      "label": false,
+      "panel": "original",
+      "rule": "span",
+      "series": "F11",
+      "truth_s": 68
+    },
+    {
+      "claim_s": 69,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": false
+      },
+      "family": "F11",
+      "label": false,
+      "panel": "original_probe",
+      "rule": "span",
+      "series": "F11",
+      "truth_s": 68
+    },
+    {
+      "claim_s": 68,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": false
+      },
+      "family": "F11",
+      "label": false,
+      "panel": "original",
+      "rule": "linear",
+      "series": "F11",
+      "truth_s": 71
+    },
+    {
+      "claim_s": 71,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": true
+      },
+      "family": "F11",
+      "label": true,
+      "panel": "original",
+      "rule": "linear",
+      "series": "F11",
+      "truth_s": 71
+    },
+    {
+      "claim_s": 69,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": true
+      },
+      "family": "F11",
+      "label": false,
+      "panel": "original_probe",
+      "rule": "linear",
+      "series": "F11",
+      "truth_s": 71
+    },
+    {
+      "claim_s": 25,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": false,
+        "shortcut": false
+      },
+      "family": "F12",
+      "label": false,
+      "panel": "original",
+      "rule": "hold",
+      "series": "F12",
+      "truth_s": 28
+    },
+    {
+      "claim_s": 28,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": true,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "F12",
+      "label": true,
+      "panel": "original",
+      "rule": "hold",
+      "series": "F12",
+      "truth_s": 28
+    },
+    {
+      "claim_s": 26,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": false,
+        "shortcut": true
+      },
+      "family": "F12",
+      "label": false,
+      "panel": "original_probe",
+      "rule": "hold",
+      "series": "F12",
+      "truth_s": 28
+    },
+    {
+      "claim_s": 25,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": true
+      },
+      "family": "F12",
+      "label": true,
+      "panel": "original",
+      "rule": "span",
+      "series": "F12",
+      "truth_s": 25
+    },
+    {
+      "claim_s": 28,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": false
+      },
+      "family": "F12",
+      "label": false,
+      "panel": "original",
+      "rule": "span",
+      "series": "F12",
+      "truth_s": 25
+    },
+    {
+      "claim_s": 26,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": false
+      },
+      "family": "F12",
+      "label": false,
+      "panel": "original_probe",
+      "rule": "span",
+      "series": "F12",
+      "truth_s": 25
+    },
+    {
+      "claim_s": 25,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": true
+      },
+      "family": "F12",
+      "label": true,
+      "panel": "original",
+      "rule": "linear",
+      "series": "F12",
+      "truth_s": 25
+    },
+    {
+      "claim_s": 28,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": false
+      },
+      "family": "F12",
+      "label": false,
+      "panel": "original",
+      "rule": "linear",
+      "series": "F12",
+      "truth_s": 25
+    },
+    {
+      "claim_s": 26,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": false
+      },
+      "family": "F12",
+      "label": false,
+      "panel": "original_probe",
+      "rule": "linear",
+      "series": "F12",
+      "truth_s": 25
+    },
+    {
+      "claim_s": 34,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": false,
+        "shortcut": false
+      },
+      "family": "F13",
+      "label": false,
+      "panel": "original",
+      "rule": "hold",
+      "series": "F13",
+      "truth_s": 37
+    },
+    {
+      "claim_s": 37,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": true,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "F13",
+      "label": true,
+      "panel": "original",
+      "rule": "hold",
+      "series": "F13",
+      "truth_s": 37
+    },
+    {
+      "claim_s": 35,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": false,
+        "shortcut": true
+      },
+      "family": "F13",
+      "label": false,
+      "panel": "original_probe",
+      "rule": "hold",
+      "series": "F13",
+      "truth_s": 37
+    },
+    {
+      "claim_s": 34,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": true
+      },
+      "family": "F13",
+      "label": true,
+      "panel": "original",
+      "rule": "span",
+      "series": "F13",
+      "truth_s": 34
+    },
+    {
+      "claim_s": 37,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": false
+      },
+      "family": "F13",
+      "label": false,
+      "panel": "original",
+      "rule": "span",
+      "series": "F13",
+      "truth_s": 34
+    },
+    {
+      "claim_s": 35,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": false
+      },
+      "family": "F13",
+      "label": false,
+      "panel": "original_probe",
+      "rule": "span",
+      "series": "F13",
+      "truth_s": 34
+    },
+    {
+      "claim_s": 34,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": false
+      },
+      "family": "F13",
+      "label": false,
+      "panel": "original",
+      "rule": "linear",
+      "series": "F13",
+      "truth_s": 37
+    },
+    {
+      "claim_s": 37,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": true
+      },
+      "family": "F13",
+      "label": true,
+      "panel": "original",
+      "rule": "linear",
+      "series": "F13",
+      "truth_s": 37
+    },
+    {
+      "claim_s": 35,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": true
+      },
+      "family": "F13",
+      "label": false,
+      "panel": "original_probe",
+      "rule": "linear",
+      "series": "F13",
+      "truth_s": 37
+    },
+    {
+      "claim_s": 57,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": true,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "F14",
+      "label": true,
+      "panel": "original",
+      "rule": "hold",
+      "series": "F14",
+      "truth_s": 57
+    },
+    {
+      "claim_s": 61,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": false,
+        "shortcut": false
+      },
+      "family": "F14",
+      "label": false,
+      "panel": "original",
+      "rule": "hold",
+      "series": "F14",
+      "truth_s": 57
+    },
+    {
+      "claim_s": 58,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": false,
+        "shortcut": false
+      },
+      "family": "F14",
+      "label": false,
+      "panel": "original_probe",
+      "rule": "hold",
+      "series": "F14",
+      "truth_s": 57
+    },
+    {
+      "claim_s": 57,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": true
+      },
+      "family": "F14",
+      "label": true,
+      "panel": "original",
+      "rule": "span",
+      "series": "F14",
+      "truth_s": 57
+    },
+    {
+      "claim_s": 61,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": false
+      },
+      "family": "F14",
+      "label": false,
+      "panel": "original",
+      "rule": "span",
+      "series": "F14",
+      "truth_s": 57
+    },
+    {
+      "claim_s": 58,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": false
+      },
+      "family": "F14",
+      "label": false,
+      "panel": "original_probe",
+      "rule": "span",
+      "series": "F14",
+      "truth_s": 57
+    },
+    {
+      "claim_s": 57,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": false
+      },
+      "family": "F14",
+      "label": false,
+      "panel": "original",
+      "rule": "linear",
+      "series": "F14",
+      "truth_s": 61
+    },
+    {
+      "claim_s": 61,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": true
+      },
+      "family": "F14",
+      "label": true,
+      "panel": "original",
+      "rule": "linear",
+      "series": "F14",
+      "truth_s": 61
+    },
+    {
+      "claim_s": 58,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": true
+      },
+      "family": "F14",
+      "label": false,
+      "panel": "original_probe",
+      "rule": "linear",
+      "series": "F14",
+      "truth_s": 61
+    },
+    {
+      "claim_s": 18,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": true,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "F15",
+      "label": true,
+      "panel": "original",
+      "rule": "hold",
+      "series": "F15",
+      "truth_s": 18
+    },
+    {
+      "claim_s": 20,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": false,
+        "shortcut": false
+      },
+      "family": "F15",
+      "label": false,
+      "panel": "original",
+      "rule": "hold",
+      "series": "F15",
+      "truth_s": 18
+    },
+    {
+      "claim_s": 19,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": false,
+        "shortcut": false
+      },
+      "family": "F15",
+      "label": false,
+      "panel": "original_probe",
+      "rule": "hold",
+      "series": "F15",
+      "truth_s": 18
+    },
+    {
+      "claim_s": 18,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": true
+      },
+      "family": "F15",
+      "label": true,
+      "panel": "original",
+      "rule": "span",
+      "series": "F15",
+      "truth_s": 18
+    },
+    {
+      "claim_s": 20,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": false
+      },
+      "family": "F15",
+      "label": false,
+      "panel": "original",
+      "rule": "span",
+      "series": "F15",
+      "truth_s": 18
+    },
+    {
+      "claim_s": 19,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": false
+      },
+      "family": "F15",
+      "label": false,
+      "panel": "original_probe",
+      "rule": "span",
+      "series": "F15",
+      "truth_s": 18
+    },
+    {
+      "claim_s": 18,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": false
+      },
+      "family": "F15",
+      "label": false,
+      "panel": "original",
+      "rule": "linear",
+      "series": "F15",
+      "truth_s": 20
+    },
+    {
+      "claim_s": 20,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": true
+      },
+      "family": "F15",
+      "label": true,
+      "panel": "original",
+      "rule": "linear",
+      "series": "F15",
+      "truth_s": 20
+    },
+    {
+      "claim_s": 19,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": true
+      },
+      "family": "F15",
+      "label": false,
+      "panel": "original_probe",
+      "rule": "linear",
+      "series": "F15",
+      "truth_s": 20
+    },
+    {
+      "claim_s": 43,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": false,
+        "shortcut": false
+      },
+      "family": "F16",
+      "label": false,
+      "panel": "original",
+      "rule": "hold",
+      "series": "F16",
+      "truth_s": 47
+    },
+    {
+      "claim_s": 47,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": true,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "F16",
+      "label": true,
+      "panel": "original",
+      "rule": "hold",
+      "series": "F16",
+      "truth_s": 47
+    },
+    {
+      "claim_s": 44,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": false,
+        "shortcut": true
+      },
+      "family": "F16",
+      "label": false,
+      "panel": "original_probe",
+      "rule": "hold",
+      "series": "F16",
+      "truth_s": 47
+    },
+    {
+      "claim_s": 43,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": true
+      },
+      "family": "F16",
+      "label": true,
+      "panel": "original",
+      "rule": "span",
+      "series": "F16",
+      "truth_s": 43
+    },
+    {
+      "claim_s": 47,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": false
+      },
+      "family": "F16",
+      "label": false,
+      "panel": "original",
+      "rule": "span",
+      "series": "F16",
+      "truth_s": 43
+    },
+    {
+      "claim_s": 44,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": false
+      },
+      "family": "F16",
+      "label": false,
+      "panel": "original_probe",
+      "rule": "span",
+      "series": "F16",
+      "truth_s": 43
+    },
+    {
+      "claim_s": 43,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": false
+      },
+      "family": "F16",
+      "label": false,
+      "panel": "original",
+      "rule": "linear",
+      "series": "F16",
+      "truth_s": 47
+    },
+    {
+      "claim_s": 47,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": true
+      },
+      "family": "F16",
+      "label": true,
+      "panel": "original",
+      "rule": "linear",
+      "series": "F16",
+      "truth_s": 47
+    },
+    {
+      "claim_s": 44,
+      "decisions": {
+        "accept_all": true,
+        "shortcut": true
+      },
+      "family": "F16",
+      "label": false,
+      "panel": "original_probe",
+      "rule": "linear",
+      "series": "F16",
+      "truth_s": 47
+    },
+    {
+      "claim_s": 11,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": true,
+        "reject_plus_one": false,
+        "shortcut": true
+      },
+      "family": "D01",
+      "label": true,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D01A",
+      "truth_s": 11
+    },
+    {
+      "claim_s": 12,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D01",
+      "label": false,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D01A",
+      "truth_s": 11
+    },
+    {
+      "claim_s": 13,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D01",
+      "label": false,
+      "panel": "extra_false",
+      "rule": "hold",
+      "series": "D01A",
+      "truth_s": 11
+    },
+    {
+      "claim_s": 11,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": false,
+        "shortcut": true
+      },
+      "family": "D01",
+      "label": false,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D01B",
+      "truth_s": 12
+    },
+    {
+      "claim_s": 12,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": true,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D01",
+      "label": true,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D01B",
+      "truth_s": 12
+    },
+    {
+      "claim_s": 13,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D01",
+      "label": false,
+      "panel": "extra_false",
+      "rule": "hold",
+      "series": "D01B",
+      "truth_s": 12
+    },
+    {
+      "claim_s": 26,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D02",
+      "label": false,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D02A",
+      "truth_s": 24
+    },
+    {
+      "claim_s": 24,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": true,
+        "reject_plus_one": false,
+        "shortcut": true
+      },
+      "family": "D02",
+      "label": true,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D02A",
+      "truth_s": 24
+    },
+    {
+      "claim_s": 27,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D02",
+      "label": false,
+      "panel": "extra_false",
+      "rule": "hold",
+      "series": "D02A",
+      "truth_s": 24
+    },
+    {
+      "claim_s": 26,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": true,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D02",
+      "label": true,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D02B",
+      "truth_s": 26
+    },
+    {
+      "claim_s": 24,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": false,
+        "shortcut": true
+      },
+      "family": "D02",
+      "label": false,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D02B",
+      "truth_s": 26
+    },
+    {
+      "claim_s": 27,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D02",
+      "label": false,
+      "panel": "extra_false",
+      "rule": "hold",
+      "series": "D02B",
+      "truth_s": 26
+    },
+    {
+      "claim_s": 40,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D03",
+      "label": false,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D03A",
+      "truth_s": 37
+    },
+    {
+      "claim_s": 37,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": true,
+        "reject_plus_one": false,
+        "shortcut": true
+      },
+      "family": "D03",
+      "label": true,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D03A",
+      "truth_s": 37
+    },
+    {
+      "claim_s": 41,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D03",
+      "label": false,
+      "panel": "extra_false",
+      "rule": "hold",
+      "series": "D03A",
+      "truth_s": 37
+    },
+    {
+      "claim_s": 40,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": true,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D03",
+      "label": true,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D03B",
+      "truth_s": 40
+    },
+    {
+      "claim_s": 37,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": false,
+        "shortcut": true
+      },
+      "family": "D03",
+      "label": false,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D03B",
+      "truth_s": 40
+    },
+    {
+      "claim_s": 41,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D03",
+      "label": false,
+      "panel": "extra_false",
+      "rule": "hold",
+      "series": "D03B",
+      "truth_s": 40
+    },
+    {
+      "claim_s": 18,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": true,
+        "reject_plus_one": false,
+        "shortcut": true
+      },
+      "family": "D04",
+      "label": true,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D04A",
+      "truth_s": 18
+    },
+    {
+      "claim_s": 22,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D04",
+      "label": false,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D04A",
+      "truth_s": 18
+    },
+    {
+      "claim_s": 23,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D04",
+      "label": false,
+      "panel": "extra_false",
+      "rule": "hold",
+      "series": "D04A",
+      "truth_s": 18
+    },
+    {
+      "claim_s": 18,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": false,
+        "shortcut": true
+      },
+      "family": "D04",
+      "label": false,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D04B",
+      "truth_s": 22
+    },
+    {
+      "claim_s": 22,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": true,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D04",
+      "label": true,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D04B",
+      "truth_s": 22
+    },
+    {
+      "claim_s": 23,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D04",
+      "label": false,
+      "panel": "extra_false",
+      "rule": "hold",
+      "series": "D04B",
+      "truth_s": 22
+    },
+    {
+      "claim_s": 31,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": false,
+        "shortcut": true
+      },
+      "family": "D05",
+      "label": false,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D05A",
+      "truth_s": 32
+    },
+    {
+      "claim_s": 32,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": true,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D05",
+      "label": true,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D05A",
+      "truth_s": 32
+    },
+    {
+      "claim_s": 33,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D05",
+      "label": false,
+      "panel": "extra_false",
+      "rule": "hold",
+      "series": "D05A",
+      "truth_s": 32
+    },
+    {
+      "claim_s": 31,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": true,
+        "reject_plus_one": false,
+        "shortcut": true
+      },
+      "family": "D05",
+      "label": true,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D05B",
+      "truth_s": 31
+    },
+    {
+      "claim_s": 32,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D05",
+      "label": false,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D05B",
+      "truth_s": 31
+    },
+    {
+      "claim_s": 33,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D05",
+      "label": false,
+      "panel": "extra_false",
+      "rule": "hold",
+      "series": "D05B",
+      "truth_s": 31
+    },
+    {
+      "claim_s": 14,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": true,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D06",
+      "label": true,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D06A",
+      "truth_s": 14
+    },
+    {
+      "claim_s": 12,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": false,
+        "shortcut": true
+      },
+      "family": "D06",
+      "label": false,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D06A",
+      "truth_s": 14
+    },
+    {
+      "claim_s": 15,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D06",
+      "label": false,
+      "panel": "extra_false",
+      "rule": "hold",
+      "series": "D06A",
+      "truth_s": 14
+    },
+    {
+      "claim_s": 14,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D06",
+      "label": false,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D06B",
+      "truth_s": 12
+    },
+    {
+      "claim_s": 12,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": true,
+        "reject_plus_one": false,
+        "shortcut": true
+      },
+      "family": "D06",
+      "label": true,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D06B",
+      "truth_s": 12
+    },
+    {
+      "claim_s": 15,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D06",
+      "label": false,
+      "panel": "extra_false",
+      "rule": "hold",
+      "series": "D06B",
+      "truth_s": 12
+    },
+    {
+      "claim_s": 28,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": true,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D07",
+      "label": true,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D07A",
+      "truth_s": 28
+    },
+    {
+      "claim_s": 25,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": false,
+        "shortcut": true
+      },
+      "family": "D07",
+      "label": false,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D07A",
+      "truth_s": 28
+    },
+    {
+      "claim_s": 29,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D07",
+      "label": false,
+      "panel": "extra_false",
+      "rule": "hold",
+      "series": "D07A",
+      "truth_s": 28
+    },
+    {
+      "claim_s": 28,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D07",
+      "label": false,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D07B",
+      "truth_s": 25
+    },
+    {
+      "claim_s": 25,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": true,
+        "reject_plus_one": false,
+        "shortcut": true
+      },
+      "family": "D07",
+      "label": true,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D07B",
+      "truth_s": 25
+    },
+    {
+      "claim_s": 29,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D07",
+      "label": false,
+      "panel": "extra_false",
+      "rule": "hold",
+      "series": "D07B",
+      "truth_s": 25
+    },
+    {
+      "claim_s": 38,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": false,
+        "shortcut": true
+      },
+      "family": "D08",
+      "label": false,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D08A",
+      "truth_s": 42
+    },
+    {
+      "claim_s": 42,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": true,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D08",
+      "label": true,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D08A",
+      "truth_s": 42
+    },
+    {
+      "claim_s": 43,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D08",
+      "label": false,
+      "panel": "extra_false",
+      "rule": "hold",
+      "series": "D08A",
+      "truth_s": 42
+    },
+    {
+      "claim_s": 38,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": true,
+        "reject_plus_one": false,
+        "shortcut": true
+      },
+      "family": "D08",
+      "label": true,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D08B",
+      "truth_s": 38
+    },
+    {
+      "claim_s": 42,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D08",
+      "label": false,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D08B",
+      "truth_s": 38
+    },
+    {
+      "claim_s": 43,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D08",
+      "label": false,
+      "panel": "extra_false",
+      "rule": "hold",
+      "series": "D08B",
+      "truth_s": 38
+    },
+    {
+      "claim_s": 19,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": true,
+        "reject_plus_one": false,
+        "shortcut": true
+      },
+      "family": "D09",
+      "label": true,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D09A",
+      "truth_s": 19
+    },
+    {
+      "claim_s": 20,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D09",
+      "label": false,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D09A",
+      "truth_s": 19
+    },
+    {
+      "claim_s": 21,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D09",
+      "label": false,
+      "panel": "extra_false",
+      "rule": "hold",
+      "series": "D09A",
+      "truth_s": 19
+    },
+    {
+      "claim_s": 19,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": false,
+        "shortcut": true
+      },
+      "family": "D09",
+      "label": false,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D09B",
+      "truth_s": 20
+    },
+    {
+      "claim_s": 20,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": true,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D09",
+      "label": true,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D09B",
+      "truth_s": 20
+    },
+    {
+      "claim_s": 21,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D09",
+      "label": false,
+      "panel": "extra_false",
+      "rule": "hold",
+      "series": "D09B",
+      "truth_s": 20
+    },
+    {
+      "claim_s": 34,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D10",
+      "label": false,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D10A",
+      "truth_s": 32
+    },
+    {
+      "claim_s": 32,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": true,
+        "reject_plus_one": false,
+        "shortcut": true
+      },
+      "family": "D10",
+      "label": true,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D10A",
+      "truth_s": 32
+    },
+    {
+      "claim_s": 35,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D10",
+      "label": false,
+      "panel": "extra_false",
+      "rule": "hold",
+      "series": "D10A",
+      "truth_s": 32
+    },
+    {
+      "claim_s": 34,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": true,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D10",
+      "label": true,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D10B",
+      "truth_s": 34
+    },
+    {
+      "claim_s": 32,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": false,
+        "shortcut": true
+      },
+      "family": "D10",
+      "label": false,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D10B",
+      "truth_s": 34
+    },
+    {
+      "claim_s": 35,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D10",
+      "label": false,
+      "panel": "extra_false",
+      "rule": "hold",
+      "series": "D10B",
+      "truth_s": 34
+    },
+    {
+      "claim_s": 16,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D11",
+      "label": false,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D11A",
+      "truth_s": 13
+    },
+    {
+      "claim_s": 13,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": true,
+        "reject_plus_one": false,
+        "shortcut": true
+      },
+      "family": "D11",
+      "label": true,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D11A",
+      "truth_s": 13
+    },
+    {
+      "claim_s": 17,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D11",
+      "label": false,
+      "panel": "extra_false",
+      "rule": "hold",
+      "series": "D11A",
+      "truth_s": 13
+    },
+    {
+      "claim_s": 16,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": true,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D11",
+      "label": true,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D11B",
+      "truth_s": 16
+    },
+    {
+      "claim_s": 13,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": false,
+        "shortcut": true
+      },
+      "family": "D11",
+      "label": false,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D11B",
+      "truth_s": 16
+    },
+    {
+      "claim_s": 17,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D11",
+      "label": false,
+      "panel": "extra_false",
+      "rule": "hold",
+      "series": "D11B",
+      "truth_s": 16
+    },
+    {
+      "claim_s": 26,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": true,
+        "reject_plus_one": false,
+        "shortcut": true
+      },
+      "family": "D12",
+      "label": true,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D12A",
+      "truth_s": 26
+    },
+    {
+      "claim_s": 30,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D12",
+      "label": false,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D12A",
+      "truth_s": 26
+    },
+    {
+      "claim_s": 31,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D12",
+      "label": false,
+      "panel": "extra_false",
+      "rule": "hold",
+      "series": "D12A",
+      "truth_s": 26
+    },
+    {
+      "claim_s": 26,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": false,
+        "shortcut": true
+      },
+      "family": "D12",
+      "label": false,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D12B",
+      "truth_s": 30
+    },
+    {
+      "claim_s": 30,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": true,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D12",
+      "label": true,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D12B",
+      "truth_s": 30
+    },
+    {
+      "claim_s": 31,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D12",
+      "label": false,
+      "panel": "extra_false",
+      "rule": "hold",
+      "series": "D12B",
+      "truth_s": 30
+    },
+    {
+      "claim_s": 39,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": false,
+        "shortcut": true
+      },
+      "family": "D13",
+      "label": false,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D13A",
+      "truth_s": 40
+    },
+    {
+      "claim_s": 40,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": true,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D13",
+      "label": true,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D13A",
+      "truth_s": 40
+    },
+    {
+      "claim_s": 41,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D13",
+      "label": false,
+      "panel": "extra_false",
+      "rule": "hold",
+      "series": "D13A",
+      "truth_s": 40
+    },
+    {
+      "claim_s": 39,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": true,
+        "reject_plus_one": false,
+        "shortcut": true
+      },
+      "family": "D13",
+      "label": true,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D13B",
+      "truth_s": 39
+    },
+    {
+      "claim_s": 40,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D13",
+      "label": false,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D13B",
+      "truth_s": 39
+    },
+    {
+      "claim_s": 41,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D13",
+      "label": false,
+      "panel": "extra_false",
+      "rule": "hold",
+      "series": "D13B",
+      "truth_s": 39
+    },
+    {
+      "claim_s": 22,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": true,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D14",
+      "label": true,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D14A",
+      "truth_s": 22
+    },
+    {
+      "claim_s": 20,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": false,
+        "shortcut": true
+      },
+      "family": "D14",
+      "label": false,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D14A",
+      "truth_s": 22
+    },
+    {
+      "claim_s": 23,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D14",
+      "label": false,
+      "panel": "extra_false",
+      "rule": "hold",
+      "series": "D14A",
+      "truth_s": 22
+    },
+    {
+      "claim_s": 22,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D14",
+      "label": false,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D14B",
+      "truth_s": 20
+    },
+    {
+      "claim_s": 20,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": true,
+        "reject_plus_one": false,
+        "shortcut": true
+      },
+      "family": "D14",
+      "label": true,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D14B",
+      "truth_s": 20
+    },
+    {
+      "claim_s": 23,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D14",
+      "label": false,
+      "panel": "extra_false",
+      "rule": "hold",
+      "series": "D14B",
+      "truth_s": 20
+    },
+    {
+      "claim_s": 36,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": true,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D15",
+      "label": true,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D15A",
+      "truth_s": 36
+    },
+    {
+      "claim_s": 33,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": false,
+        "shortcut": true
+      },
+      "family": "D15",
+      "label": false,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D15A",
+      "truth_s": 36
+    },
+    {
+      "claim_s": 37,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D15",
+      "label": false,
+      "panel": "extra_false",
+      "rule": "hold",
+      "series": "D15A",
+      "truth_s": 36
+    },
+    {
+      "claim_s": 36,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D15",
+      "label": false,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D15B",
+      "truth_s": 33
+    },
+    {
+      "claim_s": 33,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": true,
+        "reject_plus_one": false,
+        "shortcut": true
+      },
+      "family": "D15",
+      "label": true,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D15B",
+      "truth_s": 33
+    },
+    {
+      "claim_s": 37,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D15",
+      "label": false,
+      "panel": "extra_false",
+      "rule": "hold",
+      "series": "D15B",
+      "truth_s": 33
+    },
+    {
+      "claim_s": 14,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": false,
+        "shortcut": true
+      },
+      "family": "D16",
+      "label": false,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D16A",
+      "truth_s": 18
+    },
+    {
+      "claim_s": 18,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": true,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D16",
+      "label": true,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D16A",
+      "truth_s": 18
+    },
+    {
+      "claim_s": 19,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D16",
+      "label": false,
+      "panel": "extra_false",
+      "rule": "hold",
+      "series": "D16A",
+      "truth_s": 18
+    },
+    {
+      "claim_s": 14,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": true,
+        "reject_plus_one": false,
+        "shortcut": true
+      },
+      "family": "D16",
+      "label": true,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D16B",
+      "truth_s": 14
+    },
+    {
+      "claim_s": 18,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D16",
+      "label": false,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D16B",
+      "truth_s": 14
+    },
+    {
+      "claim_s": 19,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D16",
+      "label": false,
+      "panel": "extra_false",
+      "rule": "hold",
+      "series": "D16B",
+      "truth_s": 14
+    },
+    {
+      "claim_s": 27,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": true,
+        "reject_plus_one": false,
+        "shortcut": true
+      },
+      "family": "D17",
+      "label": true,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D17A",
+      "truth_s": 27
+    },
+    {
+      "claim_s": 28,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D17",
+      "label": false,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D17A",
+      "truth_s": 27
+    },
+    {
+      "claim_s": 29,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D17",
+      "label": false,
+      "panel": "extra_false",
+      "rule": "hold",
+      "series": "D17A",
+      "truth_s": 27
+    },
+    {
+      "claim_s": 27,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": false,
+        "shortcut": true
+      },
+      "family": "D17",
+      "label": false,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D17B",
+      "truth_s": 28
+    },
+    {
+      "claim_s": 28,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": true,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D17",
+      "label": true,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D17B",
+      "truth_s": 28
+    },
+    {
+      "claim_s": 29,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D17",
+      "label": false,
+      "panel": "extra_false",
+      "rule": "hold",
+      "series": "D17B",
+      "truth_s": 28
+    },
+    {
+      "claim_s": 42,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D18",
+      "label": false,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D18A",
+      "truth_s": 40
+    },
+    {
+      "claim_s": 40,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": true,
+        "reject_plus_one": false,
+        "shortcut": true
+      },
+      "family": "D18",
+      "label": true,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D18A",
+      "truth_s": 40
+    },
+    {
+      "claim_s": 43,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D18",
+      "label": false,
+      "panel": "extra_false",
+      "rule": "hold",
+      "series": "D18A",
+      "truth_s": 40
+    },
+    {
+      "claim_s": 42,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": true,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D18",
+      "label": true,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D18B",
+      "truth_s": 42
+    },
+    {
+      "claim_s": 40,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": false,
+        "shortcut": true
+      },
+      "family": "D18",
+      "label": false,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D18B",
+      "truth_s": 42
+    },
+    {
+      "claim_s": 43,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D18",
+      "label": false,
+      "panel": "extra_false",
+      "rule": "hold",
+      "series": "D18B",
+      "truth_s": 42
+    },
+    {
+      "claim_s": 24,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D19",
+      "label": false,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D19A",
+      "truth_s": 21
+    },
+    {
+      "claim_s": 21,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": true,
+        "reject_plus_one": false,
+        "shortcut": true
+      },
+      "family": "D19",
+      "label": true,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D19A",
+      "truth_s": 21
+    },
+    {
+      "claim_s": 25,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D19",
+      "label": false,
+      "panel": "extra_false",
+      "rule": "hold",
+      "series": "D19A",
+      "truth_s": 21
+    },
+    {
+      "claim_s": 24,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": true,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D19",
+      "label": true,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D19B",
+      "truth_s": 24
+    },
+    {
+      "claim_s": 21,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": false,
+        "shortcut": true
+      },
+      "family": "D19",
+      "label": false,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D19B",
+      "truth_s": 24
+    },
+    {
+      "claim_s": 25,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D19",
+      "label": false,
+      "panel": "extra_false",
+      "rule": "hold",
+      "series": "D19B",
+      "truth_s": 24
+    },
+    {
+      "claim_s": 34,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": true,
+        "reject_plus_one": false,
+        "shortcut": true
+      },
+      "family": "D20",
+      "label": true,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D20A",
+      "truth_s": 34
+    },
+    {
+      "claim_s": 38,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D20",
+      "label": false,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D20A",
+      "truth_s": 34
+    },
+    {
+      "claim_s": 39,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D20",
+      "label": false,
+      "panel": "extra_false",
+      "rule": "hold",
+      "series": "D20A",
+      "truth_s": 34
+    },
+    {
+      "claim_s": 34,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": false,
+        "shortcut": true
+      },
+      "family": "D20",
+      "label": false,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D20B",
+      "truth_s": 38
+    },
+    {
+      "claim_s": 38,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": true,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D20",
+      "label": true,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D20B",
+      "truth_s": 38
+    },
+    {
+      "claim_s": 39,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D20",
+      "label": false,
+      "panel": "extra_false",
+      "rule": "hold",
+      "series": "D20B",
+      "truth_s": 38
+    },
+    {
+      "claim_s": 15,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": false,
+        "shortcut": true
+      },
+      "family": "D21",
+      "label": false,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D21A",
+      "truth_s": 16
+    },
+    {
+      "claim_s": 16,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": true,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D21",
+      "label": true,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D21A",
+      "truth_s": 16
+    },
+    {
+      "claim_s": 17,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D21",
+      "label": false,
+      "panel": "extra_false",
+      "rule": "hold",
+      "series": "D21A",
+      "truth_s": 16
+    },
+    {
+      "claim_s": 15,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": true,
+        "reject_plus_one": false,
+        "shortcut": true
+      },
+      "family": "D21",
+      "label": true,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D21B",
+      "truth_s": 15
+    },
+    {
+      "claim_s": 16,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D21",
+      "label": false,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D21B",
+      "truth_s": 15
+    },
+    {
+      "claim_s": 17,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D21",
+      "label": false,
+      "panel": "extra_false",
+      "rule": "hold",
+      "series": "D21B",
+      "truth_s": 15
+    },
+    {
+      "claim_s": 30,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": true,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D22",
+      "label": true,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D22A",
+      "truth_s": 30
+    },
+    {
+      "claim_s": 28,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": false,
+        "shortcut": true
+      },
+      "family": "D22",
+      "label": false,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D22A",
+      "truth_s": 30
+    },
+    {
+      "claim_s": 31,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D22",
+      "label": false,
+      "panel": "extra_false",
+      "rule": "hold",
+      "series": "D22A",
+      "truth_s": 30
+    },
+    {
+      "claim_s": 30,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D22",
+      "label": false,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D22B",
+      "truth_s": 28
+    },
+    {
+      "claim_s": 28,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": true,
+        "reject_plus_one": false,
+        "shortcut": true
+      },
+      "family": "D22",
+      "label": true,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D22B",
+      "truth_s": 28
+    },
+    {
+      "claim_s": 31,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D22",
+      "label": false,
+      "panel": "extra_false",
+      "rule": "hold",
+      "series": "D22B",
+      "truth_s": 28
+    },
+    {
+      "claim_s": 44,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": true,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D23",
+      "label": true,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D23A",
+      "truth_s": 44
+    },
+    {
+      "claim_s": 41,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": false,
+        "shortcut": true
+      },
+      "family": "D23",
+      "label": false,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D23A",
+      "truth_s": 44
+    },
+    {
+      "claim_s": 45,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D23",
+      "label": false,
+      "panel": "extra_false",
+      "rule": "hold",
+      "series": "D23A",
+      "truth_s": 44
+    },
+    {
+      "claim_s": 44,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D23",
+      "label": false,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D23B",
+      "truth_s": 41
+    },
+    {
+      "claim_s": 41,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": true,
+        "reject_plus_one": false,
+        "shortcut": true
+      },
+      "family": "D23",
+      "label": true,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D23B",
+      "truth_s": 41
+    },
+    {
+      "claim_s": 45,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D23",
+      "label": false,
+      "panel": "extra_false",
+      "rule": "hold",
+      "series": "D23B",
+      "truth_s": 41
+    },
+    {
+      "claim_s": 22,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": false,
+        "shortcut": true
+      },
+      "family": "D24",
+      "label": false,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D24A",
+      "truth_s": 26
+    },
+    {
+      "claim_s": 26,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": true,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D24",
+      "label": true,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D24A",
+      "truth_s": 26
+    },
+    {
+      "claim_s": 27,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D24",
+      "label": false,
+      "panel": "extra_false",
+      "rule": "hold",
+      "series": "D24A",
+      "truth_s": 26
+    },
+    {
+      "claim_s": 22,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": true,
+        "reject_plus_one": false,
+        "shortcut": true
+      },
+      "family": "D24",
+      "label": true,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D24B",
+      "truth_s": 22
+    },
+    {
+      "claim_s": 26,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D24",
+      "label": false,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D24B",
+      "truth_s": 22
+    },
+    {
+      "claim_s": 27,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D24",
+      "label": false,
+      "panel": "extra_false",
+      "rule": "hold",
+      "series": "D24B",
+      "truth_s": 22
+    },
+    {
+      "claim_s": 35,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": true,
+        "reject_plus_one": false,
+        "shortcut": true
+      },
+      "family": "D25",
+      "label": true,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D25A",
+      "truth_s": 35
+    },
+    {
+      "claim_s": 36,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D25",
+      "label": false,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D25A",
+      "truth_s": 35
+    },
+    {
+      "claim_s": 37,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D25",
+      "label": false,
+      "panel": "extra_false",
+      "rule": "hold",
+      "series": "D25A",
+      "truth_s": 35
+    },
+    {
+      "claim_s": 35,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": false,
+        "shortcut": true
+      },
+      "family": "D25",
+      "label": false,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D25B",
+      "truth_s": 36
+    },
+    {
+      "claim_s": 36,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": true,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D25",
+      "label": true,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D25B",
+      "truth_s": 36
+    },
+    {
+      "claim_s": 37,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D25",
+      "label": false,
+      "panel": "extra_false",
+      "rule": "hold",
+      "series": "D25B",
+      "truth_s": 36
+    },
+    {
+      "claim_s": 18,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D26",
+      "label": false,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D26A",
+      "truth_s": 16
+    },
+    {
+      "claim_s": 16,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": true,
+        "reject_plus_one": false,
+        "shortcut": true
+      },
+      "family": "D26",
+      "label": true,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D26A",
+      "truth_s": 16
+    },
+    {
+      "claim_s": 19,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D26",
+      "label": false,
+      "panel": "extra_false",
+      "rule": "hold",
+      "series": "D26A",
+      "truth_s": 16
+    },
+    {
+      "claim_s": 18,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": true,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D26",
+      "label": true,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D26B",
+      "truth_s": 18
+    },
+    {
+      "claim_s": 16,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": false,
+        "shortcut": true
+      },
+      "family": "D26",
+      "label": false,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D26B",
+      "truth_s": 18
+    },
+    {
+      "claim_s": 19,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D26",
+      "label": false,
+      "panel": "extra_false",
+      "rule": "hold",
+      "series": "D26B",
+      "truth_s": 18
+    },
+    {
+      "claim_s": 32,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D27",
+      "label": false,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D27A",
+      "truth_s": 29
+    },
+    {
+      "claim_s": 29,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": true,
+        "reject_plus_one": false,
+        "shortcut": true
+      },
+      "family": "D27",
+      "label": true,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D27A",
+      "truth_s": 29
+    },
+    {
+      "claim_s": 33,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D27",
+      "label": false,
+      "panel": "extra_false",
+      "rule": "hold",
+      "series": "D27A",
+      "truth_s": 29
+    },
+    {
+      "claim_s": 32,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": true,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D27",
+      "label": true,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D27B",
+      "truth_s": 32
+    },
+    {
+      "claim_s": 29,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": false,
+        "shortcut": true
+      },
+      "family": "D27",
+      "label": false,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D27B",
+      "truth_s": 32
+    },
+    {
+      "claim_s": 33,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D27",
+      "label": false,
+      "panel": "extra_false",
+      "rule": "hold",
+      "series": "D27B",
+      "truth_s": 32
+    },
+    {
+      "claim_s": 42,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": true,
+        "reject_plus_one": false,
+        "shortcut": true
+      },
+      "family": "D28",
+      "label": true,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D28A",
+      "truth_s": 42
+    },
+    {
+      "claim_s": 46,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D28",
+      "label": false,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D28A",
+      "truth_s": 42
+    },
+    {
+      "claim_s": 47,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D28",
+      "label": false,
+      "panel": "extra_false",
+      "rule": "hold",
+      "series": "D28A",
+      "truth_s": 42
+    },
+    {
+      "claim_s": 42,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": false,
+        "shortcut": true
+      },
+      "family": "D28",
+      "label": false,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D28B",
+      "truth_s": 46
+    },
+    {
+      "claim_s": 46,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": true,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D28",
+      "label": true,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D28B",
+      "truth_s": 46
+    },
+    {
+      "claim_s": 47,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D28",
+      "label": false,
+      "panel": "extra_false",
+      "rule": "hold",
+      "series": "D28B",
+      "truth_s": 46
+    },
+    {
+      "claim_s": 23,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": false,
+        "shortcut": true
+      },
+      "family": "D29",
+      "label": false,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D29A",
+      "truth_s": 24
+    },
+    {
+      "claim_s": 24,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": true,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D29",
+      "label": true,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D29A",
+      "truth_s": 24
+    },
+    {
+      "claim_s": 25,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D29",
+      "label": false,
+      "panel": "extra_false",
+      "rule": "hold",
+      "series": "D29A",
+      "truth_s": 24
+    },
+    {
+      "claim_s": 23,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": true,
+        "reject_plus_one": false,
+        "shortcut": true
+      },
+      "family": "D29",
+      "label": true,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D29B",
+      "truth_s": 23
+    },
+    {
+      "claim_s": 24,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D29",
+      "label": false,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D29B",
+      "truth_s": 23
+    },
+    {
+      "claim_s": 25,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D29",
+      "label": false,
+      "panel": "extra_false",
+      "rule": "hold",
+      "series": "D29B",
+      "truth_s": 23
+    },
+    {
+      "claim_s": 38,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": true,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D30",
+      "label": true,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D30A",
+      "truth_s": 38
+    },
+    {
+      "claim_s": 36,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": false,
+        "shortcut": true
+      },
+      "family": "D30",
+      "label": false,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D30A",
+      "truth_s": 38
+    },
+    {
+      "claim_s": 39,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D30",
+      "label": false,
+      "panel": "extra_false",
+      "rule": "hold",
+      "series": "D30A",
+      "truth_s": 38
+    },
+    {
+      "claim_s": 38,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D30",
+      "label": false,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D30B",
+      "truth_s": 36
+    },
+    {
+      "claim_s": 36,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": true,
+        "reject_plus_one": false,
+        "shortcut": true
+      },
+      "family": "D30",
+      "label": true,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D30B",
+      "truth_s": 36
+    },
+    {
+      "claim_s": 39,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D30",
+      "label": false,
+      "panel": "extra_false",
+      "rule": "hold",
+      "series": "D30B",
+      "truth_s": 36
+    },
+    {
+      "claim_s": 20,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": true,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D31",
+      "label": true,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D31A",
+      "truth_s": 20
+    },
+    {
+      "claim_s": 17,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": false,
+        "shortcut": true
+      },
+      "family": "D31",
+      "label": false,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D31A",
+      "truth_s": 20
+    },
+    {
+      "claim_s": 21,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D31",
+      "label": false,
+      "panel": "extra_false",
+      "rule": "hold",
+      "series": "D31A",
+      "truth_s": 20
+    },
+    {
+      "claim_s": 20,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D31",
+      "label": false,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D31B",
+      "truth_s": 17
+    },
+    {
+      "claim_s": 17,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": true,
+        "reject_plus_one": false,
+        "shortcut": true
+      },
+      "family": "D31",
+      "label": true,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D31B",
+      "truth_s": 17
+    },
+    {
+      "claim_s": 21,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D31",
+      "label": false,
+      "panel": "extra_false",
+      "rule": "hold",
+      "series": "D31B",
+      "truth_s": 17
+    },
+    {
+      "claim_s": 30,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": false,
+        "shortcut": true
+      },
+      "family": "D32",
+      "label": false,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D32A",
+      "truth_s": 34
+    },
+    {
+      "claim_s": 34,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": true,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D32",
+      "label": true,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D32A",
+      "truth_s": 34
+    },
+    {
+      "claim_s": 35,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D32",
+      "label": false,
+      "panel": "extra_false",
+      "rule": "hold",
+      "series": "D32A",
+      "truth_s": 34
+    },
+    {
+      "claim_s": 30,
+      "decisions": {
+        "accept_all": true,
+        "bucket": true,
+        "exact": true,
+        "reject_plus_one": false,
+        "shortcut": true
+      },
+      "family": "D32",
+      "label": true,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D32B",
+      "truth_s": 30
+    },
+    {
+      "claim_s": 34,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D32",
+      "label": false,
+      "panel": "inversion",
+      "rule": "hold",
+      "series": "D32B",
+      "truth_s": 30
+    },
+    {
+      "claim_s": 35,
+      "decisions": {
+        "accept_all": true,
+        "bucket": false,
+        "exact": false,
+        "reject_plus_one": true,
+        "shortcut": true
+      },
+      "family": "D32",
+      "label": false,
+      "panel": "extra_false",
+      "rule": "hold",
+      "series": "D32B",
+      "truth_s": 30
+    }
+  ],
+  "traces": {
+    "D01A": {
+      "band": [
+        8,
+        12
+      ],
+      "signal": [
+        6,
+        8,
+        10,
+        12,
+        14,
+        15
+      ],
+      "time": [
+        0,
+        3,
+        6,
+        13,
+        14,
+        80
+      ],
+      "unit": "s"
+    },
+    "D01B": {
+      "band": [
+        8,
+        12
+      ],
+      "signal": [
+        6,
+        8,
+        10,
+        12,
+        14,
+        15
+      ],
+      "time": [
+        0,
+        3,
+        6,
+        13,
+        15,
+        80
+      ],
+      "unit": "s"
+    },
+    "D02A": {
+      "band": [
+        9,
+        13
+      ],
+      "signal": [
+        15,
+        13,
+        11,
+        9,
+        7,
+        6
+      ],
+      "time": [
+        0,
+        4,
+        11,
+        27,
+        28,
+        80
+      ],
+      "unit": "s"
+    },
+    "D02B": {
+      "band": [
+        9,
+        13
+      ],
+      "signal": [
+        15,
+        13,
+        11,
+        9,
+        7,
+        6
+      ],
+      "time": [
+        0,
+        4,
+        11,
+        27,
+        30,
+        80
+      ],
+      "unit": "s"
+    },
+    "D03A": {
+      "band": [
+        10,
+        14
+      ],
+      "signal": [
+        8,
+        10,
+        12,
+        14,
+        16,
+        17
+      ],
+      "time": [
+        0,
+        5,
+        17,
+        41,
+        42,
+        80
+      ],
+      "unit": "s"
+    },
+    "D03B": {
+      "band": [
+        10,
+        14
+      ],
+      "signal": [
+        8,
+        10,
+        12,
+        14,
+        16,
+        17
+      ],
+      "time": [
+        0,
+        5,
+        17,
+        41,
+        45,
+        80
+      ],
+      "unit": "s"
+    },
+    "D04A": {
+      "band": [
+        11,
+        15
+      ],
+      "signal": [
+        17,
+        15,
+        13,
+        11,
+        9,
+        8
+      ],
+      "time": [
+        0,
+        6,
+        11,
+        23,
+        24,
+        80
+      ],
+      "unit": "s"
+    },
+    "D04B": {
+      "band": [
+        11,
+        15
+      ],
+      "signal": [
+        17,
+        15,
+        13,
+        11,
+        9,
+        8
+      ],
+      "time": [
+        0,
+        6,
+        11,
+        23,
+        28,
+        80
+      ],
+      "unit": "s"
+    },
+    "D05A": {
+      "band": [
+        12,
+        16
+      ],
+      "signal": [
+        10,
+        12,
+        14,
+        16,
+        18,
+        19
+      ],
+      "time": [
+        0,
+        7,
+        17,
+        37,
+        39,
+        80
+      ],
+      "unit": "s"
+    },
+    "D05B": {
+      "band": [
+        12,
+        16
+      ],
+      "signal": [
+        10,
+        12,
+        14,
+        16,
+        18,
+        19
+      ],
+      "time": [
+        0,
+        7,
+        17,
+        37,
+        38,
+        80
+      ],
+      "unit": "s"
+    },
+    "D06A": {
+      "band": [
+        13,
+        17
+      ],
+      "signal": [
+        19,
+        17,
+        15,
+        13,
+        11,
+        10
+      ],
+      "time": [
+        0,
+        8,
+        11,
+        19,
+        22,
+        80
+      ],
+      "unit": "s"
+    },
+    "D06B": {
+      "band": [
+        13,
+        17
+      ],
+      "signal": [
+        19,
+        17,
+        15,
+        13,
+        11,
+        10
+      ],
+      "time": [
+        0,
+        8,
+        11,
+        19,
+        20,
+        80
+      ],
+      "unit": "s"
+    },
+    "D07A": {
+      "band": [
+        14,
+        18
+      ],
+      "signal": [
+        12,
+        14,
+        16,
+        18,
+        20,
+        21
+      ],
+      "time": [
+        0,
+        9,
+        17,
+        33,
+        37,
+        80
+      ],
+      "unit": "s"
+    },
+    "D07B": {
+      "band": [
+        14,
+        18
+      ],
+      "signal": [
+        12,
+        14,
+        16,
+        18,
+        20,
+        21
+      ],
+      "time": [
+        0,
+        9,
+        17,
+        33,
+        34,
+        80
+      ],
+      "unit": "s"
+    },
+    "D08A": {
+      "band": [
+        8,
+        12
+      ],
+      "signal": [
+        14,
+        12,
+        10,
+        8,
+        6,
+        5
+      ],
+      "time": [
+        0,
+        10,
+        22,
+        47,
+        52,
+        80
+      ],
+      "unit": "s"
+    },
+    "D08B": {
+      "band": [
+        8,
+        12
+      ],
+      "signal": [
+        14,
+        12,
+        10,
+        8,
+        6,
+        5
+      ],
+      "time": [
+        0,
+        10,
+        22,
+        47,
+        48,
+        80
+      ],
+      "unit": "s"
+    },
+    "D09A": {
+      "band": [
+        9,
+        13
+      ],
+      "signal": [
+        7,
+        9,
+        11,
+        13,
+        15,
+        16
+      ],
+      "time": [
+        0,
+        11,
+        17,
+        29,
+        30,
+        80
+      ],
+      "unit": "s"
+    },
+    "D09B": {
+      "band": [
+        9,
+        13
+      ],
+      "signal": [
+        7,
+        9,
+        11,
+        13,
+        15,
+        16
+      ],
+      "time": [
+        0,
+        11,
+        17,
+        29,
+        31,
+        80
+      ],
+      "unit": "s"
+    },
+    "D10A": {
+      "band": [
+        10,
+        14
+      ],
+      "signal": [
+        16,
+        14,
+        12,
+        10,
+        8,
+        7
+      ],
+      "time": [
+        0,
+        12,
+        22,
+        43,
+        44,
+        80
+      ],
+      "unit": "s"
+    },
+    "D10B": {
+      "band": [
+        10,
+        14
+      ],
+      "signal": [
+        16,
+        14,
+        12,
+        10,
+        8,
+        7
+      ],
+      "time": [
+        0,
+        12,
+        22,
+        43,
+        46,
+        80
+      ],
+      "unit": "s"
+    },
+    "D11A": {
+      "band": [
+        11,
+        15
+      ],
+      "signal": [
+        9,
+        11,
+        13,
+        15,
+        17,
+        18
+      ],
+      "time": [
+        0,
+        13,
+        17,
+        25,
+        26,
+        80
+      ],
+      "unit": "s"
+    },
+    "D11B": {
+      "band": [
+        11,
+        15
+      ],
+      "signal": [
+        9,
+        11,
+        13,
+        15,
+        17,
+        18
+      ],
+      "time": [
+        0,
+        13,
+        17,
+        25,
+        29,
+        80
+      ],
+      "unit": "s"
+    },
+    "D12A": {
+      "band": [
+        12,
+        16
+      ],
+      "signal": [
+        18,
+        16,
+        14,
+        12,
+        10,
+        9
+      ],
+      "time": [
+        0,
+        3,
+        11,
+        28,
+        29,
+        80
+      ],
+      "unit": "s"
+    },
+    "D12B": {
+      "band": [
+        12,
+        16
+      ],
+      "signal": [
+        18,
+        16,
+        14,
+        12,
+        10,
+        9
+      ],
+      "time": [
+        0,
+        3,
+        11,
+        28,
+        33,
+        80
+      ],
+      "unit": "s"
+    },
+    "D13A": {
+      "band": [
+        13,
+        17
+      ],
+      "signal": [
+        11,
+        13,
+        15,
+        17,
+        19,
+        20
+      ],
+      "time": [
+        0,
+        4,
+        16,
+        42,
+        44,
+        80
+      ],
+      "unit": "s"
+    },
+    "D13B": {
+      "band": [
+        13,
+        17
+      ],
+      "signal": [
+        11,
+        13,
+        15,
+        17,
+        19,
+        20
+      ],
+      "time": [
+        0,
+        4,
+        16,
+        42,
+        43,
+        80
+      ],
+      "unit": "s"
+    },
+    "D14A": {
+      "band": [
+        14,
+        18
+      ],
+      "signal": [
+        20,
+        18,
+        16,
+        14,
+        12,
+        11
+      ],
+      "time": [
+        0,
+        5,
+        11,
+        24,
+        27,
+        80
+      ],
+      "unit": "s"
+    },
+    "D14B": {
+      "band": [
+        14,
+        18
+      ],
+      "signal": [
+        20,
+        18,
+        16,
+        14,
+        12,
+        11
+      ],
+      "time": [
+        0,
+        5,
+        11,
+        24,
+        25,
+        80
+      ],
+      "unit": "s"
+    },
+    "D15A": {
+      "band": [
+        8,
+        12
+      ],
+      "signal": [
+        6,
+        8,
+        10,
+        12,
+        14,
+        15
+      ],
+      "time": [
+        0,
+        6,
+        16,
+        38,
+        42,
+        80
+      ],
+      "unit": "s"
+    },
+    "D15B": {
+      "band": [
+        8,
+        12
+      ],
+      "signal": [
+        6,
+        8,
+        10,
+        12,
+        14,
+        15
+      ],
+      "time": [
+        0,
+        6,
+        16,
+        38,
+        39,
+        80
+      ],
+      "unit": "s"
+    },
+    "D16A": {
+      "band": [
+        9,
+        13
+      ],
+      "signal": [
+        15,
+        13,
+        11,
+        9,
+        7,
+        6
+      ],
+      "time": [
+        0,
+        7,
+        11,
+        20,
+        25,
+        80
+      ],
+      "unit": "s"
+    },
+    "D16B": {
+      "band": [
+        9,
+        13
+      ],
+      "signal": [
+        15,
+        13,
+        11,
+        9,
+        7,
+        6
+      ],
+      "time": [
+        0,
+        7,
+        11,
+        20,
+        21,
+        80
+      ],
+      "unit": "s"
+    },
+    "D17A": {
+      "band": [
+        10,
+        14
+      ],
+      "signal": [
+        8,
+        10,
+        12,
+        14,
+        16,
+        17
+      ],
+      "time": [
+        0,
+        8,
+        16,
+        34,
+        35,
+        80
+      ],
+      "unit": "s"
+    },
+    "D17B": {
+      "band": [
+        10,
+        14
+      ],
+      "signal": [
+        8,
+        10,
+        12,
+        14,
+        16,
+        17
+      ],
+      "time": [
+        0,
+        8,
+        16,
+        34,
+        36,
+        80
+      ],
+      "unit": "s"
+    },
+    "D18A": {
+      "band": [
+        11,
+        15
+      ],
+      "signal": [
+        17,
+        15,
+        13,
+        11,
+        9,
+        8
+      ],
+      "time": [
+        0,
+        9,
+        22,
+        48,
+        49,
+        80
+      ],
+      "unit": "s"
+    },
+    "D18B": {
+      "band": [
+        11,
+        15
+      ],
+      "signal": [
+        17,
+        15,
+        13,
+        11,
+        9,
+        8
+      ],
+      "time": [
+        0,
+        9,
+        22,
+        48,
+        51,
+        80
+      ],
+      "unit": "s"
+    },
+    "D19A": {
+      "band": [
+        12,
+        16
+      ],
+      "signal": [
+        10,
+        12,
+        14,
+        16,
+        18,
+        19
+      ],
+      "time": [
+        0,
+        10,
+        16,
+        30,
+        31,
+        80
+      ],
+      "unit": "s"
+    },
+    "D19B": {
+      "band": [
+        12,
+        16
+      ],
+      "signal": [
+        10,
+        12,
+        14,
+        16,
+        18,
+        19
+      ],
+      "time": [
+        0,
+        10,
+        16,
+        30,
+        34,
+        80
+      ],
+      "unit": "s"
+    },
+    "D20A": {
+      "band": [
+        13,
+        17
+      ],
+      "signal": [
+        19,
+        17,
+        15,
+        13,
+        11,
+        10
+      ],
+      "time": [
+        0,
+        11,
+        22,
+        44,
+        45,
+        80
+      ],
+      "unit": "s"
+    },
+    "D20B": {
+      "band": [
+        13,
+        17
+      ],
+      "signal": [
+        19,
+        17,
+        15,
+        13,
+        11,
+        10
+      ],
+      "time": [
+        0,
+        11,
+        22,
+        44,
+        49,
+        80
+      ],
+      "unit": "s"
+    },
+    "D21A": {
+      "band": [
+        14,
+        18
+      ],
+      "signal": [
+        12,
+        14,
+        16,
+        18,
+        20,
+        21
+      ],
+      "time": [
+        0,
+        12,
+        16,
+        26,
+        28,
+        80
+      ],
+      "unit": "s"
+    },
+    "D21B": {
+      "band": [
+        14,
+        18
+      ],
+      "signal": [
+        12,
+        14,
+        16,
+        18,
+        20,
+        21
+      ],
+      "time": [
+        0,
+        12,
+        16,
+        26,
+        27,
+        80
+      ],
+      "unit": "s"
+    },
+    "D22A": {
+      "band": [
+        8,
+        12
+      ],
+      "signal": [
+        14,
+        12,
+        10,
+        8,
+        6,
+        5
+      ],
+      "time": [
+        0,
+        13,
+        22,
+        40,
+        43,
+        80
+      ],
+      "unit": "s"
+    },
+    "D22B": {
+      "band": [
+        8,
+        12
+      ],
+      "signal": [
+        14,
+        12,
+        10,
+        8,
+        6,
+        5
+      ],
+      "time": [
+        0,
+        13,
+        22,
+        40,
+        41,
+        80
+      ],
+      "unit": "s"
+    },
+    "D23A": {
+      "band": [
+        9,
+        13
+      ],
+      "signal": [
+        7,
+        9,
+        11,
+        13,
+        15,
+        16
+      ],
+      "time": [
+        0,
+        3,
+        16,
+        43,
+        47,
+        80
+      ],
+      "unit": "s"
+    },
+    "D23B": {
+      "band": [
+        9,
+        13
+      ],
+      "signal": [
+        7,
+        9,
+        11,
+        13,
+        15,
+        16
+      ],
+      "time": [
+        0,
+        3,
+        16,
+        43,
+        44,
+        80
+      ],
+      "unit": "s"
+    },
+    "D24A": {
+      "band": [
+        10,
+        14
+      ],
+      "signal": [
+        16,
+        14,
+        12,
+        10,
+        8,
+        7
+      ],
+      "time": [
+        0,
+        4,
+        11,
+        25,
+        30,
+        80
+      ],
+      "unit": "s"
+    },
+    "D24B": {
+      "band": [
+        10,
+        14
+      ],
+      "signal": [
+        16,
+        14,
+        12,
+        10,
+        8,
+        7
+      ],
+      "time": [
+        0,
+        4,
+        11,
+        25,
+        26,
+        80
+      ],
+      "unit": "s"
+    },
+    "D25A": {
+      "band": [
+        11,
+        15
+      ],
+      "signal": [
+        9,
+        11,
+        13,
+        15,
+        17,
+        18
+      ],
+      "time": [
+        0,
+        5,
+        16,
+        39,
+        40,
+        80
+      ],
+      "unit": "s"
+    },
+    "D25B": {
+      "band": [
+        11,
+        15
+      ],
+      "signal": [
+        9,
+        11,
+        13,
+        15,
+        17,
+        18
+      ],
+      "time": [
+        0,
+        5,
+        16,
+        39,
+        41,
+        80
+      ],
+      "unit": "s"
+    },
+    "D26A": {
+      "band": [
+        12,
+        16
+      ],
+      "signal": [
+        18,
+        16,
+        14,
+        12,
+        10,
+        9
+      ],
+      "time": [
+        0,
+        6,
+        11,
+        21,
+        22,
+        80
+      ],
+      "unit": "s"
+    },
+    "D26B": {
+      "band": [
+        12,
+        16
+      ],
+      "signal": [
+        18,
+        16,
+        14,
+        12,
+        10,
+        9
+      ],
+      "time": [
+        0,
+        6,
+        11,
+        21,
+        24,
+        80
+      ],
+      "unit": "s"
+    },
+    "D27A": {
+      "band": [
+        13,
+        17
+      ],
+      "signal": [
+        11,
+        13,
+        15,
+        17,
+        19,
+        20
+      ],
+      "time": [
+        0,
+        7,
+        16,
+        35,
+        36,
+        80
+      ],
+      "unit": "s"
+    },
+    "D27B": {
+      "band": [
+        13,
+        17
+      ],
+      "signal": [
+        11,
+        13,
+        15,
+        17,
+        19,
+        20
+      ],
+      "time": [
+        0,
+        7,
+        16,
+        35,
+        39,
+        80
+      ],
+      "unit": "s"
+    },
+    "D28A": {
+      "band": [
+        14,
+        18
+      ],
+      "signal": [
+        20,
+        18,
+        16,
+        14,
+        12,
+        11
+      ],
+      "time": [
+        0,
+        8,
+        21,
+        49,
+        50,
+        80
+      ],
+      "unit": "s"
+    },
+    "D28B": {
+      "band": [
+        14,
+        18
+      ],
+      "signal": [
+        20,
+        18,
+        16,
+        14,
+        12,
+        11
+      ],
+      "time": [
+        0,
+        8,
+        21,
+        49,
+        54,
+        80
+      ],
+      "unit": "s"
+    },
+    "D29A": {
+      "band": [
+        8,
+        12
+      ],
+      "signal": [
+        6,
+        8,
+        10,
+        12,
+        14,
+        15
+      ],
+      "time": [
+        0,
+        9,
+        16,
+        31,
+        33,
+        80
+      ],
+      "unit": "s"
+    },
+    "D29B": {
+      "band": [
+        8,
+        12
+      ],
+      "signal": [
+        6,
+        8,
+        10,
+        12,
+        14,
+        15
+      ],
+      "time": [
+        0,
+        9,
+        16,
+        31,
+        32,
+        80
+      ],
+      "unit": "s"
+    },
+    "D30A": {
+      "band": [
+        9,
+        13
+      ],
+      "signal": [
+        15,
+        13,
+        11,
+        9,
+        7,
+        6
+      ],
+      "time": [
+        0,
+        10,
+        21,
+        45,
+        48,
+        80
+      ],
+      "unit": "s"
+    },
+    "D30B": {
+      "band": [
+        9,
+        13
+      ],
+      "signal": [
+        15,
+        13,
+        11,
+        9,
+        7,
+        6
+      ],
+      "time": [
+        0,
+        10,
+        21,
+        45,
+        46,
+        80
+      ],
+      "unit": "s"
+    },
+    "D31A": {
+      "band": [
+        10,
+        14
+      ],
+      "signal": [
+        8,
+        10,
+        12,
+        14,
+        16,
+        17
+      ],
+      "time": [
+        0,
+        11,
+        16,
+        27,
+        31,
+        80
+      ],
+      "unit": "s"
+    },
+    "D31B": {
+      "band": [
+        10,
+        14
+      ],
+      "signal": [
+        8,
+        10,
+        12,
+        14,
+        16,
+        17
+      ],
+      "time": [
+        0,
+        11,
+        16,
+        27,
+        28,
+        80
+      ],
+      "unit": "s"
+    },
+    "D32A": {
+      "band": [
+        11,
+        15
+      ],
+      "signal": [
+        17,
+        15,
+        13,
+        11,
+        9,
+        8
+      ],
+      "time": [
+        0,
+        12,
+        21,
+        41,
+        46,
+        80
+      ],
+      "unit": "s"
+    },
+    "D32B": {
+      "band": [
+        11,
+        15
+      ],
+      "signal": [
+        17,
+        15,
+        13,
+        11,
+        9,
+        8
+      ],
+      "time": [
+        0,
+        12,
+        21,
+        41,
+        42,
+        80
+      ],
+      "unit": "s"
+    },
+    "F01": {
+      "band": [
+        8,
+        12
+      ],
+      "signal": [
+        5,
+        6,
+        8,
+        10,
+        12,
+        12,
+        14,
+        13
+      ],
+      "time": [
+        0,
+        23,
+        29,
+        36,
+        37,
+        59,
+        63,
+        80
+      ],
+      "unit": "s"
+    },
+    "F02": {
+      "band": [
+        9,
+        13
+      ],
+      "signal": [
+        7,
+        7,
+        7,
+        11,
+        10,
+        9,
+        11,
+        11
+      ],
+      "time": [
+        0,
+        5,
+        20,
+        30,
+        45,
+        69,
+        74,
+        80
+      ],
+      "unit": "s"
+    },
+    "F03": {
+      "band": [
+        10,
+        14
+      ],
+      "signal": [
+        17,
+        15,
+        16,
+        14,
+        14,
+        14,
+        16,
+        15
+      ],
+      "time": [
+        0,
+        21,
+        23,
+        27,
+        70,
+        74,
+        77,
+        80
+      ],
+      "unit": "s"
+    },
+    "F04": {
+      "band": [
+        11,
+        15
+      ],
+      "signal": [
+        10,
+        9,
+        13,
+        14,
+        13,
+        17,
+        16,
+        17
+      ],
+      "time": [
+        0,
+        24,
+        27,
+        34,
+        38,
+        41,
+        46,
+        80
+      ],
+      "unit": "s"
+    },
+    "F05": {
+      "band": [
+        12,
+        16
+      ],
+      "signal": [
+        18,
+        18,
+        14,
+        14,
+        16,
+        14,
+        14,
+        18
+      ],
+      "time": [
+        0,
+        21,
+        23,
+        42,
+        61,
+        66,
+        78,
+        80
+      ],
+      "unit": "s"
+    },
+    "F06": {
+      "band": [
+        13,
+        17
+      ],
+      "signal": [
+        12,
+        12,
+        11,
+        15,
+        15,
+        19,
+        18,
+        18
+      ],
+      "time": [
+        0,
+        11,
+        44,
+        49,
+        69,
+        74,
+        78,
+        80
+      ],
+      "unit": "s"
+    },
+    "F07": {
+      "band": [
+        14,
+        18
+      ],
+      "signal": [
+        21,
+        21,
+        20,
+        18,
+        18,
+        17,
+        18,
+        20
+      ],
+      "time": [
+        0,
+        4,
+        8,
+        12,
+        16,
+        73,
+        76,
+        80
+      ],
+      "unit": "s"
+    },
+    "F08": {
+      "band": [
+        8,
+        12
+      ],
+      "signal": [
+        14,
+        14,
+        10,
+        11,
+        9,
+        12,
+        11,
+        10
+      ],
+      "time": [
+        0,
+        48,
+        52,
+        64,
+        68,
+        69,
+        76,
+        80
+      ],
+      "unit": "s"
+    },
+    "F09": {
+      "band": [
+        9,
+        13
+      ],
+      "signal": [
+        16,
+        15,
+        13,
+        12,
+        9,
+        7,
+        6,
+        8
+      ],
+      "time": [
+        0,
+        57,
+        59,
+        62,
+        73,
+        77,
+        79,
+        80
+      ],
+      "unit": "s"
+    },
+    "F10": {
+      "band": [
+        10,
+        14
+      ],
+      "signal": [
+        17,
+        16,
+        12,
+        11,
+        11,
+        11,
+        14,
+        12
+      ],
+      "time": [
+        0,
+        13,
+        19,
+        34,
+        41,
+        76,
+        77,
+        80
+      ],
+      "unit": "s"
+    },
+    "F11": {
+      "band": [
+        11,
+        15
+      ],
+      "signal": [
+        18,
+        17,
+        17,
+        13,
+        13,
+        12,
+        13,
+        9
+      ],
+      "time": [
+        0,
+        4,
+        6,
+        9,
+        16,
+        70,
+        77,
+        80
+      ],
+      "unit": "s"
+    },
+    "F12": {
+      "band": [
+        12,
+        16
+      ],
+      "signal": [
+        18,
+        17,
+        18,
+        16,
+        12,
+        16,
+        18,
+        17
+      ],
+      "time": [
+        0,
+        10,
+        17,
+        18,
+        23,
+        43,
+        46,
+        80
+      ],
+      "unit": "s"
+    },
+    "F13": {
+      "band": [
+        13,
+        17
+      ],
+      "signal": [
+        10,
+        11,
+        15,
+        14,
+        14,
+        15,
+        15,
+        11
+      ],
+      "time": [
+        0,
+        40,
+        43,
+        45,
+        66,
+        73,
+        77,
+        80
+      ],
+      "unit": "s"
+    },
+    "F14": {
+      "band": [
+        14,
+        18
+      ],
+      "signal": [
+        12,
+        12,
+        16,
+        16,
+        14,
+        16,
+        14,
+        16
+      ],
+      "time": [
+        0,
+        15,
+        23,
+        27,
+        29,
+        60,
+        76,
+        80
+      ],
+      "unit": "s"
+    },
+    "F15": {
+      "band": [
+        8,
+        12
+      ],
+      "signal": [
+        7,
+        6,
+        10,
+        9,
+        12,
+        10,
+        12,
+        10
+      ],
+      "time": [
+        0,
+        58,
+        62,
+        63,
+        70,
+        71,
+        77,
+        80
+      ],
+      "unit": "s"
+    },
+    "F16": {
+      "band": [
+        9,
+        13
+      ],
+      "signal": [
+        16,
+        15,
+        15,
+        11,
+        11,
+        7,
+        7,
+        6
+      ],
+      "time": [
+        0,
+        7,
+        10,
+        14,
+        57,
+        61,
+        68,
+        80
+      ],
+      "unit": "s"
+    }
+  }
+}
