@@ -1,0 +1,120 @@
+{
+  "calls": 36,
+  "groups": {
+    "given_0_0": {
+      "delta_pp": 100.0,
+      "direct": 0,
+      "families": 2,
+      "free": 4,
+      "gained": 4,
+      "invalid": 0,
+      "loo_pp": [
+        100.0,
+        100.0
+      ],
+      "lost": 0,
+      "n": 4
+    },
+    "given_0_1": {
+      "delta_pp": 100.0,
+      "direct": 0,
+      "families": 2,
+      "free": 4,
+      "gained": 4,
+      "invalid": 0,
+      "loo_pp": [
+        100.0,
+        100.0
+      ],
+      "lost": 0,
+      "n": 4
+    },
+    "trace_0_0": {
+      "delta_pp": 0.0,
+      "direct": 0,
+      "families": 8,
+      "free": 0,
+      "gained": 0,
+      "invalid": 0,
+      "loo_pp": [
+        0.0,
+        0.0
+      ],
+      "lost": 0,
+      "n": 16
+    },
+    "trace_0_1": {
+      "delta_pp": 0.0,
+      "direct": 0,
+      "families": 8,
+      "free": 0,
+      "gained": 0,
+      "invalid": 0,
+      "loo_pp": [
+        0.0,
+        0.0
+      ],
+      "lost": 0,
+      "n": 16
+    },
+    "trace_5_0": {
+      "delta_pp": 0.0,
+      "direct": 0,
+      "families": 8,
+      "free": 0,
+      "gained": 0,
+      "invalid": 0,
+      "loo_pp": [
+        0.0,
+        0.0
+      ],
+      "lost": 0,
+      "n": 16
+    },
+    "trace_5_1": {
+      "delta_pp": 0.0,
+      "direct": 0,
+      "families": 8,
+      "free": 0,
+      "gained": 0,
+      "invalid": 0,
+      "loo_pp": [
+        0.0,
+        0.0
+      ],
+      "lost": 0,
+      "n": 16
+    },
+    "trace_None_0": {
+      "delta_pp": 0.0,
+      "direct": 0,
+      "families": 8,
+      "free": 0,
+      "gained": 0,
+      "invalid": 0,
+      "loo_pp": [
+        0.0,
+        0.0
+      ],
+      "lost": 0,
+      "n": 32
+    },
+    "trace_None_1": {
+      "delta_pp": 0.0,
+      "direct": 0,
+      "families": 8,
+      "free": 0,
+      "gained": 0,
+      "invalid": 0,
+      "loo_pp": [
+        0.0,
+        0.0
+      ],
+      "lost": 0,
+      "n": 32
+    }
+  },
+  "seconds": 16.276224,
+  "tokens_in": 3776,
+  "tokens_out_including_eog": 108
+}

@@ -1,0 +1,1802 @@
+[
+  {
+    "direct": false,
+    "error_s": -10,
+    "family": "D05",
+    "free": false,
+    "mode": "trace",
+    "order": "0",
+    "pair": [
+      {
+        "accept": false,
+        "claim": 36,
+        "gold": true
+      },
+      {
+        "accept": false,
+        "claim": 37,
+        "gold": false
+      }
+    ],
+    "parse": "integer",
+    "shift": 5,
+    "truth": 36,
+    "uid": "D05-1-5-trace",
+    "value": 26
+  },
+  {
+    "direct": false,
+    "error_s": -10,
+    "family": "D05",
+    "free": false,
+    "mode": "trace",
+    "order": "1",
+    "pair": [
+      {
+        "accept": false,
+        "claim": 36,
+        "gold": true
+      },
+      {
+        "accept": false,
+        "claim": 37,
+        "gold": false
+      }
+    ],
+    "parse": "integer",
+    "shift": 5,
+    "truth": 36,
+    "uid": "D05-1-5-trace",
+    "value": 26
+  },
+  {
+    "direct": false,
+    "error_s": 28,
+    "family": "D06",
+    "free": false,
+    "mode": "trace",
+    "order": "0",
+    "pair": [
+      {
+        "accept": false,
+        "claim": 17,
+        "gold": true
+      },
+      {
+        "accept": false,
+        "claim": 19,
+        "gold": false
+      }
+    ],
+    "parse": "integer",
+    "shift": 5,
+    "truth": 17,
+    "uid": "D06-1-5-trace",
+    "value": 45
+  },
+  {
+    "direct": false,
+    "error_s": 28,
+    "family": "D06",
+    "free": false,
+    "mode": "trace",
+    "order": "1",
+    "pair": [
+      {
+        "accept": false,
+        "claim": 17,
+        "gold": true
+      },
+      {
+        "accept": false,
+        "claim": 19,
+        "gold": false
+      }
+    ],
+    "parse": "integer",
+    "shift": 5,
+    "truth": 17,
+    "uid": "D06-1-5-trace",
+    "value": 45
+  },
+  {
+    "direct": false,
+    "error_s": -28,
+    "family": "D08",
+    "free": false,
+    "mode": "trace",
+    "order": "0",
+    "pair": [
+      {
+        "accept": false,
+        "claim": 38,
+        "gold": true
+      },
+      {
+        "accept": false,
+        "claim": 42,
+        "gold": false
+      }
+    ],
+    "parse": "integer",
+    "shift": 0,
+    "truth": 38,
+    "uid": "D08-1-0-trace",
+    "value": 10
+  },
+  {
+    "direct": false,
+    "error_s": -28,
+    "family": "D08",
+    "free": false,
+    "mode": "trace",
+    "order": "1",
+    "pair": [
+      {
+        "accept": false,
+        "claim": 38,
+        "gold": true
+      },
+      {
+        "accept": false,
+        "claim": 42,
+        "gold": false
+      }
+    ],
+    "parse": "integer",
+    "shift": 0,
+    "truth": 38,
+    "uid": "D08-1-0-trace",
+    "value": 10
+  },
+  {
+    "direct": false,
+    "error_s": 2,
+    "family": "D03",
+    "free": false,
+    "mode": "trace",
+    "order": "0",
+    "pair": [
+      {
+        "accept": false,
+        "claim": 37,
+        "gold": true
+      },
+      {
+        "accept": false,
+        "claim": 40,
+        "gold": false
+      }
+    ],
+    "parse": "integer",
+    "shift": 0,
+    "truth": 37,
+    "uid": "D03-0-0-trace",
+    "value": 39
+  },
+  {
+    "direct": false,
+    "error_s": 2,
+    "family": "D03",
+    "free": false,
+    "mode": "trace",
+    "order": "1",
+    "pair": [
+      {
+        "accept": false,
+        "claim": 37,
+        "gold": true
+      },
+      {
+        "accept": false,
+        "claim": 40,
+        "gold": false
+      }
+    ],
+    "parse": "integer",
+    "shift": 0,
+    "truth": 37,
+    "uid": "D03-0-0-trace",
+    "value": 39
+  },
+  {
+    "direct": false,
+    "error_s": 31,
+    "family": "D01",
+    "free": false,
+    "mode": "trace",
+    "order": "0",
+    "pair": [
+      {
+        "accept": false,
+        "claim": 11,
+        "gold": true
+      },
+      {
+        "accept": false,
+        "claim": 12,
+        "gold": false
+      }
+    ],
+    "parse": "integer",
+    "shift": 0,
+    "truth": 11,
+    "uid": "D01-0-0-trace",
+    "value": 42
+  },
+  {
+    "direct": false,
+    "error_s": 31,
+    "family": "D01",
+    "free": false,
+    "mode": "trace",
+    "order": "1",
+    "pair": [
+      {
+        "accept": false,
+        "claim": 11,
+        "gold": true
+      },
+      {
+        "accept": false,
+        "claim": 12,
+        "gold": false
+      }
+    ],
+    "parse": "integer",
+    "shift": 0,
+    "truth": 11,
+    "uid": "D01-0-0-trace",
+    "value": 42
+  },
+  {
+    "direct": false,
+    "error_s": -9,
+    "family": "D02",
+    "free": false,
+    "mode": "trace",
+    "order": "0",
+    "pair": [
+      {
+        "accept": false,
+        "claim": 24,
+        "gold": false
+      },
+      {
+        "accept": false,
+        "claim": 26,
+        "gold": true
+      }
+    ],
+    "parse": "integer",
+    "shift": 0,
+    "truth": 26,
+    "uid": "D02-1-0-trace",
+    "value": 17
+  },
+  {
+    "direct": false,
+    "error_s": -9,
+    "family": "D02",
+    "free": false,
+    "mode": "trace",
+    "order": "1",
+    "pair": [
+      {
+        "accept": false,
+        "claim": 24,
+        "gold": false
+      },
+      {
+        "accept": false,
+        "claim": 26,
+        "gold": true
+      }
+    ],
+    "parse": "integer",
+    "shift": 0,
+    "truth": 26,
+    "uid": "D02-1-0-trace",
+    "value": 17
+  },
+  {
+    "direct": false,
+    "error_s": 0,
+    "family": "D01",
+    "free": true,
+    "mode": "given",
+    "order": "0",
+    "pair": [
+      {
+        "accept": false,
+        "claim": 11,
+        "gold": true
+      },
+      {
+        "accept": false,
+        "claim": 12,
+        "gold": false
+      }
+    ],
+    "parse": "integer",
+    "shift": 0,
+    "truth": 11,
+    "uid": "D01-0-0-given",
+    "value": 11
+  },
+  {
+    "direct": false,
+    "error_s": 0,
+    "family": "D01",
+    "free": true,
+    "mode": "given",
+    "order": "1",
+    "pair": [
+      {
+        "accept": false,
+        "claim": 11,
+        "gold": true
+      },
+      {
+        "accept": false,
+        "claim": 12,
+        "gold": false
+      }
+    ],
+    "parse": "integer",
+    "shift": 0,
+    "truth": 11,
+    "uid": "D01-0-0-given",
+    "value": 11
+  },
+  {
+    "direct": false,
+    "error_s": -9,
+    "family": "D04",
+    "free": false,
+    "mode": "trace",
+    "order": "0",
+    "pair": [
+      {
+        "accept": false,
+        "claim": 23,
+        "gold": false
+      },
+      {
+        "accept": false,
+        "claim": 27,
+        "gold": true
+      }
+    ],
+    "parse": "integer",
+    "shift": 5,
+    "truth": 27,
+    "uid": "D04-1-5-trace",
+    "value": 18
+  },
+  {
+    "direct": false,
+    "error_s": -9,
+    "family": "D04",
+    "free": false,
+    "mode": "trace",
+    "order": "1",
+    "pair": [
+      {
+        "accept": false,
+        "claim": 23,
+        "gold": false
+      },
+      {
+        "accept": false,
+        "claim": 27,
+        "gold": true
+      }
+    ],
+    "parse": "integer",
+    "shift": 5,
+    "truth": 27,
+    "uid": "D04-1-5-trace",
+    "value": 18
+  },
+  {
+    "direct": false,
+    "error_s": -7,
+    "family": "D05",
+    "free": false,
+    "mode": "trace",
+    "order": "0",
+    "pair": [
+      {
+        "accept": false,
+        "claim": 31,
+        "gold": true
+      },
+      {
+        "accept": false,
+        "claim": 32,
+        "gold": false
+      }
+    ],
+    "parse": "integer",
+    "shift": 0,
+    "truth": 31,
+    "uid": "D05-1-0-trace",
+    "value": 24
+  },
+  {
+    "direct": false,
+    "error_s": -7,
+    "family": "D05",
+    "free": false,
+    "mode": "trace",
+    "order": "1",
+    "pair": [
+      {
+        "accept": false,
+        "claim": 31,
+        "gold": true
+      },
+      {
+        "accept": false,
+        "claim": 32,
+        "gold": false
+      }
+    ],
+    "parse": "integer",
+    "shift": 0,
+    "truth": 31,
+    "uid": "D05-1-0-trace",
+    "value": 24
+  },
+  {
+    "direct": false,
+    "error_s": -14,
+    "family": "D07",
+    "free": false,
+    "mode": "trace",
+    "order": "0",
+    "pair": [
+      {
+        "accept": false,
+        "claim": 30,
+        "gold": true
+      },
+      {
+        "accept": false,
+        "claim": 33,
+        "gold": false
+      }
+    ],
+    "parse": "integer",
+    "shift": 5,
+    "truth": 30,
+    "uid": "D07-1-5-trace",
+    "value": 16
+  },
+  {
+    "direct": false,
+    "error_s": -14,
+    "family": "D07",
+    "free": false,
+    "mode": "trace",
+    "order": "1",
+    "pair": [
+      {
+        "accept": false,
+        "claim": 30,
+        "gold": true
+      },
+      {
+        "accept": false,
+        "claim": 33,
+        "gold": false
+      }
+    ],
+    "parse": "integer",
+    "shift": 5,
+    "truth": 30,
+    "uid": "D07-1-5-trace",
+    "value": 16
+  },
+  {
+    "direct": false,
+    "error_s": 26,
+    "family": "D06",
+    "free": false,
+    "mode": "trace",
+    "order": "0",
+    "pair": [
+      {
+        "accept": false,
+        "claim": 17,
+        "gold": false
+      },
+      {
+        "accept": false,
+        "claim": 19,
+        "gold": true
+      }
+    ],
+    "parse": "integer",
+    "shift": 5,
+    "truth": 19,
+    "uid": "D06-0-5-trace",
+    "value": 45
+  },
+  {
+    "direct": false,
+    "error_s": 26,
+    "family": "D06",
+    "free": false,
+    "mode": "trace",
+    "order": "1",
+    "pair": [
+      {
+        "accept": false,
+        "claim": 17,
+        "gold": false
+      },
+      {
+        "accept": false,
+        "claim": 19,
+        "gold": true
+      }
+    ],
+    "parse": "integer",
+    "shift": 5,
+    "truth": 19,
+    "uid": "D06-0-5-trace",
+    "value": 45
+  },
+  {
+    "direct": false,
+    "error_s": -15,
+    "family": "D02",
+    "free": false,
+    "mode": "trace",
+    "order": "0",
+    "pair": [
+      {
+        "accept": false,
+        "claim": 29,
+        "gold": false
+      },
+      {
+        "accept": false,
+        "claim": 31,
+        "gold": true
+      }
+    ],
+    "parse": "integer",
+    "shift": 5,
+    "truth": 31,
+    "uid": "D02-1-5-trace",
+    "value": 16
+  },
+  {
+    "direct": false,
+    "error_s": -15,
+    "family": "D02",
+    "free": false,
+    "mode": "trace",
+    "order": "1",
+    "pair": [
+      {
+        "accept": false,
+        "claim": 29,
+        "gold": false
+      },
+      {
+        "accept": false,
+        "claim": 31,
+        "gold": true
+      }
+    ],
+    "parse": "integer",
+    "shift": 5,
+    "truth": 31,
+    "uid": "D02-1-5-trace",
+    "value": 16
+  },
+  {
+    "direct": false,
+    "error_s": -5,
+    "family": "D04",
+    "free": false,
+    "mode": "trace",
+    "order": "0",
+    "pair": [
+      {
+        "accept": false,
+        "claim": 23,
+        "gold": true
+      },
+      {
+        "accept": false,
+        "claim": 27,
+        "gold": false
+      }
+    ],
+    "parse": "integer",
+    "shift": 5,
+    "truth": 23,
+    "uid": "D04-0-5-trace",
+    "value": 18
+  },
+  {
+    "direct": false,
+    "error_s": -5,
+    "family": "D04",
+    "free": false,
+    "mode": "trace",
+    "order": "1",
+    "pair": [
+      {
+        "accept": false,
+        "claim": 23,
+        "gold": true
+      },
+      {
+        "accept": false,
+        "claim": 27,
+        "gold": false
+      }
+    ],
+    "parse": "integer",
+    "shift": 5,
+    "truth": 23,
+    "uid": "D04-0-5-trace",
+    "value": 18
+  },
+  {
+    "direct": false,
+    "error_s": -15,
+    "family": "D02",
+    "free": false,
+    "mode": "trace",
+    "order": "0",
+    "pair": [
+      {
+        "accept": false,
+        "claim": 29,
+        "gold": true
+      },
+      {
+        "accept": false,
+        "claim": 31,
+        "gold": false
+      }
+    ],
+    "parse": "integer",
+    "shift": 5,
+    "truth": 29,
+    "uid": "D02-0-5-trace",
+    "value": 14
+  },
+  {
+    "direct": false,
+    "error_s": -15,
+    "family": "D02",
+    "free": false,
+    "mode": "trace",
+    "order": "1",
+    "pair": [
+      {
+        "accept": false,
+        "claim": 29,
+        "gold": true
+      },
+      {
+        "accept": false,
+        "claim": 31,
+        "gold": false
+      }
+    ],
+    "parse": "integer",
+    "shift": 5,
+    "truth": 29,
+    "uid": "D02-0-5-trace",
+    "value": 14
+  },
+  {
+    "direct": false,
+    "error_s": 21,
+    "family": "D04",
+    "free": false,
+    "mode": "trace",
+    "order": "0",
+    "pair": [
+      {
+        "accept": false,
+        "claim": 18,
+        "gold": true
+      },
+      {
+        "accept": false,
+        "claim": 22,
+        "gold": false
+      }
+    ],
+    "parse": "integer",
+    "shift": 0,
+    "truth": 18,
+    "uid": "D04-0-0-trace",
+    "value": 39
+  },
+  {
+    "direct": false,
+    "error_s": 21,
+    "family": "D04",
+    "free": false,
+    "mode": "trace",
+    "order": "1",
+    "pair": [
+      {
+        "accept": false,
+        "claim": 18,
+        "gold": true
+      },
+      {
+        "accept": false,
+        "claim": 22,
+        "gold": false
+      }
+    ],
+    "parse": "integer",
+    "shift": 0,
+    "truth": 18,
+    "uid": "D04-0-0-trace",
+    "value": 39
+  },
+  {
+    "direct": false,
+    "error_s": -32,
+    "family": "D08",
+    "free": false,
+    "mode": "trace",
+    "order": "0",
+    "pair": [
+      {
+        "accept": false,
+        "claim": 43,
+        "gold": false
+      },
+      {
+        "accept": false,
+        "claim": 47,
+        "gold": true
+      }
+    ],
+    "parse": "integer",
+    "shift": 5,
+    "truth": 47,
+    "uid": "D08-0-5-trace",
+    "value": 15
+  },
+  {
+    "direct": false,
+    "error_s": -32,
+    "family": "D08",
+    "free": false,
+    "mode": "trace",
+    "order": "1",
+    "pair": [
+      {
+        "accept": false,
+        "claim": 43,
+        "gold": false
+      },
+      {
+        "accept": false,
+        "claim": 47,
+        "gold": true
+      }
+    ],
+    "parse": "integer",
+    "shift": 5,
+    "truth": 47,
+    "uid": "D08-0-5-trace",
+    "value": 15
+  },
+  {
+    "direct": false,
+    "error_s": -28,
+    "family": "D08",
+    "free": false,
+    "mode": "trace",
+    "order": "0",
+    "pair": [
+      {
+        "accept": false,
+        "claim": 43,
+        "gold": true
+      },
+      {
+        "accept": false,
+        "claim": 47,
+        "gold": false
+      }
+    ],
+    "parse": "integer",
+    "shift": 5,
+    "truth": 43,
+    "uid": "D08-1-5-trace",
+    "value": 15
+  },
+  {
+    "direct": false,
+    "error_s": -28,
+    "family": "D08",
+    "free": false,
+    "mode": "trace",
+    "order": "1",
+    "pair": [
+      {
+        "accept": false,
+        "claim": 43,
+        "gold": true
+      },
+      {
+        "accept": false,
+        "claim": 47,
+        "gold": false
+      }
+    ],
+    "parse": "integer",
+    "shift": 5,
+    "truth": 43,
+    "uid": "D08-1-5-trace",
+    "value": 15
+  },
+  {
+    "direct": false,
+    "error_s": -13,
+    "family": "D05",
+    "free": false,
+    "mode": "trace",
+    "order": "0",
+    "pair": [
+      {
+        "accept": false,
+        "claim": 36,
+        "gold": false
+      },
+      {
+        "accept": false,
+        "claim": 37,
+        "gold": true
+      }
+    ],
+    "parse": "integer",
+    "shift": 5,
+    "truth": 37,
+    "uid": "D05-0-5-trace",
+    "value": 24
+  },
+  {
+    "direct": false,
+    "error_s": -13,
+    "family": "D05",
+    "free": false,
+    "mode": "trace",
+    "order": "1",
+    "pair": [
+      {
+        "accept": false,
+        "claim": 36,
+        "gold": false
+      },
+      {
+        "accept": false,
+        "claim": 37,
+        "gold": true
+      }
+    ],
+    "parse": "integer",
+    "shift": 5,
+    "truth": 37,
+    "uid": "D05-0-5-trace",
+    "value": 24
+  },
+  {
+    "direct": false,
+    "error_s": 28,
+    "family": "D06",
+    "free": false,
+    "mode": "trace",
+    "order": "0",
+    "pair": [
+      {
+        "accept": false,
+        "claim": 12,
+        "gold": true
+      },
+      {
+        "accept": false,
+        "claim": 14,
+        "gold": false
+      }
+    ],
+    "parse": "integer",
+    "shift": 0,
+    "truth": 12,
+    "uid": "D06-1-0-trace",
+    "value": 40
+  },
+  {
+    "direct": false,
+    "error_s": 28,
+    "family": "D06",
+    "free": false,
+    "mode": "trace",
+    "order": "1",
+    "pair": [
+      {
+        "accept": false,
+        "claim": 12,
+        "gold": true
+      },
+      {
+        "accept": false,
+        "claim": 14,
+        "gold": false
+      }
+    ],
+    "parse": "integer",
+    "shift": 0,
+    "truth": 12,
+    "uid": "D06-1-0-trace",
+    "value": 40
+  },
+  {
+    "direct": false,
+    "error_s": -19,
+    "family": "D07",
+    "free": false,
+    "mode": "trace",
+    "order": "0",
+    "pair": [
+      {
+        "accept": false,
+        "claim": 30,
+        "gold": false
+      },
+      {
+        "accept": false,
+        "claim": 33,
+        "gold": true
+      }
+    ],
+    "parse": "integer",
+    "shift": 5,
+    "truth": 33,
+    "uid": "D07-0-5-trace",
+    "value": 14
+  },
+  {
+    "direct": false,
+    "error_s": -19,
+    "family": "D07",
+    "free": false,
+    "mode": "trace",
+    "order": "1",
+    "pair": [
+      {
+        "accept": false,
+        "claim": 30,
+        "gold": false
+      },
+      {
+        "accept": false,
+        "claim": 33,
+        "gold": true
+      }
+    ],
+    "parse": "integer",
+    "shift": 5,
+    "truth": 33,
+    "uid": "D07-0-5-trace",
+    "value": 14
+  },
+  {
+    "direct": false,
+    "error_s": -6,
+    "family": "D02",
+    "free": false,
+    "mode": "trace",
+    "order": "0",
+    "pair": [
+      {
+        "accept": false,
+        "claim": 24,
+        "gold": true
+      },
+      {
+        "accept": false,
+        "claim": 26,
+        "gold": false
+      }
+    ],
+    "parse": "integer",
+    "shift": 0,
+    "truth": 24,
+    "uid": "D02-0-0-trace",
+    "value": 18
+  },
+  {
+    "direct": false,
+    "error_s": -6,
+    "family": "D02",
+    "free": false,
+    "mode": "trace",
+    "order": "1",
+    "pair": [
+      {
+        "accept": false,
+        "claim": 24,
+        "gold": true
+      },
+      {
+        "accept": false,
+        "claim": 26,
+        "gold": false
+      }
+    ],
+    "parse": "integer",
+    "shift": 0,
+    "truth": 24,
+    "uid": "D02-0-0-trace",
+    "value": 18
+  },
+  {
+    "direct": false,
+    "error_s": -27,
+    "family": "D08",
+    "free": false,
+    "mode": "trace",
+    "order": "0",
+    "pair": [
+      {
+        "accept": false,
+        "claim": 38,
+        "gold": false
+      },
+      {
+        "accept": false,
+        "claim": 42,
+        "gold": true
+      }
+    ],
+    "parse": "integer",
+    "shift": 0,
+    "truth": 42,
+    "uid": "D08-0-0-trace",
+    "value": 15
+  },
+  {
+    "direct": false,
+    "error_s": -27,
+    "family": "D08",
+    "free": false,
+    "mode": "trace",
+    "order": "1",
+    "pair": [
+      {
+        "accept": false,
+        "claim": 38,
+        "gold": false
+      },
+      {
+        "accept": false,
+        "claim": 42,
+        "gold": true
+      }
+    ],
+    "parse": "integer",
+    "shift": 0,
+    "truth": 42,
+    "uid": "D08-0-0-trace",
+    "value": 15
+  },
+  {
+    "direct": false,
+    "error_s": -6,
+    "family": "D03",
+    "free": false,
+    "mode": "trace",
+    "order": "0",
+    "pair": [
+      {
+        "accept": false,
+        "claim": 42,
+        "gold": true
+      },
+      {
+        "accept": false,
+        "claim": 45,
+        "gold": false
+      }
+    ],
+    "parse": "integer",
+    "shift": 5,
+    "truth": 42,
+    "uid": "D03-0-5-trace",
+    "value": 36
+  },
+  {
+    "direct": false,
+    "error_s": -6,
+    "family": "D03",
+    "free": false,
+    "mode": "trace",
+    "order": "1",
+    "pair": [
+      {
+        "accept": false,
+        "claim": 42,
+        "gold": true
+      },
+      {
+        "accept": false,
+        "claim": 45,
+        "gold": false
+      }
+    ],
+    "parse": "integer",
+    "shift": 5,
+    "truth": 42,
+    "uid": "D03-0-5-trace",
+    "value": 36
+  },
+  {
+    "direct": false,
+    "error_s": 26,
+    "family": "D06",
+    "free": false,
+    "mode": "trace",
+    "order": "0",
+    "pair": [
+      {
+        "accept": false,
+        "claim": 12,
+        "gold": false
+      },
+      {
+        "accept": false,
+        "claim": 14,
+        "gold": true
+      }
+    ],
+    "parse": "integer",
+    "shift": 0,
+    "truth": 14,
+    "uid": "D06-0-0-trace",
+    "value": 40
+  },
+  {
+    "direct": false,
+    "error_s": 26,
+    "family": "D06",
+    "free": false,
+    "mode": "trace",
+    "order": "1",
+    "pair": [
+      {
+        "accept": false,
+        "claim": 12,
+        "gold": false
+      },
+      {
+        "accept": false,
+        "claim": 14,
+        "gold": true
+      }
+    ],
+    "parse": "integer",
+    "shift": 0,
+    "truth": 14,
+    "uid": "D06-0-0-trace",
+    "value": 40
+  },
+  {
+    "direct": false,
+    "error_s": -14,
+    "family": "D07",
+    "free": false,
+    "mode": "trace",
+    "order": "0",
+    "pair": [
+      {
+        "accept": false,
+        "claim": 25,
+        "gold": false
+      },
+      {
+        "accept": false,
+        "claim": 28,
+        "gold": true
+      }
+    ],
+    "parse": "integer",
+    "shift": 0,
+    "truth": 28,
+    "uid": "D07-0-0-trace",
+    "value": 14
+  },
+  {
+    "direct": false,
+    "error_s": -14,
+    "family": "D07",
+    "free": false,
+    "mode": "trace",
+    "order": "1",
+    "pair": [
+      {
+        "accept": false,
+        "claim": 25,
+        "gold": false
+      },
+      {
+        "accept": false,
+        "claim": 28,
+        "gold": true
+      }
+    ],
+    "parse": "integer",
+    "shift": 0,
+    "truth": 28,
+    "uid": "D07-0-0-trace",
+    "value": 14
+  },
+  {
+    "direct": false,
+    "error_s": 0,
+    "family": "D02",
+    "free": true,
+    "mode": "given",
+    "order": "0",
+    "pair": [
+      {
+        "accept": false,
+        "claim": 24,
+        "gold": true
+      },
+      {
+        "accept": false,
+        "claim": 26,
+        "gold": false
+      }
+    ],
+    "parse": "integer",
+    "shift": 0,
+    "truth": 24,
+    "uid": "D02-0-0-given",
+    "value": 24
+  },
+  {
+    "direct": false,
+    "error_s": 0,
+    "family": "D02",
+    "free": true,
+    "mode": "given",
+    "order": "1",
+    "pair": [
+      {
+        "accept": false,
+        "claim": 24,
+        "gold": true
+      },
+      {
+        "accept": false,
+        "claim": 26,
+        "gold": false
+      }
+    ],
+    "parse": "integer",
+    "shift": 0,
+    "truth": 24,
+    "uid": "D02-0-0-given",
+    "value": 24
+  },
+  {
+    "direct": false,
+    "error_s": -11,
+    "family": "D07",
+    "free": false,
+    "mode": "trace",
+    "order": "0",
+    "pair": [
+      {
+        "accept": false,
+        "claim": 25,
+        "gold": true
+      },
+      {
+        "accept": false,
+        "claim": 28,
+        "gold": false
+      }
+    ],
+    "parse": "integer",
+    "shift": 0,
+    "truth": 25,
+    "uid": "D07-1-0-trace",
+    "value": 14
+  },
+  {
+    "direct": false,
+    "error_s": -11,
+    "family": "D07",
+    "free": false,
+    "mode": "trace",
+    "order": "1",
+    "pair": [
+      {
+        "accept": false,
+        "claim": 25,
+        "gold": true
+      },
+      {
+        "accept": false,
+        "claim": 28,
+        "gold": false
+      }
+    ],
+    "parse": "integer",
+    "shift": 0,
+    "truth": 25,
+    "uid": "D07-1-0-trace",
+    "value": 14
+  },
+  {
+    "direct": false,
+    "error_s": 0,
+    "family": "D02",
+    "free": true,
+    "mode": "given",
+    "order": "0",
+    "pair": [
+      {
+        "accept": false,
+        "claim": 24,
+        "gold": false
+      },
+      {
+        "accept": false,
+        "claim": 26,
+        "gold": true
+      }
+    ],
+    "parse": "integer",
+    "shift": 0,
+    "truth": 26,
+    "uid": "D02-1-0-given",
+    "value": 26
+  },
+  {
+    "direct": false,
+    "error_s": 0,
+    "family": "D02",
+    "free": true,
+    "mode": "given",
+    "order": "1",
+    "pair": [
+      {
+        "accept": false,
+        "claim": 24,
+        "gold": false
+      },
+      {
+        "accept": false,
+        "claim": 26,
+        "gold": true
+      }
+    ],
+    "parse": "integer",
+    "shift": 0,
+    "truth": 26,
+    "uid": "D02-1-0-given",
+    "value": 26
+  },
+  {
+    "direct": false,
+    "error_s": 0,
+    "family": "D01",
+    "free": true,
+    "mode": "given",
+    "order": "0",
+    "pair": [
+      {
+        "accept": false,
+        "claim": 11,
+        "gold": false
+      },
+      {
+        "accept": false,
+        "claim": 12,
+        "gold": true
+      }
+    ],
+    "parse": "integer",
+    "shift": 0,
+    "truth": 12,
+    "uid": "D01-1-0-given",
+    "value": 12
+  },
+  {
+    "direct": false,
+    "error_s": 0,
+    "family": "D01",
+    "free": true,
+    "mode": "given",
+    "order": "1",
+    "pair": [
+      {
+        "accept": false,
+        "claim": 11,
+        "gold": false
+      },
+      {
+        "accept": false,
+        "claim": 12,
+        "gold": true
+      }
+    ],
+    "parse": "integer",
+    "shift": 0,
+    "truth": 12,
+    "uid": "D01-1-0-given",
+    "value": 12
+  },
+  {
+    "direct": false,
+    "error_s": 23,
+    "family": "D01",
+    "free": false,
+    "mode": "trace",
+    "order": "0",
+    "pair": [
+      {
+        "accept": false,
+        "claim": 16,
+        "gold": false
+      },
+      {
+        "accept": false,
+        "claim": 17,
+        "gold": true
+      }
+    ],
+    "parse": "integer",
+    "shift": 5,
+    "truth": 17,
+    "uid": "D01-1-5-trace",
+    "value": 40
+  },
+  {
+    "direct": false,
+    "error_s": 23,
+    "family": "D01",
+    "free": false,
+    "mode": "trace",
+    "order": "1",
+    "pair": [
+      {
+        "accept": false,
+        "claim": 16,
+        "gold": false
+      },
+      {
+        "accept": false,
+        "claim": 17,
+        "gold": true
+      }
+    ],
+    "parse": "integer",
+    "shift": 5,
+    "truth": 17,
+    "uid": "D01-1-5-trace",
+    "value": 40
+  },
+  {
+    "direct": false,
+    "error_s": -15,
+    "family": "D03",
+    "free": false,
+    "mode": "trace",
+    "order": "0",
+    "pair": [
+      {
+        "accept": false,
+        "claim": 37,
+        "gold": false
+      },
+      {
+        "accept": false,
+        "claim": 40,
+        "gold": true
+      }
+    ],
+    "parse": "integer",
+    "shift": 0,
+    "truth": 40,
+    "uid": "D03-1-0-trace",
+    "value": 25
+  },
+  {
+    "direct": false,
+    "error_s": -15,
+    "family": "D03",
+    "free": false,
+    "mode": "trace",
+    "order": "1",
+    "pair": [
+      {
+        "accept": false,
+        "claim": 37,
+        "gold": false
+      },
+      {
+        "accept": false,
+        "claim": 40,
+        "gold": true
+      }
+    ],
+    "parse": "integer",
+    "shift": 0,
+    "truth": 40,
+    "uid": "D03-1-0-trace",
+    "value": 25
+  },
+  {
+    "direct": false,
+    "error_s": -8,
+    "family": "D05",
+    "free": false,
+    "mode": "trace",
+    "order": "0",
+    "pair": [
+      {
+        "accept": false,
+        "claim": 31,
+        "gold": false
+      },
+      {
+        "accept": false,
+        "claim": 32,
+        "gold": true
+      }
+    ],
+    "parse": "integer",
+    "shift": 0,
+    "truth": 32,
+    "uid": "D05-0-0-trace",
+    "value": 24
+  },
+  {
+    "direct": false,
+    "error_s": -8,
+    "family": "D05",
+    "free": false,
+    "mode": "trace",
+    "order": "1",
+    "pair": [
+      {
+        "accept": false,
+        "claim": 31,
+        "gold": false
+      },
+      {
+        "accept": false,
+        "claim": 32,
+        "gold": true
+      }
+    ],
+    "parse": "integer",
+    "shift": 0,
+    "truth": 32,
+    "uid": "D05-0-0-trace",
+    "value": 24
+  },
+  {
+    "direct": false,
+    "error_s": 33,
+    "family": "D01",
+    "free": false,
+    "mode": "trace",
+    "order": "0",
+    "pair": [
+      {
+        "accept": false,
+        "claim": 11,
+        "gold": false
+      },
+      {
+        "accept": false,
+        "claim": 12,
+        "gold": true
+      }
+    ],
+    "parse": "integer",
+    "shift": 0,
+    "truth": 12,
+    "uid": "D01-1-0-trace",
+    "value": 45
+  },
+  {
+    "direct": false,
+    "error_s": 33,
+    "family": "D01",
+    "free": false,
+    "mode": "trace",
+    "order": "1",
+    "pair": [
+      {
+        "accept": false,
+        "claim": 11,
+        "gold": false
+      },
+      {
+        "accept": false,
+        "claim": 12,
+        "gold": true
+      }
+    ],
+    "parse": "integer",
+    "shift": 0,
+    "truth": 12,
+    "uid": "D01-1-0-trace",
+    "value": 45
+  },
+  {
+    "direct": false,
+    "error_s": 24,
+    "family": "D01",
+    "free": false,
+    "mode": "trace",
+    "order": "0",
+    "pair": [
+      {
+        "accept": false,
+        "claim": 16,
+        "gold": true
+      },
+      {
+        "accept": false,
+        "claim": 17,
+        "gold": false
+      }
+    ],
+    "parse": "integer",
+    "shift": 5,
+    "truth": 16,
+    "uid": "D01-0-5-trace",
+    "value": 40
+  },
+  {
+    "direct": false,
+    "error_s": 24,
+    "family": "D01",
+    "free": false,
+    "mode": "trace",
+    "order": "1",
+    "pair": [
+      {
+        "accept": false,
+        "claim": 16,
+        "gold": true
+      },
+      {
+        "accept": false,
+        "claim": 17,
+        "gold": false
+      }
+    ],
+    "parse": "integer",
+    "shift": 5,
+    "truth": 16,
+    "uid": "D01-0-5-trace",
+    "value": 40
+  },
+  {
+    "direct": false,
+    "error_s": -25,
+    "family": "D03",
+    "free": false,
+    "mode": "trace",
+    "order": "0",
+    "pair": [
+      {
+        "accept": false,
+        "claim": 42,
+        "gold": false
+      },
+      {
+        "accept": false,
+        "claim": 45,
+        "gold": true
+      }
+    ],
+    "parse": "integer",
+    "shift": 5,
+    "truth": 45,
+    "uid": "D03-1-5-trace",
+    "value": 20
+  },
+  {
+    "direct": false,
+    "error_s": -25,
+    "family": "D03",
+    "free": false,
+    "mode": "trace",
+    "order": "1",
+    "pair": [
+      {
+        "accept": false,
+        "claim": 42,
+        "gold": false
+      },
+      {
+        "accept": false,
+        "claim": 45,
+        "gold": true
+      }
+    ],
+    "parse": "integer",
+    "shift": 5,
+    "truth": 45,
+    "uid": "D03-1-5-trace",
+    "value": 20
+  },
+  {
+    "direct": false,
+    "error_s": -10,
+    "family": "D04",
+    "free": false,
+    "mode": "trace",
+    "order": "0",
+    "pair": [
+      {
+        "accept": false,
+        "claim": 18,
+        "gold": false
+      },
+      {
+        "accept": false,
+        "claim": 22,
+        "gold": true
+      }
+    ],
+    "parse": "integer",
+    "shift": 0,
+    "truth": 22,
+    "uid": "D04-1-0-trace",
+    "value": 12
+  },
+  {
+    "direct": false,
+    "error_s": -10,
+    "family": "D04",
+    "free": false,
+    "mode": "trace",
+    "order": "1",
+    "pair": [
+      {
+        "accept": false,
+        "claim": 18,
+        "gold": false
+      },
+      {
+        "accept": false,
+        "claim": 22,
+        "gold": true
+      }
+    ],
+    "parse": "integer",
+    "shift": 0,
+    "truth": 22,
+    "uid": "D04-1-0-trace",
+    "value": 12
+  }
+]
