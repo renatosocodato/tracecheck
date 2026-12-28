@@ -1,0 +1,9 @@
+# Leitura e desenho antes dos resultados
+
+A [ronda 10](../../round10/LIMEN/README.md) mostrou que o primeiro k alinhado, 3n+6, perde a garantia perante um desvio negativo arbitrariamente pequeno. A igualdade entre o corte e o acréscimo do limiar na célula de X sugere falta de margem entre os cortes. Outra possibilidade é a sensibilidade depender da ordem das consultas e da informação disponível sobre a origem.
+
+Fixar n = 1 a 6, d em {1,2,100}, H = n−1+1/d, m = n+2, Δ = 1/(dk), duas consultas, custo máximo de uma indecisão e catálogo mínimo de m opções. Origem nominal, durações e limiares físicos inteiros em passos Δ. O erro comum s percorre o intervalo fechado [−1/4,1/4] em passos. Comparar catálogo escolhido antes da calibração com origem revelada antes da primeira consulta ou nunca revelada. Medir também o mínimo se o catálogo puder mudar com s.
+
+Manter X = A e Y como B com prefixos de n caudas deterministas. Primeiro testar a construção anterior inalterada. Depois permitir nós 3 + pΔ, p inteiro não negativo, e reposicionar os limiares. Circunscrever a minimização analítica à construção por pares adjacentes da ronda 10. Cada célula de X tem de separar os seus dois limiares por um corte interior distinto. Cada Y tem uma fronteira interior e a ordem dos cortes segue os acréscimos crescentes dos limiares. Procurar o menor k por desigualdades inteiras, construir a instância correspondente e analisar a perda de um passo. Comparar com nós constantes e com caudas de um passo. Se outra primeira janela recuperar o ótimo com menos opções, documentar essa exceção.
+
+Verificar por enumeração exata de respostas, incluindo as fronteiras fechadas, reotimização de todas as ordens e remoção de janelas. Conferir os extremos por um segundo método e testar a continuidade entre pontos críticos. Uma perda na família por pares não prova impossibilidade em catálogos arbitrários. Sem reservas ou custos externos.

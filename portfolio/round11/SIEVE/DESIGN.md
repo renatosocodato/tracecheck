@@ -1,0 +1,11 @@
+# Leitura e desenho antes das medições
+
+TraceCheck `e9c8b88` · [Décima ronda](../../round10/SIEVE/README.md)
+
+A inserção individual I venceu a reordenação nativa T nos 13 lotes de 1–9 elementos. T venceu I nos 25 lotes de 100–450. As dimensões da lista anterior e do lote variaram juntas. O imediato S ganhou na mediana aos 90 pedidos nas seis ordens. A hipótese é que a alternância poupe trabalho em percursos que misturem lotes pequenos e grandes. Outras leituras são que o comprimento anterior desloca a fronteira, que a posição e os empates a dominam ou que a poupança desaparece no custo completo.
+
+Fixar antes de medir a regra A. Usar T se b ≥ 16 e 8b ≥ n, onde b é o número de séries agora indecisas e n o comprimento da lista exata anterior. Usar I nos outros casos. Trata-se de uma hipótese de escala com mínimo para lotes pequenos e transição em 100 para n = 800. Não ajustar aos resultados. Contar o lote a partir do conjunto de candidatos já disponível, sem calcular as posições. Cobrar a decisão no percurso. Um desvio local não autoriza recalibrar o limiar.
+
+Cruzar n = 100, 400, 800, 1 200 com b = 4, 16, 32, 64, 100, 200 e 450. Fixar a posição de inserção à direita em 25%, 50% ou 75% da lista. Comparar valores distintos baralhados na mesma lacuna, iguais entre si nessa lacuna ou iguais ao elemento imediatamente anterior. Usar chaves racionais e os mesmos identificadores e permutação por b. Comparar I, T e A após copiar a lista, com construção dos pares no relógio. Conferir ordem estável e identidade contra classificação independente por valor e ordem de chegada. Registar o custo adicional de A face à operação escolhida e à melhor estratégia fixa em cada célula.
+
+Repetir os 14 regimes da ronda 10, com I, T, A e S, memória, construção, consulta e cópia. Verificar os conjuntos pela referência racional e os eventos dos híbridos fora do relógio. Oito blocos emparelhados por regime e duas execuções separadas, CPU e parede. Mostrar diferenças medianas e extremos, inversões por fase e vantagem sustentada até ao pedido 90. Aos 90 pedidos comparar A separadamente com I, T e S em cada ordem. Exigir vantagem mediana nas duas execuções contra cada comparador para a afirmar nessa ordem. Se houver apenas poupança isolada, manter a distinção entre manutenção e custo integral. Sem atualização, transferência ou seleção de novos sinais.

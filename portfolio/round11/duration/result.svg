@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="390" viewBox="0 0 900 390">
+<title>Três respostas, três continuações indispensáveis</title><desc>A mesma matriz de indecisões foi obtida em sete durações, de 3,000046 a 5,875 s.</desc>
+<rect width="900" height="390" fill="white"/>
+<text x="32" y="34" text-anchor="start" fill="#00746e" font-family="Arial, sans-serif" font-size="15" font-weight="700">LIMEN    /    TRACECHECK</text>
+<text x="32" y="72" text-anchor="start" fill="#183048" font-family="Arial, sans-serif" font-size="26" font-weight="700">Três respostas, três continuações indispensáveis</text>
+<text x="32" y="365" text-anchor="start" fill="#183048" font-family="Arial, sans-serif" font-size="16" font-weight="400">A mesma matriz de indecisões foi obtida em sete durações, de 3,000046 a 5,875 s.</text>
+<text x="358.0" y="108" text-anchor="middle" fill="#183048" font-family="Arial, sans-serif" font-size="16" font-weight="700">F</text>
+<text x="32" y="153" text-anchor="start" fill="#183048" font-family="Arial, sans-serif" font-size="17" font-weight="400">Primeira célula</text>
+<rect x="258.0" y="131" width="196.0" height="36" fill="#00746e"/>
+<text x="358.0" y="153" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="19" font-weight="700">1</text>
+<text x="32" y="197" text-anchor="start" fill="#183048" font-family="Arial, sans-serif" font-size="17" font-weight="400">Central esquerda</text>
+<rect x="258.0" y="175" width="196.0" height="36" fill="#e7eef1"/>
+<text x="358.0" y="197" text-anchor="middle" fill="#183048" font-family="Arial, sans-serif" font-size="19" font-weight="700">2</text>
+<text x="32" y="241" text-anchor="start" fill="#183048" font-family="Arial, sans-serif" font-size="17" font-weight="400">Central direita</text>
+<rect x="258.0" y="219" width="196.0" height="36" fill="#e7eef1"/>
+<text x="358.0" y="241" text-anchor="middle" fill="#183048" font-family="Arial, sans-serif" font-size="19" font-weight="700">2</text>
+<text x="558.0" y="108" text-anchor="middle" fill="#183048" font-family="Arial, sans-serif" font-size="16" font-weight="700">L</text>
+<rect x="458.0" y="131" width="196.0" height="36" fill="#e7eef1"/>
+<text x="558.0" y="153" text-anchor="middle" fill="#183048" font-family="Arial, sans-serif" font-size="19" font-weight="700">2</text>
+<rect x="458.0" y="175" width="196.0" height="36" fill="#00746e"/>
+<text x="558.0" y="197" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="19" font-weight="700">1</text>
+<rect x="458.0" y="219" width="196.0" height="36" fill="#e7eef1"/>
+<text x="558.0" y="241" text-anchor="middle" fill="#183048" font-family="Arial, sans-serif" font-size="19" font-weight="700">2</text>
+<text x="758.0" y="108" text-anchor="middle" fill="#183048" font-family="Arial, sans-serif" font-size="16" font-weight="700">R</text>
+<rect x="658.0" y="131" width="196.0" height="36" fill="#e7eef1"/>
+<text x="758.0" y="153" text-anchor="middle" fill="#183048" font-family="Arial, sans-serif" font-size="19" font-weight="700">2</text>
+<rect x="658.0" y="175" width="196.0" height="36" fill="#e7eef1"/>
+<text x="758.0" y="197" text-anchor="middle" fill="#183048" font-family="Arial, sans-serif" font-size="19" font-weight="700">2</text>
+<rect x="658.0" y="219" width="196.0" height="36" fill="#00746e"/>
+<text x="758.0" y="241" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="19" font-weight="700">1</text>
+<text x="32" y="332" text-anchor="start" fill="#00746e" font-family="Arial, sans-serif" font-size="17" font-weight="700">Apenas uma continuação em cada linha deixa no máximo um limiar indecidível.</text>
+</svg>
