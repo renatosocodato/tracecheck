@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="390" viewBox="0 0 900 390">
+<title>Trocar os alvos ou os registos exteriores?</title><desc>Cada linha contém 16 pares de pedidos nas mesmas oito famílias de desenvolvimento.</desc>
+<rect width="900" height="390" fill="white"/>
+<text x="32" y="34" text-anchor="start" fill="#00746e" font-family="Arial, sans-serif" font-size="15" font-weight="700">VELMA    /    TRACECHECK</text>
+<text x="32" y="72" text-anchor="start" fill="#183048" font-family="Arial, sans-serif" font-size="26" font-weight="700">Trocar os alvos ou os registos exteriores?</text>
+<text x="32" y="365" text-anchor="start" fill="#183048" font-family="Arial, sans-serif" font-size="16" font-weight="400">Cada linha contém 16 pares de pedidos nas mesmas oito famílias de desenvolvimento.</text>
+<text x="333.0" y="108" text-anchor="middle" fill="#183048" font-family="Arial, sans-serif" font-size="16" font-weight="700">Primeiro</text>
+<text x="32" y="153" text-anchor="start" fill="#183048" font-family="Arial, sans-serif" font-size="17" font-weight="400">Ordem cronológica</text>
+<rect x="258.0" y="131" width="146.0" height="36" fill="#e7eef1"/>
+<text x="333.0" y="153" text-anchor="middle" fill="#183048" font-family="Arial, sans-serif" font-size="19" font-weight="700">13</text>
+<text x="32" y="197" text-anchor="start" fill="#183048" font-family="Arial, sans-serif" font-size="17" font-weight="400">Só exteriores</text>
+<rect x="258.0" y="175" width="146.0" height="36" fill="#e7eef1"/>
+<text x="333.0" y="197" text-anchor="middle" fill="#183048" font-family="Arial, sans-serif" font-size="19" font-weight="700">9</text>
+<text x="32" y="241" text-anchor="start" fill="#183048" font-family="Arial, sans-serif" font-size="17" font-weight="400">Só alvos</text>
+<rect x="258.0" y="219" width="146.0" height="36" fill="#e7eef1"/>
+<text x="333.0" y="241" text-anchor="middle" fill="#183048" font-family="Arial, sans-serif" font-size="19" font-weight="700">6</text>
+<text x="32" y="285" text-anchor="start" fill="#183048" font-family="Arial, sans-serif" font-size="17" font-weight="400">Ambas as trocas</text>
+<rect x="258.0" y="263" width="146.0" height="36" fill="#e7eef1"/>
+<text x="333.0" y="285" text-anchor="middle" fill="#183048" font-family="Arial, sans-serif" font-size="19" font-weight="700">2</text>
+<text x="483.0" y="108" text-anchor="middle" fill="#183048" font-family="Arial, sans-serif" font-size="16" font-weight="700">Último</text>
+<rect x="408.0" y="131" width="146.0" height="36" fill="#e7eef1"/>
+<text x="483.0" y="153" text-anchor="middle" fill="#183048" font-family="Arial, sans-serif" font-size="19" font-weight="700">13</text>
+<rect x="408.0" y="175" width="146.0" height="36" fill="#e7eef1"/>
+<text x="483.0" y="197" text-anchor="middle" fill="#183048" font-family="Arial, sans-serif" font-size="19" font-weight="700">14</text>
+<rect x="408.0" y="219" width="146.0" height="36" fill="#e7eef1"/>
+<text x="483.0" y="241" text-anchor="middle" fill="#183048" font-family="Arial, sans-serif" font-size="19" font-weight="700">8</text>
+<rect x="408.0" y="263" width="146.0" height="36" fill="#e7eef1"/>
+<text x="483.0" y="285" text-anchor="middle" fill="#183048" font-family="Arial, sans-serif" font-size="19" font-weight="700">8</text>
+<text x="633.0" y="108" text-anchor="middle" fill="#183048" font-family="Arial, sans-serif" font-size="16" font-weight="700">Ambos</text>
+<rect x="558.0" y="131" width="146.0" height="36" fill="#00746e"/>
+<text x="633.0" y="153" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="19" font-weight="700">11</text>
+<rect x="558.0" y="175" width="146.0" height="36" fill="#00746e"/>
+<text x="633.0" y="197" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="19" font-weight="700">9</text>
+<rect x="558.0" y="219" width="146.0" height="36" fill="#00746e"/>
+<text x="633.0" y="241" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="19" font-weight="700">2</text>
+<rect x="558.0" y="263" width="146.0" height="36" fill="#00746e"/>
+<text x="633.0" y="285" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="19" font-weight="700">0</text>
+<text x="783.0" y="108" text-anchor="middle" fill="#183048" font-family="Arial, sans-serif" font-size="16" font-weight="700">Invertidos</text>
+<rect x="708.0" y="131" width="146.0" height="36" fill="#e7eef1"/>
+<text x="783.0" y="153" text-anchor="middle" fill="#183048" font-family="Arial, sans-serif" font-size="19" font-weight="700">0</text>
+<rect x="708.0" y="175" width="146.0" height="36" fill="#e7eef1"/>
+<text x="783.0" y="197" text-anchor="middle" fill="#183048" font-family="Arial, sans-serif" font-size="19" font-weight="700">0</text>
+<rect x="708.0" y="219" width="146.0" height="36" fill="#e7eef1"/>
+<text x="783.0" y="241" text-anchor="middle" fill="#183048" font-family="Arial, sans-serif" font-size="19" font-weight="700">4</text>
+<rect x="708.0" y="263" width="146.0" height="36" fill="#e7eef1"/>
+<text x="783.0" y="285" text-anchor="middle" fill="#183048" font-family="Arial, sans-serif" font-size="19" font-weight="700">4</text>
+<text x="32" y="332" text-anchor="start" fill="#00746e" font-family="Arial, sans-serif" font-size="17" font-weight="700">Invertidos indica que cada pergunta recebeu o tempo correto da outra.</text>
+</svg>

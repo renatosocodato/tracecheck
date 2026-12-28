@@ -1,0 +1,5 @@
+unit,H,fixed,adaptive,winning_first,drop_X,drop_Y1,drop_Y2
+48,7/8,2,1,ABC,2,2,2
+100,21/50,2,1,ABC,2,2,2
+1000,21/500,2,1,ABC,2,2,2
+10000,21/5000,2,1,ABC,2,2,2

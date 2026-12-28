@@ -1,0 +1,5 @@
+# Hipótese anterior ao teste
+
+A nona ronda atingiu n+2 janelas com n+2 limiares para n = ⌈H⌉. Reduzir um limiar pode preservar a construção se um par adjacente exigir duas continuações, como na oitava ronda. Em alternativa, a extensão fora da primeira janela pode ser insuficiente para essa dupla exigência. Se o limite m+1 for atingido, o agrupamento da sexta ronda obriga a uma chave repetida nos lados opostos. Testar se a distância dessa chave aos extremos impõe H > m−2+⌈(m−2)/2⌉. Se a condição for necessária, confrontá-la com construções de custo m em todo o intervalo intermédio. Para m = 2 tentar duas células parciais e grelhas sobrepostas com cortes 6 e 10, larguras 12, 4 e 14 e limiares 9 e 19 em unidades de 1/100 s. Usar a soma acumulada física para conferir remoções.
+
+Verificar por enumeração independente que as duas leituras centrais podem partilhar uma continuação quando a extensão exterior é pequena. Testar caixas inteiras, células fechadas e fases alternativas, incluindo leituras de largura zero. Registar contraexemplos à extrapolação para extensões maiores. Conservar a distinção entre limiares interiores e decisões constantes.

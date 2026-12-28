@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="390" viewBox="0 0 900 390">
+<title>Quando são necessárias duas continuações distintas?</title><desc>D é a maior distância da fronteira central aos extremos de X. Z é a extensão exterior.</desc>
+<rect width="900" height="390" fill="white"/>
+<text x="32" y="34" text-anchor="start" fill="#00746e" font-family="Arial, sans-serif" font-size="15" font-weight="700">LIMEN    /    TRACECHECK</text>
+<text x="32" y="72" text-anchor="start" fill="#183048" font-family="Arial, sans-serif" font-size="26" font-weight="700">Quando são necessárias duas continuações distintas?</text>
+<text x="32" y="365" text-anchor="start" fill="#183048" font-family="Arial, sans-serif" font-size="16" font-weight="400">D é a maior distância da fronteira central aos extremos de X. Z é a extensão exterior.</text>
+<text x="358.0" y="108" text-anchor="middle" fill="#183048" font-family="Arial, sans-serif" font-size="16" font-weight="700">Configurações</text>
+<text x="32" y="140" text-anchor="start" fill="#183048" font-family="Arial, sans-serif" font-size="17" font-weight="400">Passo 3 · Z ≤ D</text>
+<rect x="258.0" y="118" width="196.0" height="29" fill="#e7eef1"/>
+<text x="358.0" y="140" text-anchor="middle" fill="#183048" font-family="Arial, sans-serif" font-size="19" font-weight="700">56</text>
+<text x="32" y="172" text-anchor="start" fill="#183048" font-family="Arial, sans-serif" font-size="17" font-weight="400">Passo 3 · Z &gt; D</text>
+<rect x="258.0" y="150" width="196.0" height="29" fill="#e7eef1"/>
+<text x="358.0" y="172" text-anchor="middle" fill="#183048" font-family="Arial, sans-serif" font-size="19" font-weight="700">126</text>
+<text x="32" y="204" text-anchor="start" fill="#183048" font-family="Arial, sans-serif" font-size="17" font-weight="400">Passo 4 · Z ≤ D</text>
+<rect x="258.0" y="182" width="196.0" height="29" fill="#e7eef1"/>
+<text x="358.0" y="204" text-anchor="middle" fill="#183048" font-family="Arial, sans-serif" font-size="19" font-weight="700">80</text>
+<text x="32" y="236" text-anchor="start" fill="#183048" font-family="Arial, sans-serif" font-size="17" font-weight="400">Passo 4 · Z &gt; D</text>
+<rect x="258.0" y="214" width="196.0" height="29" fill="#e7eef1"/>
+<text x="358.0" y="236" text-anchor="middle" fill="#183048" font-family="Arial, sans-serif" font-size="19" font-weight="700">144</text>
+<text x="32" y="268" text-anchor="start" fill="#183048" font-family="Arial, sans-serif" font-size="17" font-weight="400">Passo 5 · Z ≤ D</text>
+<rect x="258.0" y="246" width="196.0" height="29" fill="#e7eef1"/>
+<text x="358.0" y="268" text-anchor="middle" fill="#183048" font-family="Arial, sans-serif" font-size="19" font-weight="700">98</text>
+<text x="32" y="300" text-anchor="start" fill="#183048" font-family="Arial, sans-serif" font-size="17" font-weight="400">Passo 5 · Z &gt; D</text>
+<rect x="258.0" y="278" width="196.0" height="29" fill="#e7eef1"/>
+<text x="358.0" y="300" text-anchor="middle" fill="#183048" font-family="Arial, sans-serif" font-size="19" font-weight="700">154</text>
+<text x="558.0" y="108" text-anchor="middle" fill="#183048" font-family="Arial, sans-serif" font-size="16" font-weight="700">Pares ativos</text>
+<rect x="458.0" y="118" width="196.0" height="29" fill="#e7eef1"/>
+<text x="558.0" y="140" text-anchor="middle" fill="#183048" font-family="Arial, sans-serif" font-size="19" font-weight="700">183</text>
+<rect x="458.0" y="150" width="196.0" height="29" fill="#e7eef1"/>
+<text x="558.0" y="172" text-anchor="middle" fill="#183048" font-family="Arial, sans-serif" font-size="19" font-weight="700">2001</text>
+<rect x="458.0" y="182" width="196.0" height="29" fill="#e7eef1"/>
+<text x="558.0" y="204" text-anchor="middle" fill="#183048" font-family="Arial, sans-serif" font-size="19" font-weight="700">313</text>
+<rect x="458.0" y="214" width="196.0" height="29" fill="#e7eef1"/>
+<text x="558.0" y="236" text-anchor="middle" fill="#183048" font-family="Arial, sans-serif" font-size="19" font-weight="700">2375</text>
+<rect x="458.0" y="246" width="196.0" height="29" fill="#e7eef1"/>
+<text x="558.0" y="268" text-anchor="middle" fill="#183048" font-family="Arial, sans-serif" font-size="19" font-weight="700">423</text>
+<rect x="458.0" y="278" width="196.0" height="29" fill="#e7eef1"/>
+<text x="558.0" y="300" text-anchor="middle" fill="#183048" font-family="Arial, sans-serif" font-size="19" font-weight="700">2601</text>
+<text x="758.0" y="108" text-anchor="middle" fill="#183048" font-family="Arial, sans-serif" font-size="16" font-weight="700">Dois lados</text>
+<rect x="658.0" y="118" width="196.0" height="29" fill="#00746e"/>
+<text x="758.0" y="140" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="19" font-weight="700">0</text>
+<rect x="658.0" y="150" width="196.0" height="29" fill="#00746e"/>
+<text x="758.0" y="172" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="19" font-weight="700">251</text>
+<rect x="658.0" y="182" width="196.0" height="29" fill="#00746e"/>
+<text x="758.0" y="204" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="19" font-weight="700">0</text>
+<rect x="658.0" y="214" width="196.0" height="29" fill="#00746e"/>
+<text x="758.0" y="236" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="19" font-weight="700">319</text>
+<rect x="658.0" y="246" width="196.0" height="29" fill="#00746e"/>
+<text x="758.0" y="268" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="19" font-weight="700">0</text>
+<rect x="658.0" y="278" width="196.0" height="29" fill="#00746e"/>
+<text x="758.0" y="300" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="19" font-weight="700">347</text>
+<text x="32" y="332" text-anchor="start" fill="#00746e" font-family="Arial, sans-serif" font-size="17" font-weight="700">Dois lados conta pares com uma opção exclusiva à esquerda e outra à direita.</text>
+</svg>
