@@ -1,0 +1,5 @@
+# Quatro limiares antes da enumeração
+
+Na [ronda 11](../../round11/duration/README.md), a reutilização nas células vizinhas excluiu cinco opções indispensáveis para H ≤ 4. A construção com três limiares variava a extensão exterior entre continuações. Uma leitura é que separar os dois extremos simultaneamente exige ainda mais tempo. Outra é que a mesma soma residual com quatro fases basta, desde que os dois pares exteriores precisem de cortes distintos dos centrais.
+
+Fixar passos de 1/N s. Usar extensões N+6, N+2, N+15 e N+1, medir as duas primeiras e, em seguida, a segunda e a terceira com fases 1, 8, 6, 12. Usar a fase 4 na primeira soma e limiares normalizados 1, N+8, 3N+14, 4N+23. Fixar N inteiro a partir de 32. Se as quatro respostas exigirem opções distintas, verificar também todos os inícios alternativos, duplas fixas e remoções. Qualquer outra primeira janela de custo um invalida a alegação de necessidade. Se funcionar, demonstrar a família para N arbitrariamente grande e verificar no sinal físico, com origem comum e células fechadas. Se falhar, localizar a primeira folha em conflito antes de rever a construção.

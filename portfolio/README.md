@@ -1,5 +1,7 @@
 # TraceCheck | Cinco destinos editoriais para IA científica
 
+[Décima segunda ronda experimental de LIMEN, VELMA e SIEVE](round12/README.md)
+
 [Décima primeira ronda experimental de LIMEN, VELMA e SIEVE](round11/README.md)
 
 [Décima ronda experimental de LIMEN, VELMA e SIEVE](round10/README.md)

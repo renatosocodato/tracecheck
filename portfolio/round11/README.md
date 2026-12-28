@@ -1,6 +1,6 @@
 # TraceCheck · Décima primeira ronda experimental
 
-[Planos](../plans/README.md) · [Décima ronda](../round10/README.md) · [Versão de partida](https://github.com/renatosocodato/tracecheck/tree/e9c8b88b05f43020c194428f330f48d045ff527d)
+[Décima segunda ronda](../round12/README.md) · [Planos](../plans/README.md) · [Décima ronda](../round10/README.md) · [Versão de partida](https://github.com/renatosocodato/tracecheck/tree/e9c8b88b05f43020c194428f330f48d045ff527d)
 
 ## LIMEN · A duração crítica para três limiares
 

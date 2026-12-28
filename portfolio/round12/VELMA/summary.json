@@ -1,0 +1,653 @@
+{
+  "by_round": {
+    "11": {
+      "both": {
+        "both": 3,
+        "early_hit": 3,
+        "late_hit": 9,
+        "n": 16,
+        "other_hits": 10,
+        "patterns": {
+          "correct": 3,
+          "late_twice": 1,
+          "outside": 9,
+          "reversed": 3
+        }
+      },
+      "control": {
+        "both": 10,
+        "early_hit": 11,
+        "late_hit": 12,
+        "n": 16,
+        "other_hits": 0,
+        "patterns": {
+          "correct": 10,
+          "outside": 6
+        }
+      },
+      "irrelevant": {
+        "both": 8,
+        "early_hit": 13,
+        "late_hit": 10,
+        "n": 16,
+        "other_hits": 3,
+        "patterns": {
+          "correct": 8,
+          "early_twice": 3,
+          "outside": 5
+        }
+      },
+      "relevant": {
+        "both": 2,
+        "early_hit": 3,
+        "late_hit": 12,
+        "n": 16,
+        "other_hits": 10,
+        "patterns": {
+          "correct": 2,
+          "early_twice": 1,
+          "late_twice": 4,
+          "outside": 7,
+          "reversed": 2
+        }
+      }
+    },
+    "12": {
+      "both": {
+        "both": 2,
+        "early_hit": 4,
+        "late_hit": 10,
+        "n": 16,
+        "other_hits": 7,
+        "patterns": {
+          "correct": 2,
+          "early_twice": 1,
+          "late_twice": 3,
+          "outside": 10
+        }
+      },
+      "control": {
+        "both": 10,
+        "early_hit": 11,
+        "late_hit": 11,
+        "n": 16,
+        "other_hits": 0,
+        "patterns": {
+          "correct": 10,
+          "outside": 6
+        }
+      },
+      "irrelevant": {
+        "both": 7,
+        "early_hit": 11,
+        "late_hit": 10,
+        "n": 16,
+        "other_hits": 2,
+        "patterns": {
+          "correct": 7,
+          "early_twice": 2,
+          "outside": 7
+        }
+      },
+      "relevant": {
+        "both": 0,
+        "early_hit": 3,
+        "late_hit": 11,
+        "n": 16,
+        "other_hits": 9,
+        "patterns": {
+          "early_twice": 3,
+          "late_twice": 5,
+          "outside": 8
+        }
+      }
+    }
+  },
+  "cells": {
+    "A3": {
+      "D": {
+        "loo_pp": [
+          -114.28571,
+          -85.71429
+        ],
+        "n": 8,
+        "pp": -100
+      },
+      "ic": 4,
+      "ii": 7,
+      "rc": 6,
+      "ri": 1
+    },
+    "A4": {
+      "D": {
+        "loo_pp": [
+          0,
+          28.57143
+        ],
+        "n": 8,
+        "pp": 12.5
+      },
+      "ic": 7,
+      "ii": 3,
+      "rc": 3,
+      "ri": 0
+    },
+    "B3": {
+      "D": {
+        "loo_pp": [
+          -85.71429,
+          -71.42857
+        ],
+        "n": 8,
+        "pp": -75.0
+      },
+      "ic": 3,
+      "ii": 2,
+      "rc": 7,
+      "ri": 0
+    },
+    "B4": {
+      "D": {
+        "loo_pp": [
+          -14.28571,
+          14.28571
+        ],
+        "n": 8,
+        "pp": 0
+      },
+      "ic": 6,
+      "ii": 3,
+      "rc": 4,
+      "ri": 1
+    }
+  },
+  "contrasts": {
+    "identity": {
+      "loo_pp": [
+        -21.42857,
+        7.14286
+      ],
+      "n": 8,
+      "pp": -6.25
+    },
+    "identity_3": {
+      "loo_pp": [
+        -42.85714,
+        -14.28571
+      ],
+      "n": 8,
+      "pp": -25.0
+    },
+    "identity_4": {
+      "loo_pp": [
+        0,
+        28.57143
+      ],
+      "n": 8,
+      "pp": 12.5
+    },
+    "interaction": {
+      "loo_pp": [
+        -71.42857,
+        -14.28571
+      ],
+      "n": 8,
+      "pp": -37.5
+    },
+    "position": {
+      "loo_pp": [
+        -107.14286,
+        -71.42857
+      ],
+      "n": 8,
+      "pp": -93.75
+    },
+    "position_A": {
+      "loo_pp": [
+        -142.85714,
+        -85.71429
+      ],
+      "n": 8,
+      "pp": -112.5
+    },
+    "position_B": {
+      "loo_pp": [
+        -100,
+        -57.14286
+      ],
+      "n": 8,
+      "pp": -75.0
+    }
+  },
+  "families": {
+    "D01": {
+      "cells": {
+        "A3": {
+          "D": 0,
+          "ic": true,
+          "ii": true,
+          "irrelevant": 0,
+          "rc": true,
+          "relevant": 0,
+          "ri": true,
+          "round": 11
+        },
+        "A4": {
+          "D": -1,
+          "ic": true,
+          "ii": true,
+          "irrelevant": 0,
+          "rc": true,
+          "relevant": -1,
+          "ri": false,
+          "round": 12
+        },
+        "B3": {
+          "D": -1,
+          "ic": true,
+          "ii": true,
+          "irrelevant": 0,
+          "rc": true,
+          "relevant": -1,
+          "ri": false,
+          "round": 12
+        },
+        "B4": {
+          "D": 0,
+          "ic": true,
+          "ii": true,
+          "irrelevant": 0,
+          "rc": true,
+          "relevant": 0,
+          "ri": true,
+          "round": 11
+        }
+      },
+      "effects": {
+        "identity": 0.0,
+        "identity_3": 1,
+        "identity_4": -1,
+        "interaction": 2,
+        "position": 0.0,
+        "position_A": 1,
+        "position_B": -1
+      }
+    },
+    "D02": {
+      "cells": {
+        "A3": {
+          "D": -1,
+          "ic": false,
+          "ii": false,
+          "irrelevant": 0,
+          "rc": true,
+          "relevant": -1,
+          "ri": false,
+          "round": 11
+        },
+        "A4": {
+          "D": 0,
+          "ic": false,
+          "ii": false,
+          "irrelevant": 0,
+          "rc": false,
+          "relevant": 0,
+          "ri": false,
+          "round": 12
+        },
+        "B3": {
+          "D": 0,
+          "ic": false,
+          "ii": false,
+          "irrelevant": 0,
+          "rc": false,
+          "relevant": 0,
+          "ri": false,
+          "round": 12
+        },
+        "B4": {
+          "D": 1,
+          "ic": true,
+          "ii": false,
+          "irrelevant": -1,
+          "rc": false,
+          "relevant": 0,
+          "ri": false,
+          "round": 11
+        }
+      },
+      "effects": {
+        "identity": -1.0,
+        "identity_3": -1,
+        "identity_4": -1,
+        "interaction": 0,
+        "position": -1.0,
+        "position_A": -1,
+        "position_B": -1
+      }
+    },
+    "D03": {
+      "cells": {
+        "A3": {
+          "D": -2,
+          "ic": false,
+          "ii": true,
+          "irrelevant": 1,
+          "rc": true,
+          "relevant": -1,
+          "ri": false,
+          "round": 11
+        },
+        "A4": {
+          "D": 0,
+          "ic": true,
+          "ii": true,
+          "irrelevant": 0,
+          "rc": false,
+          "relevant": 0,
+          "ri": false,
+          "round": 12
+        },
+        "B3": {
+          "D": -1,
+          "ic": false,
+          "ii": false,
+          "irrelevant": 0,
+          "rc": true,
+          "relevant": -1,
+          "ri": false,
+          "round": 12
+        },
+        "B4": {
+          "D": 0,
+          "ic": true,
+          "ii": true,
+          "irrelevant": 0,
+          "rc": false,
+          "relevant": 0,
+          "ri": false,
+          "round": 11
+        }
+      },
+      "effects": {
+        "identity": -0.5,
+        "identity_3": -1,
+        "identity_4": 0,
+        "interaction": -1,
+        "position": -1.5,
+        "position_A": -2,
+        "position_B": -1
+      }
+    },
+    "D04": {
+      "cells": {
+        "A3": {
+          "D": -1,
+          "ic": false,
+          "ii": true,
+          "irrelevant": 1,
+          "rc": false,
+          "relevant": 0,
+          "ri": false,
+          "round": 11
+        },
+        "A4": {
+          "D": 1,
+          "ic": true,
+          "ii": false,
+          "irrelevant": -1,
+          "rc": false,
+          "relevant": 0,
+          "ri": false,
+          "round": 12
+        },
+        "B3": {
+          "D": -1,
+          "ic": false,
+          "ii": false,
+          "irrelevant": 0,
+          "rc": true,
+          "relevant": -1,
+          "ri": false,
+          "round": 12
+        },
+        "B4": {
+          "D": 0,
+          "ic": false,
+          "ii": false,
+          "irrelevant": 0,
+          "rc": false,
+          "relevant": 0,
+          "ri": false,
+          "round": 11
+        }
+      },
+      "effects": {
+        "identity": 0.5,
+        "identity_3": 0,
+        "identity_4": 1,
+        "interaction": -1,
+        "position": -1.5,
+        "position_A": -2,
+        "position_B": -1
+      }
+    },
+    "D05": {
+      "cells": {
+        "A3": {
+          "D": -2,
+          "ic": false,
+          "ii": true,
+          "irrelevant": 1,
+          "rc": true,
+          "relevant": -1,
+          "ri": false,
+          "round": 11
+        },
+        "A4": {
+          "D": 1,
+          "ic": true,
+          "ii": false,
+          "irrelevant": -1,
+          "rc": false,
+          "relevant": 0,
+          "ri": false,
+          "round": 12
+        },
+        "B3": {
+          "D": -1,
+          "ic": false,
+          "ii": false,
+          "irrelevant": 0,
+          "rc": true,
+          "relevant": -1,
+          "ri": false,
+          "round": 12
+        },
+        "B4": {
+          "D": 1,
+          "ic": true,
+          "ii": false,
+          "irrelevant": -1,
+          "rc": false,
+          "relevant": 0,
+          "ri": false,
+          "round": 11
+        }
+      },
+      "effects": {
+        "identity": -0.5,
+        "identity_3": -1,
+        "identity_4": 0,
+        "interaction": -1,
+        "position": -2.5,
+        "position_A": -3,
+        "position_B": -2
+      }
+    },
+    "D06": {
+      "cells": {
+        "A3": {
+          "D": -1,
+          "ic": true,
+          "ii": true,
+          "irrelevant": 0,
+          "rc": true,
+          "relevant": -1,
+          "ri": false,
+          "round": 12
+        },
+        "A4": {
+          "D": 0,
+          "ic": true,
+          "ii": false,
+          "irrelevant": -1,
+          "rc": true,
+          "relevant": -1,
+          "ri": false,
+          "round": 11
+        },
+        "B3": {
+          "D": -1,
+          "ic": true,
+          "ii": true,
+          "irrelevant": 0,
+          "rc": true,
+          "relevant": -1,
+          "ri": false,
+          "round": 11
+        },
+        "B4": {
+          "D": 0,
+          "ic": true,
+          "ii": false,
+          "irrelevant": -1,
+          "rc": true,
+          "relevant": -1,
+          "ri": false,
+          "round": 12
+        }
+      },
+      "effects": {
+        "identity": 0.0,
+        "identity_3": 0,
+        "identity_4": 0,
+        "interaction": 0,
+        "position": -1.0,
+        "position_A": -1,
+        "position_B": -1
+      }
+    },
+    "D07": {
+      "cells": {
+        "A3": {
+          "D": -1,
+          "ic": true,
+          "ii": true,
+          "irrelevant": 0,
+          "rc": true,
+          "relevant": -1,
+          "ri": false,
+          "round": 12
+        },
+        "A4": {
+          "D": 0,
+          "ic": true,
+          "ii": false,
+          "irrelevant": -1,
+          "rc": true,
+          "relevant": -1,
+          "ri": false,
+          "round": 11
+        },
+        "B3": {
+          "D": 0,
+          "ic": true,
+          "ii": false,
+          "irrelevant": -1,
+          "rc": true,
+          "relevant": -1,
+          "ri": false,
+          "round": 11
+        },
+        "B4": {
+          "D": -1,
+          "ic": true,
+          "ii": true,
+          "irrelevant": 0,
+          "rc": true,
+          "relevant": -1,
+          "ri": false,
+          "round": 12
+        }
+      },
+      "effects": {
+        "identity": 0.0,
+        "identity_3": -1,
+        "identity_4": 1,
+        "interaction": -2,
+        "position": 0.0,
+        "position_A": -1,
+        "position_B": 1
+      }
+    },
+    "D08": {
+      "cells": {
+        "A3": {
+          "D": 0,
+          "ic": true,
+          "ii": true,
+          "irrelevant": 0,
+          "rc": false,
+          "relevant": 0,
+          "ri": false,
+          "round": 11
+        },
+        "A4": {
+          "D": 0,
+          "ic": true,
+          "ii": true,
+          "irrelevant": 0,
+          "rc": false,
+          "relevant": 0,
+          "ri": false,
+          "round": 12
+        },
+        "B3": {
+          "D": -1,
+          "ic": false,
+          "ii": false,
+          "irrelevant": 0,
+          "rc": true,
+          "relevant": -1,
+          "ri": false,
+          "round": 12
+        },
+        "B4": {
+          "D": -1,
+          "ic": false,
+          "ii": false,
+          "irrelevant": 0,
+          "rc": true,
+          "relevant": -1,
+          "ri": false,
+          "round": 11
+        }
+      },
+      "effects": {
+        "identity": 1.0,
+        "identity_3": 1,
+        "identity_4": 1,
+        "interaction": 0,
+        "position": 0.0,
+        "position_A": 0,
+        "position_B": 0
+      }
+    }
+  },
+  "input_tokens": 24320,
+  "invalid": 0,
+  "new_calls": 128,
+  "output_tokens_with_eog": 384,
+  "seconds": 92.776102
+}
