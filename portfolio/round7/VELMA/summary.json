@@ -1,0 +1,1419 @@
+{
+  "calls": 384,
+  "input_tokens": 58944,
+  "interactions": {
+    "entry": {
+      "loo_pp": [
+        50.0,
+        64.28571
+      ],
+      "n": 32,
+      "pp": 56.25
+    },
+    "last": {
+      "loo_pp": [
+        50.0,
+        60.71429
+      ],
+      "n": 32,
+      "pp": 53.125
+    }
+  },
+  "invalid": 0,
+  "output_tokens_with_eog": 1065,
+  "seconds": 261.556839,
+  "tasks": {
+    "direct": {
+      "lists": {
+        "by_count": {
+          "2": {
+            "correct": 9,
+            "last_hits": 1,
+            "mae": 3.4375,
+            "n": 16,
+            "valid": 16
+          },
+          "3": {
+            "correct": 12,
+            "last_hits": 0,
+            "mae": 1.875,
+            "n": 16,
+            "valid": 16
+          }
+        },
+        "by_entry": {
+          "3": {
+            "correct": 9,
+            "last_hits": 1,
+            "mae": 3.1875,
+            "n": 16,
+            "valid": 16
+          },
+          "4": {
+            "correct": 12,
+            "last_hits": 0,
+            "mae": 2.125,
+            "n": 16,
+            "valid": 16
+          }
+        },
+        "by_family": {
+          "D01": {
+            "correct": 4,
+            "last_hits": 0,
+            "mae": 0,
+            "n": 4,
+            "valid": 4
+          },
+          "D02": {
+            "correct": 2,
+            "last_hits": 0,
+            "mae": 2,
+            "n": 4,
+            "valid": 4
+          },
+          "D03": {
+            "correct": 4,
+            "last_hits": 0,
+            "mae": 0,
+            "n": 4,
+            "valid": 4
+          },
+          "D04": {
+            "correct": 1,
+            "last_hits": 0,
+            "mae": 4.5,
+            "n": 4,
+            "valid": 4
+          },
+          "D05": {
+            "correct": 4,
+            "last_hits": 0,
+            "mae": 0,
+            "n": 4,
+            "valid": 4
+          },
+          "D06": {
+            "correct": 2,
+            "last_hits": 1,
+            "mae": 4.75,
+            "n": 4,
+            "valid": 4
+          },
+          "D07": {
+            "correct": 4,
+            "last_hits": 0,
+            "mae": 0,
+            "n": 4,
+            "valid": 4
+          },
+          "D08": {
+            "correct": 0,
+            "last_hits": 0,
+            "mae": 10,
+            "n": 4,
+            "valid": 4
+          }
+        },
+        "correct": 21,
+        "last_hits": 1,
+        "mae": 2.65625,
+        "n": 32,
+        "three_minus_two": {
+          "both_last": 0,
+          "changed": 3,
+          "gains": 3,
+          "loo_pp": [
+            7.14286,
+            21.42857
+          ],
+          "losses": 0,
+          "n": 16,
+          "pp": 18.75
+        },
+        "valid": 32
+      },
+      "pairs": {
+        "by_count": {
+          "2": {
+            "correct": 14,
+            "last_hits": 2,
+            "mae": 3.3125,
+            "n": 16,
+            "valid": 16
+          },
+          "3": {
+            "correct": 14,
+            "last_hits": 0,
+            "mae": 0.625,
+            "n": 16,
+            "valid": 16
+          }
+        },
+        "by_entry": {
+          "3": {
+            "correct": 13,
+            "last_hits": 2,
+            "mae": 3.625,
+            "n": 16,
+            "valid": 16
+          },
+          "4": {
+            "correct": 15,
+            "last_hits": 0,
+            "mae": 0.3125,
+            "n": 16,
+            "valid": 16
+          }
+        },
+        "by_family": {
+          "D01": {
+            "correct": 4,
+            "last_hits": 0,
+            "mae": 0,
+            "n": 4,
+            "valid": 4
+          },
+          "D02": {
+            "correct": 4,
+            "last_hits": 0,
+            "mae": 0,
+            "n": 4,
+            "valid": 4
+          },
+          "D03": {
+            "correct": 3,
+            "last_hits": 1,
+            "mae": 9,
+            "n": 4,
+            "valid": 4
+          },
+          "D04": {
+            "correct": 1,
+            "last_hits": 1,
+            "mae": 6.75,
+            "n": 4,
+            "valid": 4
+          },
+          "D05": {
+            "correct": 4,
+            "last_hits": 0,
+            "mae": 0,
+            "n": 4,
+            "valid": 4
+          },
+          "D06": {
+            "correct": 4,
+            "last_hits": 0,
+            "mae": 0,
+            "n": 4,
+            "valid": 4
+          },
+          "D07": {
+            "correct": 4,
+            "last_hits": 0,
+            "mae": 0,
+            "n": 4,
+            "valid": 4
+          },
+          "D08": {
+            "correct": 4,
+            "last_hits": 0,
+            "mae": 0,
+            "n": 4,
+            "valid": 4
+          }
+        },
+        "correct": 28,
+        "last_hits": 2,
+        "mae": 1.96875,
+        "n": 32,
+        "three_minus_two": {
+          "both_last": 0,
+          "changed": 3,
+          "gains": 1,
+          "loo_pp": [
+            -7.14286,
+            7.14286
+          ],
+          "losses": 1,
+          "n": 16,
+          "pp": 0
+        },
+        "valid": 32
+      },
+      "pairs_minus_lists": {
+        "both_last": 0,
+        "changed": 13,
+        "gains": 9,
+        "loo_pp": [
+          10.71429,
+          28.57143
+        ],
+        "losses": 2,
+        "n": 32,
+        "pp": 21.875
+      }
+    },
+    "entry_amplitude": {
+      "lists": {
+        "by_count": {
+          "2": {
+            "correct": 8,
+            "last_hits": 0,
+            "mae": 4.5625,
+            "n": 16,
+            "valid": 16
+          },
+          "3": {
+            "correct": 6,
+            "last_hits": 0,
+            "mae": 7.5625,
+            "n": 16,
+            "valid": 16
+          }
+        },
+        "by_entry": {
+          "3": {
+            "correct": 8,
+            "last_hits": 0,
+            "mae": 4.5625,
+            "n": 16,
+            "valid": 16
+          },
+          "4": {
+            "correct": 6,
+            "last_hits": 0,
+            "mae": 7.5625,
+            "n": 16,
+            "valid": 16
+          }
+        },
+        "by_family": {
+          "D01": {
+            "correct": 4,
+            "last_hits": 0,
+            "mae": 0,
+            "n": 4,
+            "valid": 4
+          },
+          "D02": {
+            "correct": 1,
+            "last_hits": 0,
+            "mae": 4,
+            "n": 4,
+            "valid": 4
+          },
+          "D03": {
+            "correct": 4,
+            "last_hits": 0,
+            "mae": 0,
+            "n": 4,
+            "valid": 4
+          },
+          "D04": {
+            "correct": 1,
+            "last_hits": 0,
+            "mae": 7.25,
+            "n": 4,
+            "valid": 4
+          },
+          "D05": {
+            "correct": 1,
+            "last_hits": 0,
+            "mae": 10,
+            "n": 4,
+            "valid": 4
+          },
+          "D06": {
+            "correct": 0,
+            "last_hits": 0,
+            "mae": 12.75,
+            "n": 4,
+            "valid": 4
+          },
+          "D07": {
+            "correct": 3,
+            "last_hits": 0,
+            "mae": 3.75,
+            "n": 4,
+            "valid": 4
+          },
+          "D08": {
+            "correct": 0,
+            "last_hits": 0,
+            "mae": 10.75,
+            "n": 4,
+            "valid": 4
+          }
+        },
+        "correct": 14,
+        "last_hits": 0,
+        "mae": 6.0625,
+        "n": 32,
+        "three_minus_two": {
+          "both_last": 0,
+          "changed": 6,
+          "gains": 1,
+          "loo_pp": [
+            -21.42857,
+            -7.14286
+          ],
+          "losses": 3,
+          "n": 16,
+          "pp": -12.5
+        },
+        "valid": 32
+      },
+      "pairs": {
+        "by_count": {
+          "2": {
+            "correct": 16,
+            "last_hits": 0,
+            "mae": 0,
+            "n": 16,
+            "valid": 16
+          },
+          "3": {
+            "correct": 16,
+            "last_hits": 0,
+            "mae": 0,
+            "n": 16,
+            "valid": 16
+          }
+        },
+        "by_entry": {
+          "3": {
+            "correct": 16,
+            "last_hits": 0,
+            "mae": 0,
+            "n": 16,
+            "valid": 16
+          },
+          "4": {
+            "correct": 16,
+            "last_hits": 0,
+            "mae": 0,
+            "n": 16,
+            "valid": 16
+          }
+        },
+        "by_family": {
+          "D01": {
+            "correct": 4,
+            "last_hits": 0,
+            "mae": 0,
+            "n": 4,
+            "valid": 4
+          },
+          "D02": {
+            "correct": 4,
+            "last_hits": 0,
+            "mae": 0,
+            "n": 4,
+            "valid": 4
+          },
+          "D03": {
+            "correct": 4,
+            "last_hits": 0,
+            "mae": 0,
+            "n": 4,
+            "valid": 4
+          },
+          "D04": {
+            "correct": 4,
+            "last_hits": 0,
+            "mae": 0,
+            "n": 4,
+            "valid": 4
+          },
+          "D05": {
+            "correct": 4,
+            "last_hits": 0,
+            "mae": 0,
+            "n": 4,
+            "valid": 4
+          },
+          "D06": {
+            "correct": 4,
+            "last_hits": 0,
+            "mae": 0,
+            "n": 4,
+            "valid": 4
+          },
+          "D07": {
+            "correct": 4,
+            "last_hits": 0,
+            "mae": 0,
+            "n": 4,
+            "valid": 4
+          },
+          "D08": {
+            "correct": 4,
+            "last_hits": 0,
+            "mae": 0,
+            "n": 4,
+            "valid": 4
+          }
+        },
+        "correct": 32,
+        "last_hits": 0,
+        "mae": 0,
+        "n": 32,
+        "three_minus_two": {
+          "both_last": 0,
+          "changed": 0,
+          "gains": 0,
+          "loo_pp": [
+            0,
+            0
+          ],
+          "losses": 0,
+          "n": 16,
+          "pp": 0
+        },
+        "valid": 32
+      },
+      "pairs_minus_lists": {
+        "both_last": 0,
+        "changed": 18,
+        "gains": 18,
+        "loo_pp": [
+          50.0,
+          64.28571
+        ],
+        "losses": 0,
+        "n": 32,
+        "pp": 56.25
+      }
+    },
+    "entry_index": {
+      "lists": {
+        "by_count": {
+          "2": {
+            "correct": 16,
+            "last_hits": 0,
+            "mae": 0,
+            "n": 16,
+            "valid": 16
+          },
+          "3": {
+            "correct": 16,
+            "last_hits": 0,
+            "mae": 0,
+            "n": 16,
+            "valid": 16
+          }
+        },
+        "by_entry": {
+          "3": {
+            "correct": 16,
+            "last_hits": 0,
+            "mae": 0,
+            "n": 16,
+            "valid": 16
+          },
+          "4": {
+            "correct": 16,
+            "last_hits": 0,
+            "mae": 0,
+            "n": 16,
+            "valid": 16
+          }
+        },
+        "by_family": {
+          "D01": {
+            "correct": 4,
+            "last_hits": 0,
+            "mae": 0,
+            "n": 4,
+            "valid": 4
+          },
+          "D02": {
+            "correct": 4,
+            "last_hits": 0,
+            "mae": 0,
+            "n": 4,
+            "valid": 4
+          },
+          "D03": {
+            "correct": 4,
+            "last_hits": 0,
+            "mae": 0,
+            "n": 4,
+            "valid": 4
+          },
+          "D04": {
+            "correct": 4,
+            "last_hits": 0,
+            "mae": 0,
+            "n": 4,
+            "valid": 4
+          },
+          "D05": {
+            "correct": 4,
+            "last_hits": 0,
+            "mae": 0,
+            "n": 4,
+            "valid": 4
+          },
+          "D06": {
+            "correct": 4,
+            "last_hits": 0,
+            "mae": 0,
+            "n": 4,
+            "valid": 4
+          },
+          "D07": {
+            "correct": 4,
+            "last_hits": 0,
+            "mae": 0,
+            "n": 4,
+            "valid": 4
+          },
+          "D08": {
+            "correct": 4,
+            "last_hits": 0,
+            "mae": 0,
+            "n": 4,
+            "valid": 4
+          }
+        },
+        "correct": 32,
+        "last_hits": 0,
+        "mae": 0,
+        "n": 32,
+        "three_minus_two": {
+          "both_last": 0,
+          "changed": 0,
+          "gains": 0,
+          "loo_pp": [
+            0,
+            0
+          ],
+          "losses": 0,
+          "n": 16,
+          "pp": 0
+        },
+        "valid": 32
+      },
+      "pairs": {
+        "by_count": {
+          "2": {
+            "correct": 16,
+            "last_hits": 0,
+            "mae": 0,
+            "n": 16,
+            "valid": 16
+          },
+          "3": {
+            "correct": 16,
+            "last_hits": 0,
+            "mae": 0,
+            "n": 16,
+            "valid": 16
+          }
+        },
+        "by_entry": {
+          "3": {
+            "correct": 16,
+            "last_hits": 0,
+            "mae": 0,
+            "n": 16,
+            "valid": 16
+          },
+          "4": {
+            "correct": 16,
+            "last_hits": 0,
+            "mae": 0,
+            "n": 16,
+            "valid": 16
+          }
+        },
+        "by_family": {
+          "D01": {
+            "correct": 4,
+            "last_hits": 0,
+            "mae": 0,
+            "n": 4,
+            "valid": 4
+          },
+          "D02": {
+            "correct": 4,
+            "last_hits": 0,
+            "mae": 0,
+            "n": 4,
+            "valid": 4
+          },
+          "D03": {
+            "correct": 4,
+            "last_hits": 0,
+            "mae": 0,
+            "n": 4,
+            "valid": 4
+          },
+          "D04": {
+            "correct": 4,
+            "last_hits": 0,
+            "mae": 0,
+            "n": 4,
+            "valid": 4
+          },
+          "D05": {
+            "correct": 4,
+            "last_hits": 0,
+            "mae": 0,
+            "n": 4,
+            "valid": 4
+          },
+          "D06": {
+            "correct": 4,
+            "last_hits": 0,
+            "mae": 0,
+            "n": 4,
+            "valid": 4
+          },
+          "D07": {
+            "correct": 4,
+            "last_hits": 0,
+            "mae": 0,
+            "n": 4,
+            "valid": 4
+          },
+          "D08": {
+            "correct": 4,
+            "last_hits": 0,
+            "mae": 0,
+            "n": 4,
+            "valid": 4
+          }
+        },
+        "correct": 32,
+        "last_hits": 0,
+        "mae": 0,
+        "n": 32,
+        "three_minus_two": {
+          "both_last": 0,
+          "changed": 0,
+          "gains": 0,
+          "loo_pp": [
+            0,
+            0
+          ],
+          "losses": 0,
+          "n": 16,
+          "pp": 0
+        },
+        "valid": 32
+      },
+      "pairs_minus_lists": {
+        "both_last": 0,
+        "changed": 0,
+        "gains": 0,
+        "loo_pp": [
+          0,
+          0
+        ],
+        "losses": 0,
+        "n": 32,
+        "pp": 0
+      }
+    },
+    "index": {
+      "lists": {
+        "by_count": {
+          "2": {
+            "correct": 7,
+            "last_hits": 8,
+            "mae": 0.625,
+            "n": 16,
+            "valid": 16
+          },
+          "3": {
+            "correct": 8,
+            "last_hits": 2,
+            "mae": 0.625,
+            "n": 16,
+            "valid": 16
+          }
+        },
+        "by_entry": {
+          "3": {
+            "correct": 0,
+            "last_hits": 9,
+            "mae": 1.1875,
+            "n": 16,
+            "valid": 16
+          },
+          "4": {
+            "correct": 15,
+            "last_hits": 1,
+            "mae": 0.0625,
+            "n": 16,
+            "valid": 16
+          }
+        },
+        "by_family": {
+          "D01": {
+            "correct": 1,
+            "last_hits": 2,
+            "mae": 0.75,
+            "n": 4,
+            "valid": 4
+          },
+          "D02": {
+            "correct": 2,
+            "last_hits": 2,
+            "mae": 0.75,
+            "n": 4,
+            "valid": 4
+          },
+          "D03": {
+            "correct": 2,
+            "last_hits": 1,
+            "mae": 0.5,
+            "n": 4,
+            "valid": 4
+          },
+          "D04": {
+            "correct": 2,
+            "last_hits": 1,
+            "mae": 0.5,
+            "n": 4,
+            "valid": 4
+          },
+          "D05": {
+            "correct": 2,
+            "last_hits": 1,
+            "mae": 0.5,
+            "n": 4,
+            "valid": 4
+          },
+          "D06": {
+            "correct": 2,
+            "last_hits": 1,
+            "mae": 1,
+            "n": 4,
+            "valid": 4
+          },
+          "D07": {
+            "correct": 2,
+            "last_hits": 1,
+            "mae": 0.5,
+            "n": 4,
+            "valid": 4
+          },
+          "D08": {
+            "correct": 2,
+            "last_hits": 1,
+            "mae": 0.5,
+            "n": 4,
+            "valid": 4
+          }
+        },
+        "correct": 15,
+        "last_hits": 10,
+        "mae": 0.625,
+        "n": 32,
+        "three_minus_two": {
+          "both_last": 1,
+          "changed": 2,
+          "gains": 1,
+          "loo_pp": [
+            0,
+            7.14286
+          ],
+          "losses": 0,
+          "n": 16,
+          "pp": 6.25
+        },
+        "valid": 32
+      },
+      "pairs": {
+        "by_count": {
+          "2": {
+            "correct": 7,
+            "last_hits": 9,
+            "mae": 0.5625,
+            "n": 16,
+            "valid": 16
+          },
+          "3": {
+            "correct": 3,
+            "last_hits": 0,
+            "mae": 0.8125,
+            "n": 16,
+            "valid": 16
+          }
+        },
+        "by_entry": {
+          "3": {
+            "correct": 0,
+            "last_hits": 8,
+            "mae": 1,
+            "n": 16,
+            "valid": 16
+          },
+          "4": {
+            "correct": 10,
+            "last_hits": 1,
+            "mae": 0.375,
+            "n": 16,
+            "valid": 16
+          }
+        },
+        "by_family": {
+          "D01": {
+            "correct": 1,
+            "last_hits": 1,
+            "mae": 0.75,
+            "n": 4,
+            "valid": 4
+          },
+          "D02": {
+            "correct": 2,
+            "last_hits": 1,
+            "mae": 0.5,
+            "n": 4,
+            "valid": 4
+          },
+          "D03": {
+            "correct": 1,
+            "last_hits": 1,
+            "mae": 0.75,
+            "n": 4,
+            "valid": 4
+          },
+          "D04": {
+            "correct": 2,
+            "last_hits": 1,
+            "mae": 0.5,
+            "n": 4,
+            "valid": 4
+          },
+          "D05": {
+            "correct": 1,
+            "last_hits": 1,
+            "mae": 0.75,
+            "n": 4,
+            "valid": 4
+          },
+          "D06": {
+            "correct": 0,
+            "last_hits": 2,
+            "mae": 1,
+            "n": 4,
+            "valid": 4
+          },
+          "D07": {
+            "correct": 1,
+            "last_hits": 1,
+            "mae": 0.75,
+            "n": 4,
+            "valid": 4
+          },
+          "D08": {
+            "correct": 2,
+            "last_hits": 1,
+            "mae": 0.5,
+            "n": 4,
+            "valid": 4
+          }
+        },
+        "correct": 10,
+        "last_hits": 9,
+        "mae": 0.6875,
+        "n": 32,
+        "three_minus_two": {
+          "both_last": 0,
+          "changed": 4,
+          "gains": 0,
+          "loo_pp": [
+            -28.57143,
+            -21.42857
+          ],
+          "losses": 4,
+          "n": 16,
+          "pp": -25.0
+        },
+        "valid": 32
+      },
+      "pairs_minus_lists": {
+        "both_last": 7,
+        "changed": 10,
+        "gains": 1,
+        "loo_pp": [
+          -17.85714,
+          -10.71429
+        ],
+        "losses": 6,
+        "n": 32,
+        "pp": -15.625
+      }
+    },
+    "last_amplitude": {
+      "lists": {
+        "by_count": {
+          "2": {
+            "correct": 10,
+            "last_hits": 10,
+            "mae": 6.6875,
+            "n": 16,
+            "valid": 16
+          },
+          "3": {
+            "correct": 5,
+            "last_hits": 5,
+            "mae": 16.4375,
+            "n": 16,
+            "valid": 16
+          }
+        },
+        "by_entry": {
+          "3": {
+            "correct": 8,
+            "last_hits": 8,
+            "mae": 10.375,
+            "n": 16,
+            "valid": 16
+          },
+          "4": {
+            "correct": 7,
+            "last_hits": 7,
+            "mae": 12.75,
+            "n": 16,
+            "valid": 16
+          }
+        },
+        "by_family": {
+          "D01": {
+            "correct": 1,
+            "last_hits": 1,
+            "mae": 13.75,
+            "n": 4,
+            "valid": 4
+          },
+          "D02": {
+            "correct": 2,
+            "last_hits": 2,
+            "mae": 15.75,
+            "n": 4,
+            "valid": 4
+          },
+          "D03": {
+            "correct": 3,
+            "last_hits": 3,
+            "mae": 0.25,
+            "n": 4,
+            "valid": 4
+          },
+          "D04": {
+            "correct": 2,
+            "last_hits": 2,
+            "mae": 13.75,
+            "n": 4,
+            "valid": 4
+          },
+          "D05": {
+            "correct": 2,
+            "last_hits": 2,
+            "mae": 1.5,
+            "n": 4,
+            "valid": 4
+          },
+          "D06": {
+            "correct": 1,
+            "last_hits": 1,
+            "mae": 18.5,
+            "n": 4,
+            "valid": 4
+          },
+          "D07": {
+            "correct": 0,
+            "last_hits": 0,
+            "mae": 29,
+            "n": 4,
+            "valid": 4
+          },
+          "D08": {
+            "correct": 4,
+            "last_hits": 4,
+            "mae": 0,
+            "n": 4,
+            "valid": 4
+          }
+        },
+        "correct": 15,
+        "last_hits": 15,
+        "mae": 11.5625,
+        "n": 32,
+        "three_minus_two": {
+          "both_last": 3,
+          "changed": 12,
+          "gains": 2,
+          "loo_pp": [
+            -42.85714,
+            -21.42857
+          ],
+          "losses": 7,
+          "n": 16,
+          "pp": -31.25
+        },
+        "valid": 32
+      },
+      "pairs": {
+        "by_count": {
+          "2": {
+            "correct": 16,
+            "last_hits": 16,
+            "mae": 0,
+            "n": 16,
+            "valid": 16
+          },
+          "3": {
+            "correct": 16,
+            "last_hits": 16,
+            "mae": 0,
+            "n": 16,
+            "valid": 16
+          }
+        },
+        "by_entry": {
+          "3": {
+            "correct": 16,
+            "last_hits": 16,
+            "mae": 0,
+            "n": 16,
+            "valid": 16
+          },
+          "4": {
+            "correct": 16,
+            "last_hits": 16,
+            "mae": 0,
+            "n": 16,
+            "valid": 16
+          }
+        },
+        "by_family": {
+          "D01": {
+            "correct": 4,
+            "last_hits": 4,
+            "mae": 0,
+            "n": 4,
+            "valid": 4
+          },
+          "D02": {
+            "correct": 4,
+            "last_hits": 4,
+            "mae": 0,
+            "n": 4,
+            "valid": 4
+          },
+          "D03": {
+            "correct": 4,
+            "last_hits": 4,
+            "mae": 0,
+            "n": 4,
+            "valid": 4
+          },
+          "D04": {
+            "correct": 4,
+            "last_hits": 4,
+            "mae": 0,
+            "n": 4,
+            "valid": 4
+          },
+          "D05": {
+            "correct": 4,
+            "last_hits": 4,
+            "mae": 0,
+            "n": 4,
+            "valid": 4
+          },
+          "D06": {
+            "correct": 4,
+            "last_hits": 4,
+            "mae": 0,
+            "n": 4,
+            "valid": 4
+          },
+          "D07": {
+            "correct": 4,
+            "last_hits": 4,
+            "mae": 0,
+            "n": 4,
+            "valid": 4
+          },
+          "D08": {
+            "correct": 4,
+            "last_hits": 4,
+            "mae": 0,
+            "n": 4,
+            "valid": 4
+          }
+        },
+        "correct": 32,
+        "last_hits": 32,
+        "mae": 0,
+        "n": 32,
+        "three_minus_two": {
+          "both_last": 16,
+          "changed": 0,
+          "gains": 0,
+          "loo_pp": [
+            0,
+            0
+          ],
+          "losses": 0,
+          "n": 16,
+          "pp": 0
+        },
+        "valid": 32
+      },
+      "pairs_minus_lists": {
+        "both_last": 15,
+        "changed": 17,
+        "gains": 17,
+        "loo_pp": [
+          46.42857,
+          60.71429
+        ],
+        "losses": 0,
+        "n": 32,
+        "pp": 53.125
+      }
+    },
+    "last_index": {
+      "lists": {
+        "by_count": {
+          "2": {
+            "correct": 16,
+            "last_hits": 16,
+            "mae": 0,
+            "n": 16,
+            "valid": 16
+          },
+          "3": {
+            "correct": 15,
+            "last_hits": 15,
+            "mae": 1,
+            "n": 16,
+            "valid": 16
+          }
+        },
+        "by_entry": {
+          "3": {
+            "correct": 16,
+            "last_hits": 16,
+            "mae": 0,
+            "n": 16,
+            "valid": 16
+          },
+          "4": {
+            "correct": 15,
+            "last_hits": 15,
+            "mae": 1,
+            "n": 16,
+            "valid": 16
+          }
+        },
+        "by_family": {
+          "D01": {
+            "correct": 4,
+            "last_hits": 4,
+            "mae": 0,
+            "n": 4,
+            "valid": 4
+          },
+          "D02": {
+            "correct": 4,
+            "last_hits": 4,
+            "mae": 0,
+            "n": 4,
+            "valid": 4
+          },
+          "D03": {
+            "correct": 4,
+            "last_hits": 4,
+            "mae": 0,
+            "n": 4,
+            "valid": 4
+          },
+          "D04": {
+            "correct": 4,
+            "last_hits": 4,
+            "mae": 0,
+            "n": 4,
+            "valid": 4
+          },
+          "D05": {
+            "correct": 4,
+            "last_hits": 4,
+            "mae": 0,
+            "n": 4,
+            "valid": 4
+          },
+          "D06": {
+            "correct": 4,
+            "last_hits": 4,
+            "mae": 0,
+            "n": 4,
+            "valid": 4
+          },
+          "D07": {
+            "correct": 3,
+            "last_hits": 3,
+            "mae": 4,
+            "n": 4,
+            "valid": 4
+          },
+          "D08": {
+            "correct": 4,
+            "last_hits": 4,
+            "mae": 0,
+            "n": 4,
+            "valid": 4
+          }
+        },
+        "correct": 31,
+        "last_hits": 31,
+        "mae": 0.5,
+        "n": 32,
+        "three_minus_two": {
+          "both_last": 15,
+          "changed": 1,
+          "gains": 0,
+          "loo_pp": [
+            -7.14286,
+            0
+          ],
+          "losses": 1,
+          "n": 16,
+          "pp": -6.25
+        },
+        "valid": 32
+      },
+      "pairs": {
+        "by_count": {
+          "2": {
+            "correct": 16,
+            "last_hits": 16,
+            "mae": 0,
+            "n": 16,
+            "valid": 16
+          },
+          "3": {
+            "correct": 15,
+            "last_hits": 15,
+            "mae": 0.75,
+            "n": 16,
+            "valid": 16
+          }
+        },
+        "by_entry": {
+          "3": {
+            "correct": 15,
+            "last_hits": 15,
+            "mae": 0.75,
+            "n": 16,
+            "valid": 16
+          },
+          "4": {
+            "correct": 16,
+            "last_hits": 16,
+            "mae": 0,
+            "n": 16,
+            "valid": 16
+          }
+        },
+        "by_family": {
+          "D01": {
+            "correct": 4,
+            "last_hits": 4,
+            "mae": 0,
+            "n": 4,
+            "valid": 4
+          },
+          "D02": {
+            "correct": 4,
+            "last_hits": 4,
+            "mae": 0,
+            "n": 4,
+            "valid": 4
+          },
+          "D03": {
+            "correct": 4,
+            "last_hits": 4,
+            "mae": 0,
+            "n": 4,
+            "valid": 4
+          },
+          "D04": {
+            "correct": 3,
+            "last_hits": 3,
+            "mae": 3,
+            "n": 4,
+            "valid": 4
+          },
+          "D05": {
+            "correct": 4,
+            "last_hits": 4,
+            "mae": 0,
+            "n": 4,
+            "valid": 4
+          },
+          "D06": {
+            "correct": 4,
+            "last_hits": 4,
+            "mae": 0,
+            "n": 4,
+            "valid": 4
+          },
+          "D07": {
+            "correct": 4,
+            "last_hits": 4,
+            "mae": 0,
+            "n": 4,
+            "valid": 4
+          },
+          "D08": {
+            "correct": 4,
+            "last_hits": 4,
+            "mae": 0,
+            "n": 4,
+            "valid": 4
+          }
+        },
+        "correct": 31,
+        "last_hits": 31,
+        "mae": 0.375,
+        "n": 32,
+        "three_minus_two": {
+          "both_last": 15,
+          "changed": 1,
+          "gains": 0,
+          "loo_pp": [
+            -7.14286,
+            0
+          ],
+          "losses": 1,
+          "n": 16,
+          "pp": -6.25
+        },
+        "valid": 32
+      },
+      "pairs_minus_lists": {
+        "both_last": 30,
+        "changed": 2,
+        "gains": 1,
+        "loo_pp": [
+          -3.57143,
+          3.57143
+        ],
+        "losses": 1,
+        "n": 32,
+        "pp": 0
+      }
+    }
+  }
+}

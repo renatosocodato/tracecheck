@@ -1,5 +1,7 @@
 # TraceCheck · Sexta ronda experimental
 
+[Sétima ronda experimental de LIMEN, VELMA e SIEVE](../round7/README.md)
+
 [Planos](../plans/README.md) · [Quinta ronda](../round5/README.md) · [Versão de partida](https://github.com/renatosocodato/tracecheck/tree/8300680aae85cee171bcd7534d5535e07a09dbfb)
 
 ## LIMEN · O limite exato para duas consultas

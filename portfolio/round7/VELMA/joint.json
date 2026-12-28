@@ -1,0 +1,1922 @@
+[
+  {
+    "count": 2,
+    "delta": 0,
+    "entry": 3,
+    "family": "D01",
+    "lists": 13,
+    "pairs": 13,
+    "task": "direct",
+    "truth": 13
+  },
+  {
+    "count": 2,
+    "delta": 0,
+    "entry": 3,
+    "family": "D01",
+    "lists": 13,
+    "pairs": 13,
+    "task": "entry_amplitude",
+    "truth": 13
+  },
+  {
+    "count": 2,
+    "delta": 0,
+    "entry": 3,
+    "family": "D01",
+    "lists": 13,
+    "pairs": 13,
+    "task": "entry_index",
+    "truth": 13
+  },
+  {
+    "count": 2,
+    "delta": 0,
+    "entry": 3,
+    "family": "D01",
+    "lists": 4,
+    "pairs": 4,
+    "task": "index",
+    "truth": 3
+  },
+  {
+    "count": 2,
+    "delta": 1,
+    "entry": 3,
+    "family": "D01",
+    "lists": 4,
+    "pairs": 23,
+    "task": "last_amplitude",
+    "truth": 23
+  },
+  {
+    "count": 2,
+    "delta": 0,
+    "entry": 3,
+    "family": "D01",
+    "lists": 23,
+    "pairs": 23,
+    "task": "last_index",
+    "truth": 23
+  },
+  {
+    "count": 3,
+    "delta": 0,
+    "entry": 3,
+    "family": "D01",
+    "lists": 13,
+    "pairs": 13,
+    "task": "direct",
+    "truth": 13
+  },
+  {
+    "count": 3,
+    "delta": 0,
+    "entry": 3,
+    "family": "D01",
+    "lists": 13,
+    "pairs": 13,
+    "task": "entry_amplitude",
+    "truth": 13
+  },
+  {
+    "count": 3,
+    "delta": 0,
+    "entry": 3,
+    "family": "D01",
+    "lists": 13,
+    "pairs": 13,
+    "task": "entry_index",
+    "truth": 13
+  },
+  {
+    "count": 3,
+    "delta": 0,
+    "entry": 3,
+    "family": "D01",
+    "lists": 4,
+    "pairs": 4,
+    "task": "index",
+    "truth": 3
+  },
+  {
+    "count": 3,
+    "delta": 1,
+    "entry": 3,
+    "family": "D01",
+    "lists": 5,
+    "pairs": 23,
+    "task": "last_amplitude",
+    "truth": 23
+  },
+  {
+    "count": 3,
+    "delta": 0,
+    "entry": 3,
+    "family": "D01",
+    "lists": 23,
+    "pairs": 23,
+    "task": "last_index",
+    "truth": 23
+  },
+  {
+    "count": 2,
+    "delta": 0,
+    "entry": 4,
+    "family": "D01",
+    "lists": 13,
+    "pairs": 13,
+    "task": "direct",
+    "truth": 13
+  },
+  {
+    "count": 2,
+    "delta": 0,
+    "entry": 4,
+    "family": "D01",
+    "lists": 13,
+    "pairs": 13,
+    "task": "entry_amplitude",
+    "truth": 13
+  },
+  {
+    "count": 2,
+    "delta": 0,
+    "entry": 4,
+    "family": "D01",
+    "lists": 13,
+    "pairs": 13,
+    "task": "entry_index",
+    "truth": 13
+  },
+  {
+    "count": 2,
+    "delta": 1,
+    "entry": 4,
+    "family": "D01",
+    "lists": 5,
+    "pairs": 4,
+    "task": "index",
+    "truth": 4
+  },
+  {
+    "count": 2,
+    "delta": 1,
+    "entry": 4,
+    "family": "D01",
+    "lists": 5,
+    "pairs": 23,
+    "task": "last_amplitude",
+    "truth": 23
+  },
+  {
+    "count": 2,
+    "delta": 0,
+    "entry": 4,
+    "family": "D01",
+    "lists": 23,
+    "pairs": 23,
+    "task": "last_index",
+    "truth": 23
+  },
+  {
+    "count": 3,
+    "delta": 0,
+    "entry": 4,
+    "family": "D01",
+    "lists": 13,
+    "pairs": 13,
+    "task": "direct",
+    "truth": 13
+  },
+  {
+    "count": 3,
+    "delta": 0,
+    "entry": 4,
+    "family": "D01",
+    "lists": 13,
+    "pairs": 13,
+    "task": "entry_amplitude",
+    "truth": 13
+  },
+  {
+    "count": 3,
+    "delta": 0,
+    "entry": 4,
+    "family": "D01",
+    "lists": 13,
+    "pairs": 13,
+    "task": "entry_index",
+    "truth": 13
+  },
+  {
+    "count": 3,
+    "delta": -1,
+    "entry": 4,
+    "family": "D01",
+    "lists": 4,
+    "pairs": 5,
+    "task": "index",
+    "truth": 4
+  },
+  {
+    "count": 3,
+    "delta": 0,
+    "entry": 4,
+    "family": "D01",
+    "lists": 23,
+    "pairs": 23,
+    "task": "last_amplitude",
+    "truth": 23
+  },
+  {
+    "count": 3,
+    "delta": 0,
+    "entry": 4,
+    "family": "D01",
+    "lists": 23,
+    "pairs": 23,
+    "task": "last_index",
+    "truth": 23
+  },
+  {
+    "count": 2,
+    "delta": 1,
+    "entry": 3,
+    "family": "D02",
+    "lists": 10,
+    "pairs": 14,
+    "task": "direct",
+    "truth": 14
+  },
+  {
+    "count": 2,
+    "delta": 1,
+    "entry": 3,
+    "family": "D02",
+    "lists": 11,
+    "pairs": 14,
+    "task": "entry_amplitude",
+    "truth": 14
+  },
+  {
+    "count": 2,
+    "delta": 0,
+    "entry": 3,
+    "family": "D02",
+    "lists": 14,
+    "pairs": 14,
+    "task": "entry_index",
+    "truth": 14
+  },
+  {
+    "count": 2,
+    "delta": 0,
+    "entry": 3,
+    "family": "D02",
+    "lists": 4,
+    "pairs": 4,
+    "task": "index",
+    "truth": 3
+  },
+  {
+    "count": 2,
+    "delta": 0,
+    "entry": 3,
+    "family": "D02",
+    "lists": 37,
+    "pairs": 37,
+    "task": "last_amplitude",
+    "truth": 37
+  },
+  {
+    "count": 2,
+    "delta": 0,
+    "entry": 3,
+    "family": "D02",
+    "lists": 37,
+    "pairs": 37,
+    "task": "last_index",
+    "truth": 37
+  },
+  {
+    "count": 3,
+    "delta": 1,
+    "entry": 3,
+    "family": "D02",
+    "lists": 10,
+    "pairs": 14,
+    "task": "direct",
+    "truth": 14
+  },
+  {
+    "count": 3,
+    "delta": 1,
+    "entry": 3,
+    "family": "D02",
+    "lists": 11,
+    "pairs": 14,
+    "task": "entry_amplitude",
+    "truth": 14
+  },
+  {
+    "count": 3,
+    "delta": 0,
+    "entry": 3,
+    "family": "D02",
+    "lists": 14,
+    "pairs": 14,
+    "task": "entry_index",
+    "truth": 14
+  },
+  {
+    "count": 3,
+    "delta": 0,
+    "entry": 3,
+    "family": "D02",
+    "lists": 5,
+    "pairs": 4,
+    "task": "index",
+    "truth": 3
+  },
+  {
+    "count": 3,
+    "delta": 1,
+    "entry": 3,
+    "family": "D02",
+    "lists": 5,
+    "pairs": 37,
+    "task": "last_amplitude",
+    "truth": 37
+  },
+  {
+    "count": 3,
+    "delta": 0,
+    "entry": 3,
+    "family": "D02",
+    "lists": 37,
+    "pairs": 37,
+    "task": "last_index",
+    "truth": 37
+  },
+  {
+    "count": 2,
+    "delta": 0,
+    "entry": 4,
+    "family": "D02",
+    "lists": 14,
+    "pairs": 14,
+    "task": "direct",
+    "truth": 14
+  },
+  {
+    "count": 2,
+    "delta": 0,
+    "entry": 4,
+    "family": "D02",
+    "lists": 14,
+    "pairs": 14,
+    "task": "entry_amplitude",
+    "truth": 14
+  },
+  {
+    "count": 2,
+    "delta": 0,
+    "entry": 4,
+    "family": "D02",
+    "lists": 14,
+    "pairs": 14,
+    "task": "entry_index",
+    "truth": 14
+  },
+  {
+    "count": 2,
+    "delta": 0,
+    "entry": 4,
+    "family": "D02",
+    "lists": 4,
+    "pairs": 4,
+    "task": "index",
+    "truth": 4
+  },
+  {
+    "count": 2,
+    "delta": 0,
+    "entry": 4,
+    "family": "D02",
+    "lists": 37,
+    "pairs": 37,
+    "task": "last_amplitude",
+    "truth": 37
+  },
+  {
+    "count": 2,
+    "delta": 0,
+    "entry": 4,
+    "family": "D02",
+    "lists": 37,
+    "pairs": 37,
+    "task": "last_index",
+    "truth": 37
+  },
+  {
+    "count": 3,
+    "delta": 0,
+    "entry": 4,
+    "family": "D02",
+    "lists": 14,
+    "pairs": 14,
+    "task": "direct",
+    "truth": 14
+  },
+  {
+    "count": 3,
+    "delta": 1,
+    "entry": 4,
+    "family": "D02",
+    "lists": 4,
+    "pairs": 14,
+    "task": "entry_amplitude",
+    "truth": 14
+  },
+  {
+    "count": 3,
+    "delta": 0,
+    "entry": 4,
+    "family": "D02",
+    "lists": 14,
+    "pairs": 14,
+    "task": "entry_index",
+    "truth": 14
+  },
+  {
+    "count": 3,
+    "delta": 0,
+    "entry": 4,
+    "family": "D02",
+    "lists": 4,
+    "pairs": 4,
+    "task": "index",
+    "truth": 4
+  },
+  {
+    "count": 3,
+    "delta": 1,
+    "entry": 4,
+    "family": "D02",
+    "lists": 6,
+    "pairs": 37,
+    "task": "last_amplitude",
+    "truth": 37
+  },
+  {
+    "count": 3,
+    "delta": 0,
+    "entry": 4,
+    "family": "D02",
+    "lists": 37,
+    "pairs": 37,
+    "task": "last_index",
+    "truth": 37
+  },
+  {
+    "count": 2,
+    "delta": -1,
+    "entry": 3,
+    "family": "D03",
+    "lists": 15,
+    "pairs": 51,
+    "task": "direct",
+    "truth": 15
+  },
+  {
+    "count": 2,
+    "delta": 0,
+    "entry": 3,
+    "family": "D03",
+    "lists": 15,
+    "pairs": 15,
+    "task": "entry_amplitude",
+    "truth": 15
+  },
+  {
+    "count": 2,
+    "delta": 0,
+    "entry": 3,
+    "family": "D03",
+    "lists": 15,
+    "pairs": 15,
+    "task": "entry_index",
+    "truth": 15
+  },
+  {
+    "count": 2,
+    "delta": 0,
+    "entry": 3,
+    "family": "D03",
+    "lists": 4,
+    "pairs": 4,
+    "task": "index",
+    "truth": 3
+  },
+  {
+    "count": 2,
+    "delta": 0,
+    "entry": 3,
+    "family": "D03",
+    "lists": 51,
+    "pairs": 51,
+    "task": "last_amplitude",
+    "truth": 51
+  },
+  {
+    "count": 2,
+    "delta": 0,
+    "entry": 3,
+    "family": "D03",
+    "lists": 51,
+    "pairs": 51,
+    "task": "last_index",
+    "truth": 51
+  },
+  {
+    "count": 3,
+    "delta": 0,
+    "entry": 3,
+    "family": "D03",
+    "lists": 15,
+    "pairs": 15,
+    "task": "direct",
+    "truth": 15
+  },
+  {
+    "count": 3,
+    "delta": 0,
+    "entry": 3,
+    "family": "D03",
+    "lists": 15,
+    "pairs": 15,
+    "task": "entry_amplitude",
+    "truth": 15
+  },
+  {
+    "count": 3,
+    "delta": 0,
+    "entry": 3,
+    "family": "D03",
+    "lists": 15,
+    "pairs": 15,
+    "task": "entry_index",
+    "truth": 15
+  },
+  {
+    "count": 3,
+    "delta": 0,
+    "entry": 3,
+    "family": "D03",
+    "lists": 4,
+    "pairs": 4,
+    "task": "index",
+    "truth": 3
+  },
+  {
+    "count": 3,
+    "delta": 0,
+    "entry": 3,
+    "family": "D03",
+    "lists": 51,
+    "pairs": 51,
+    "task": "last_amplitude",
+    "truth": 51
+  },
+  {
+    "count": 3,
+    "delta": 0,
+    "entry": 3,
+    "family": "D03",
+    "lists": 51,
+    "pairs": 51,
+    "task": "last_index",
+    "truth": 51
+  },
+  {
+    "count": 2,
+    "delta": 0,
+    "entry": 4,
+    "family": "D03",
+    "lists": 15,
+    "pairs": 15,
+    "task": "direct",
+    "truth": 15
+  },
+  {
+    "count": 2,
+    "delta": 0,
+    "entry": 4,
+    "family": "D03",
+    "lists": 15,
+    "pairs": 15,
+    "task": "entry_amplitude",
+    "truth": 15
+  },
+  {
+    "count": 2,
+    "delta": 0,
+    "entry": 4,
+    "family": "D03",
+    "lists": 15,
+    "pairs": 15,
+    "task": "entry_index",
+    "truth": 15
+  },
+  {
+    "count": 2,
+    "delta": 0,
+    "entry": 4,
+    "family": "D03",
+    "lists": 4,
+    "pairs": 4,
+    "task": "index",
+    "truth": 4
+  },
+  {
+    "count": 2,
+    "delta": 0,
+    "entry": 4,
+    "family": "D03",
+    "lists": 51,
+    "pairs": 51,
+    "task": "last_amplitude",
+    "truth": 51
+  },
+  {
+    "count": 2,
+    "delta": 0,
+    "entry": 4,
+    "family": "D03",
+    "lists": 51,
+    "pairs": 51,
+    "task": "last_index",
+    "truth": 51
+  },
+  {
+    "count": 3,
+    "delta": 0,
+    "entry": 4,
+    "family": "D03",
+    "lists": 15,
+    "pairs": 15,
+    "task": "direct",
+    "truth": 15
+  },
+  {
+    "count": 3,
+    "delta": 0,
+    "entry": 4,
+    "family": "D03",
+    "lists": 15,
+    "pairs": 15,
+    "task": "entry_amplitude",
+    "truth": 15
+  },
+  {
+    "count": 3,
+    "delta": 0,
+    "entry": 4,
+    "family": "D03",
+    "lists": 15,
+    "pairs": 15,
+    "task": "entry_index",
+    "truth": 15
+  },
+  {
+    "count": 3,
+    "delta": -1,
+    "entry": 4,
+    "family": "D03",
+    "lists": 4,
+    "pairs": 5,
+    "task": "index",
+    "truth": 4
+  },
+  {
+    "count": 3,
+    "delta": 1,
+    "entry": 4,
+    "family": "D03",
+    "lists": 52,
+    "pairs": 51,
+    "task": "last_amplitude",
+    "truth": 51
+  },
+  {
+    "count": 3,
+    "delta": 0,
+    "entry": 4,
+    "family": "D03",
+    "lists": 51,
+    "pairs": 51,
+    "task": "last_index",
+    "truth": 51
+  },
+  {
+    "count": 2,
+    "delta": 0,
+    "entry": 3,
+    "family": "D04",
+    "lists": 10,
+    "pairs": 33,
+    "task": "direct",
+    "truth": 16
+  },
+  {
+    "count": 2,
+    "delta": 1,
+    "entry": 3,
+    "family": "D04",
+    "lists": 11,
+    "pairs": 16,
+    "task": "entry_amplitude",
+    "truth": 16
+  },
+  {
+    "count": 2,
+    "delta": 0,
+    "entry": 3,
+    "family": "D04",
+    "lists": 16,
+    "pairs": 16,
+    "task": "entry_index",
+    "truth": 16
+  },
+  {
+    "count": 2,
+    "delta": 0,
+    "entry": 3,
+    "family": "D04",
+    "lists": 4,
+    "pairs": 4,
+    "task": "index",
+    "truth": 3
+  },
+  {
+    "count": 2,
+    "delta": 0,
+    "entry": 3,
+    "family": "D04",
+    "lists": 33,
+    "pairs": 33,
+    "task": "last_amplitude",
+    "truth": 33
+  },
+  {
+    "count": 2,
+    "delta": 0,
+    "entry": 3,
+    "family": "D04",
+    "lists": 33,
+    "pairs": 33,
+    "task": "last_index",
+    "truth": 33
+  },
+  {
+    "count": 3,
+    "delta": 0,
+    "entry": 3,
+    "family": "D04",
+    "lists": 10,
+    "pairs": 21,
+    "task": "direct",
+    "truth": 16
+  },
+  {
+    "count": 3,
+    "delta": 0,
+    "entry": 3,
+    "family": "D04",
+    "lists": 16,
+    "pairs": 16,
+    "task": "entry_amplitude",
+    "truth": 16
+  },
+  {
+    "count": 3,
+    "delta": 0,
+    "entry": 3,
+    "family": "D04",
+    "lists": 16,
+    "pairs": 16,
+    "task": "entry_index",
+    "truth": 16
+  },
+  {
+    "count": 3,
+    "delta": 0,
+    "entry": 3,
+    "family": "D04",
+    "lists": 4,
+    "pairs": 4,
+    "task": "index",
+    "truth": 3
+  },
+  {
+    "count": 3,
+    "delta": 1,
+    "entry": 3,
+    "family": "D04",
+    "lists": 5,
+    "pairs": 33,
+    "task": "last_amplitude",
+    "truth": 33
+  },
+  {
+    "count": 3,
+    "delta": -1,
+    "entry": 3,
+    "family": "D04",
+    "lists": 33,
+    "pairs": 21,
+    "task": "last_index",
+    "truth": 33
+  },
+  {
+    "count": 2,
+    "delta": 1,
+    "entry": 4,
+    "family": "D04",
+    "lists": 10,
+    "pairs": 16,
+    "task": "direct",
+    "truth": 16
+  },
+  {
+    "count": 2,
+    "delta": 1,
+    "entry": 4,
+    "family": "D04",
+    "lists": 4,
+    "pairs": 16,
+    "task": "entry_amplitude",
+    "truth": 16
+  },
+  {
+    "count": 2,
+    "delta": 0,
+    "entry": 4,
+    "family": "D04",
+    "lists": 16,
+    "pairs": 16,
+    "task": "entry_index",
+    "truth": 16
+  },
+  {
+    "count": 2,
+    "delta": 0,
+    "entry": 4,
+    "family": "D04",
+    "lists": 4,
+    "pairs": 4,
+    "task": "index",
+    "truth": 4
+  },
+  {
+    "count": 2,
+    "delta": 0,
+    "entry": 4,
+    "family": "D04",
+    "lists": 33,
+    "pairs": 33,
+    "task": "last_amplitude",
+    "truth": 33
+  },
+  {
+    "count": 2,
+    "delta": 0,
+    "entry": 4,
+    "family": "D04",
+    "lists": 33,
+    "pairs": 33,
+    "task": "last_index",
+    "truth": 33
+  },
+  {
+    "count": 3,
+    "delta": -1,
+    "entry": 4,
+    "family": "D04",
+    "lists": 16,
+    "pairs": 21,
+    "task": "direct",
+    "truth": 16
+  },
+  {
+    "count": 3,
+    "delta": 1,
+    "entry": 4,
+    "family": "D04",
+    "lists": 4,
+    "pairs": 16,
+    "task": "entry_amplitude",
+    "truth": 16
+  },
+  {
+    "count": 3,
+    "delta": 0,
+    "entry": 4,
+    "family": "D04",
+    "lists": 16,
+    "pairs": 16,
+    "task": "entry_index",
+    "truth": 16
+  },
+  {
+    "count": 3,
+    "delta": 0,
+    "entry": 4,
+    "family": "D04",
+    "lists": 4,
+    "pairs": 4,
+    "task": "index",
+    "truth": 4
+  },
+  {
+    "count": 3,
+    "delta": 1,
+    "entry": 4,
+    "family": "D04",
+    "lists": 6,
+    "pairs": 33,
+    "task": "last_amplitude",
+    "truth": 33
+  },
+  {
+    "count": 3,
+    "delta": 0,
+    "entry": 4,
+    "family": "D04",
+    "lists": 33,
+    "pairs": 33,
+    "task": "last_index",
+    "truth": 33
+  },
+  {
+    "count": 2,
+    "delta": 0,
+    "entry": 3,
+    "family": "D05",
+    "lists": 17,
+    "pairs": 17,
+    "task": "direct",
+    "truth": 17
+  },
+  {
+    "count": 2,
+    "delta": 0,
+    "entry": 3,
+    "family": "D05",
+    "lists": 17,
+    "pairs": 17,
+    "task": "entry_amplitude",
+    "truth": 17
+  },
+  {
+    "count": 2,
+    "delta": 0,
+    "entry": 3,
+    "family": "D05",
+    "lists": 17,
+    "pairs": 17,
+    "task": "entry_index",
+    "truth": 17
+  },
+  {
+    "count": 2,
+    "delta": 0,
+    "entry": 3,
+    "family": "D05",
+    "lists": 4,
+    "pairs": 4,
+    "task": "index",
+    "truth": 3
+  },
+  {
+    "count": 2,
+    "delta": 0,
+    "entry": 3,
+    "family": "D05",
+    "lists": 47,
+    "pairs": 47,
+    "task": "last_amplitude",
+    "truth": 47
+  },
+  {
+    "count": 2,
+    "delta": 0,
+    "entry": 3,
+    "family": "D05",
+    "lists": 47,
+    "pairs": 47,
+    "task": "last_index",
+    "truth": 47
+  },
+  {
+    "count": 3,
+    "delta": 0,
+    "entry": 3,
+    "family": "D05",
+    "lists": 17,
+    "pairs": 17,
+    "task": "direct",
+    "truth": 17
+  },
+  {
+    "count": 3,
+    "delta": 1,
+    "entry": 3,
+    "family": "D05",
+    "lists": 3,
+    "pairs": 17,
+    "task": "entry_amplitude",
+    "truth": 17
+  },
+  {
+    "count": 3,
+    "delta": 0,
+    "entry": 3,
+    "family": "D05",
+    "lists": 17,
+    "pairs": 17,
+    "task": "entry_index",
+    "truth": 17
+  },
+  {
+    "count": 3,
+    "delta": 0,
+    "entry": 3,
+    "family": "D05",
+    "lists": 4,
+    "pairs": 4,
+    "task": "index",
+    "truth": 3
+  },
+  {
+    "count": 3,
+    "delta": 1,
+    "entry": 3,
+    "family": "D05",
+    "lists": 50,
+    "pairs": 47,
+    "task": "last_amplitude",
+    "truth": 47
+  },
+  {
+    "count": 3,
+    "delta": 0,
+    "entry": 3,
+    "family": "D05",
+    "lists": 47,
+    "pairs": 47,
+    "task": "last_index",
+    "truth": 47
+  },
+  {
+    "count": 2,
+    "delta": 0,
+    "entry": 4,
+    "family": "D05",
+    "lists": 17,
+    "pairs": 17,
+    "task": "direct",
+    "truth": 17
+  },
+  {
+    "count": 2,
+    "delta": 1,
+    "entry": 4,
+    "family": "D05",
+    "lists": 4,
+    "pairs": 17,
+    "task": "entry_amplitude",
+    "truth": 17
+  },
+  {
+    "count": 2,
+    "delta": 0,
+    "entry": 4,
+    "family": "D05",
+    "lists": 17,
+    "pairs": 17,
+    "task": "entry_index",
+    "truth": 17
+  },
+  {
+    "count": 2,
+    "delta": 0,
+    "entry": 4,
+    "family": "D05",
+    "lists": 4,
+    "pairs": 4,
+    "task": "index",
+    "truth": 4
+  },
+  {
+    "count": 2,
+    "delta": 1,
+    "entry": 4,
+    "family": "D05",
+    "lists": 50,
+    "pairs": 47,
+    "task": "last_amplitude",
+    "truth": 47
+  },
+  {
+    "count": 2,
+    "delta": 0,
+    "entry": 4,
+    "family": "D05",
+    "lists": 47,
+    "pairs": 47,
+    "task": "last_index",
+    "truth": 47
+  },
+  {
+    "count": 3,
+    "delta": 0,
+    "entry": 4,
+    "family": "D05",
+    "lists": 17,
+    "pairs": 17,
+    "task": "direct",
+    "truth": 17
+  },
+  {
+    "count": 3,
+    "delta": 1,
+    "entry": 4,
+    "family": "D05",
+    "lists": 4,
+    "pairs": 17,
+    "task": "entry_amplitude",
+    "truth": 17
+  },
+  {
+    "count": 3,
+    "delta": 0,
+    "entry": 4,
+    "family": "D05",
+    "lists": 17,
+    "pairs": 17,
+    "task": "entry_index",
+    "truth": 17
+  },
+  {
+    "count": 3,
+    "delta": -1,
+    "entry": 4,
+    "family": "D05",
+    "lists": 4,
+    "pairs": 5,
+    "task": "index",
+    "truth": 4
+  },
+  {
+    "count": 3,
+    "delta": 0,
+    "entry": 4,
+    "family": "D05",
+    "lists": 47,
+    "pairs": 47,
+    "task": "last_amplitude",
+    "truth": 47
+  },
+  {
+    "count": 3,
+    "delta": 0,
+    "entry": 4,
+    "family": "D05",
+    "lists": 47,
+    "pairs": 47,
+    "task": "last_index",
+    "truth": 47
+  },
+  {
+    "count": 2,
+    "delta": 1,
+    "entry": 3,
+    "family": "D06",
+    "lists": 29,
+    "pairs": 18,
+    "task": "direct",
+    "truth": 18
+  },
+  {
+    "count": 2,
+    "delta": 1,
+    "entry": 3,
+    "family": "D06",
+    "lists": 3,
+    "pairs": 18,
+    "task": "entry_amplitude",
+    "truth": 18
+  },
+  {
+    "count": 2,
+    "delta": 0,
+    "entry": 3,
+    "family": "D06",
+    "lists": 18,
+    "pairs": 18,
+    "task": "entry_index",
+    "truth": 18
+  },
+  {
+    "count": 2,
+    "delta": 0,
+    "entry": 3,
+    "family": "D06",
+    "lists": 5,
+    "pairs": 4,
+    "task": "index",
+    "truth": 3
+  },
+  {
+    "count": 2,
+    "delta": 0,
+    "entry": 3,
+    "family": "D06",
+    "lists": 29,
+    "pairs": 29,
+    "task": "last_amplitude",
+    "truth": 29
+  },
+  {
+    "count": 2,
+    "delta": 0,
+    "entry": 3,
+    "family": "D06",
+    "lists": 29,
+    "pairs": 29,
+    "task": "last_index",
+    "truth": 29
+  },
+  {
+    "count": 3,
+    "delta": 0,
+    "entry": 3,
+    "family": "D06",
+    "lists": 18,
+    "pairs": 18,
+    "task": "direct",
+    "truth": 18
+  },
+  {
+    "count": 3,
+    "delta": 1,
+    "entry": 3,
+    "family": "D06",
+    "lists": 3,
+    "pairs": 18,
+    "task": "entry_amplitude",
+    "truth": 18
+  },
+  {
+    "count": 3,
+    "delta": 0,
+    "entry": 3,
+    "family": "D06",
+    "lists": 18,
+    "pairs": 18,
+    "task": "entry_index",
+    "truth": 18
+  },
+  {
+    "count": 3,
+    "delta": 0,
+    "entry": 3,
+    "family": "D06",
+    "lists": 5,
+    "pairs": 4,
+    "task": "index",
+    "truth": 3
+  },
+  {
+    "count": 3,
+    "delta": 1,
+    "entry": 3,
+    "family": "D06",
+    "lists": 5,
+    "pairs": 29,
+    "task": "last_amplitude",
+    "truth": 29
+  },
+  {
+    "count": 3,
+    "delta": 0,
+    "entry": 3,
+    "family": "D06",
+    "lists": 29,
+    "pairs": 29,
+    "task": "last_index",
+    "truth": 29
+  },
+  {
+    "count": 2,
+    "delta": 1,
+    "entry": 4,
+    "family": "D06",
+    "lists": 10,
+    "pairs": 18,
+    "task": "direct",
+    "truth": 18
+  },
+  {
+    "count": 2,
+    "delta": 1,
+    "entry": 4,
+    "family": "D06",
+    "lists": 11,
+    "pairs": 18,
+    "task": "entry_amplitude",
+    "truth": 18
+  },
+  {
+    "count": 2,
+    "delta": 0,
+    "entry": 4,
+    "family": "D06",
+    "lists": 18,
+    "pairs": 18,
+    "task": "entry_index",
+    "truth": 18
+  },
+  {
+    "count": 2,
+    "delta": -1,
+    "entry": 4,
+    "family": "D06",
+    "lists": 4,
+    "pairs": 5,
+    "task": "index",
+    "truth": 4
+  },
+  {
+    "count": 2,
+    "delta": 1,
+    "entry": 4,
+    "family": "D06",
+    "lists": 4,
+    "pairs": 29,
+    "task": "last_amplitude",
+    "truth": 29
+  },
+  {
+    "count": 2,
+    "delta": 0,
+    "entry": 4,
+    "family": "D06",
+    "lists": 29,
+    "pairs": 29,
+    "task": "last_index",
+    "truth": 29
+  },
+  {
+    "count": 3,
+    "delta": 0,
+    "entry": 4,
+    "family": "D06",
+    "lists": 18,
+    "pairs": 18,
+    "task": "direct",
+    "truth": 18
+  },
+  {
+    "count": 3,
+    "delta": 1,
+    "entry": 4,
+    "family": "D06",
+    "lists": 4,
+    "pairs": 18,
+    "task": "entry_amplitude",
+    "truth": 18
+  },
+  {
+    "count": 3,
+    "delta": 0,
+    "entry": 4,
+    "family": "D06",
+    "lists": 18,
+    "pairs": 18,
+    "task": "entry_index",
+    "truth": 18
+  },
+  {
+    "count": 3,
+    "delta": -1,
+    "entry": 4,
+    "family": "D06",
+    "lists": 4,
+    "pairs": 5,
+    "task": "index",
+    "truth": 4
+  },
+  {
+    "count": 3,
+    "delta": 1,
+    "entry": 4,
+    "family": "D06",
+    "lists": 4,
+    "pairs": 29,
+    "task": "last_amplitude",
+    "truth": 29
+  },
+  {
+    "count": 3,
+    "delta": 0,
+    "entry": 4,
+    "family": "D06",
+    "lists": 29,
+    "pairs": 29,
+    "task": "last_index",
+    "truth": 29
+  },
+  {
+    "count": 2,
+    "delta": 0,
+    "entry": 3,
+    "family": "D07",
+    "lists": 19,
+    "pairs": 19,
+    "task": "direct",
+    "truth": 19
+  },
+  {
+    "count": 2,
+    "delta": 0,
+    "entry": 3,
+    "family": "D07",
+    "lists": 19,
+    "pairs": 19,
+    "task": "entry_amplitude",
+    "truth": 19
+  },
+  {
+    "count": 2,
+    "delta": 0,
+    "entry": 3,
+    "family": "D07",
+    "lists": 19,
+    "pairs": 19,
+    "task": "entry_index",
+    "truth": 19
+  },
+  {
+    "count": 2,
+    "delta": 0,
+    "entry": 3,
+    "family": "D07",
+    "lists": 4,
+    "pairs": 4,
+    "task": "index",
+    "truth": 3
+  },
+  {
+    "count": 2,
+    "delta": 1,
+    "entry": 3,
+    "family": "D07",
+    "lists": 47,
+    "pairs": 43,
+    "task": "last_amplitude",
+    "truth": 43
+  },
+  {
+    "count": 2,
+    "delta": 0,
+    "entry": 3,
+    "family": "D07",
+    "lists": 43,
+    "pairs": 43,
+    "task": "last_index",
+    "truth": 43
+  },
+  {
+    "count": 3,
+    "delta": 0,
+    "entry": 3,
+    "family": "D07",
+    "lists": 19,
+    "pairs": 19,
+    "task": "direct",
+    "truth": 19
+  },
+  {
+    "count": 3,
+    "delta": 0,
+    "entry": 3,
+    "family": "D07",
+    "lists": 19,
+    "pairs": 19,
+    "task": "entry_amplitude",
+    "truth": 19
+  },
+  {
+    "count": 3,
+    "delta": 0,
+    "entry": 3,
+    "family": "D07",
+    "lists": 19,
+    "pairs": 19,
+    "task": "entry_index",
+    "truth": 19
+  },
+  {
+    "count": 3,
+    "delta": 0,
+    "entry": 3,
+    "family": "D07",
+    "lists": 4,
+    "pairs": 4,
+    "task": "index",
+    "truth": 3
+  },
+  {
+    "count": 3,
+    "delta": 1,
+    "entry": 3,
+    "family": "D07",
+    "lists": 5,
+    "pairs": 43,
+    "task": "last_amplitude",
+    "truth": 43
+  },
+  {
+    "count": 3,
+    "delta": 0,
+    "entry": 3,
+    "family": "D07",
+    "lists": 43,
+    "pairs": 43,
+    "task": "last_index",
+    "truth": 43
+  },
+  {
+    "count": 2,
+    "delta": 0,
+    "entry": 4,
+    "family": "D07",
+    "lists": 19,
+    "pairs": 19,
+    "task": "direct",
+    "truth": 19
+  },
+  {
+    "count": 2,
+    "delta": 0,
+    "entry": 4,
+    "family": "D07",
+    "lists": 19,
+    "pairs": 19,
+    "task": "entry_amplitude",
+    "truth": 19
+  },
+  {
+    "count": 2,
+    "delta": 0,
+    "entry": 4,
+    "family": "D07",
+    "lists": 19,
+    "pairs": 19,
+    "task": "entry_index",
+    "truth": 19
+  },
+  {
+    "count": 2,
+    "delta": 0,
+    "entry": 4,
+    "family": "D07",
+    "lists": 4,
+    "pairs": 4,
+    "task": "index",
+    "truth": 4
+  },
+  {
+    "count": 2,
+    "delta": 1,
+    "entry": 4,
+    "family": "D07",
+    "lists": 5,
+    "pairs": 43,
+    "task": "last_amplitude",
+    "truth": 43
+  },
+  {
+    "count": 2,
+    "delta": 0,
+    "entry": 4,
+    "family": "D07",
+    "lists": 43,
+    "pairs": 43,
+    "task": "last_index",
+    "truth": 43
+  },
+  {
+    "count": 3,
+    "delta": 0,
+    "entry": 4,
+    "family": "D07",
+    "lists": 19,
+    "pairs": 19,
+    "task": "direct",
+    "truth": 19
+  },
+  {
+    "count": 3,
+    "delta": 1,
+    "entry": 4,
+    "family": "D07",
+    "lists": 4,
+    "pairs": 19,
+    "task": "entry_amplitude",
+    "truth": 19
+  },
+  {
+    "count": 3,
+    "delta": 0,
+    "entry": 4,
+    "family": "D07",
+    "lists": 19,
+    "pairs": 19,
+    "task": "entry_index",
+    "truth": 19
+  },
+  {
+    "count": 3,
+    "delta": -1,
+    "entry": 4,
+    "family": "D07",
+    "lists": 4,
+    "pairs": 5,
+    "task": "index",
+    "truth": 4
+  },
+  {
+    "count": 3,
+    "delta": 1,
+    "entry": 4,
+    "family": "D07",
+    "lists": 7,
+    "pairs": 43,
+    "task": "last_amplitude",
+    "truth": 43
+  },
+  {
+    "count": 3,
+    "delta": 1,
+    "entry": 4,
+    "family": "D07",
+    "lists": 27,
+    "pairs": 43,
+    "task": "last_index",
+    "truth": 43
+  },
+  {
+    "count": 2,
+    "delta": 1,
+    "entry": 3,
+    "family": "D08",
+    "lists": 10,
+    "pairs": 20,
+    "task": "direct",
+    "truth": 20
+  },
+  {
+    "count": 2,
+    "delta": 1,
+    "entry": 3,
+    "family": "D08",
+    "lists": 11,
+    "pairs": 20,
+    "task": "entry_amplitude",
+    "truth": 20
+  },
+  {
+    "count": 2,
+    "delta": 0,
+    "entry": 3,
+    "family": "D08",
+    "lists": 20,
+    "pairs": 20,
+    "task": "entry_index",
+    "truth": 20
+  },
+  {
+    "count": 2,
+    "delta": 0,
+    "entry": 3,
+    "family": "D08",
+    "lists": 4,
+    "pairs": 4,
+    "task": "index",
+    "truth": 3
+  },
+  {
+    "count": 2,
+    "delta": 0,
+    "entry": 3,
+    "family": "D08",
+    "lists": 57,
+    "pairs": 57,
+    "task": "last_amplitude",
+    "truth": 57
+  },
+  {
+    "count": 2,
+    "delta": 0,
+    "entry": 3,
+    "family": "D08",
+    "lists": 57,
+    "pairs": 57,
+    "task": "last_index",
+    "truth": 57
+  },
+  {
+    "count": 3,
+    "delta": 1,
+    "entry": 3,
+    "family": "D08",
+    "lists": 10,
+    "pairs": 20,
+    "task": "direct",
+    "truth": 20
+  },
+  {
+    "count": 3,
+    "delta": 1,
+    "entry": 3,
+    "family": "D08",
+    "lists": 11,
+    "pairs": 20,
+    "task": "entry_amplitude",
+    "truth": 20
+  },
+  {
+    "count": 3,
+    "delta": 0,
+    "entry": 3,
+    "family": "D08",
+    "lists": 20,
+    "pairs": 20,
+    "task": "entry_index",
+    "truth": 20
+  },
+  {
+    "count": 3,
+    "delta": 0,
+    "entry": 3,
+    "family": "D08",
+    "lists": 4,
+    "pairs": 4,
+    "task": "index",
+    "truth": 3
+  },
+  {
+    "count": 3,
+    "delta": 0,
+    "entry": 3,
+    "family": "D08",
+    "lists": 57,
+    "pairs": 57,
+    "task": "last_amplitude",
+    "truth": 57
+  },
+  {
+    "count": 3,
+    "delta": 0,
+    "entry": 3,
+    "family": "D08",
+    "lists": 57,
+    "pairs": 57,
+    "task": "last_index",
+    "truth": 57
+  },
+  {
+    "count": 2,
+    "delta": 1,
+    "entry": 4,
+    "family": "D08",
+    "lists": 10,
+    "pairs": 20,
+    "task": "direct",
+    "truth": 20
+  },
+  {
+    "count": 2,
+    "delta": 1,
+    "entry": 4,
+    "family": "D08",
+    "lists": 11,
+    "pairs": 20,
+    "task": "entry_amplitude",
+    "truth": 20
+  },
+  {
+    "count": 2,
+    "delta": 0,
+    "entry": 4,
+    "family": "D08",
+    "lists": 20,
+    "pairs": 20,
+    "task": "entry_index",
+    "truth": 20
+  },
+  {
+    "count": 2,
+    "delta": 0,
+    "entry": 4,
+    "family": "D08",
+    "lists": 4,
+    "pairs": 4,
+    "task": "index",
+    "truth": 4
+  },
+  {
+    "count": 2,
+    "delta": 0,
+    "entry": 4,
+    "family": "D08",
+    "lists": 57,
+    "pairs": 57,
+    "task": "last_amplitude",
+    "truth": 57
+  },
+  {
+    "count": 2,
+    "delta": 0,
+    "entry": 4,
+    "family": "D08",
+    "lists": 57,
+    "pairs": 57,
+    "task": "last_index",
+    "truth": 57
+  },
+  {
+    "count": 3,
+    "delta": 1,
+    "entry": 4,
+    "family": "D08",
+    "lists": 10,
+    "pairs": 20,
+    "task": "direct",
+    "truth": 20
+  },
+  {
+    "count": 3,
+    "delta": 1,
+    "entry": 4,
+    "family": "D08",
+    "lists": 4,
+    "pairs": 20,
+    "task": "entry_amplitude",
+    "truth": 20
+  },
+  {
+    "count": 3,
+    "delta": 0,
+    "entry": 4,
+    "family": "D08",
+    "lists": 20,
+    "pairs": 20,
+    "task": "entry_index",
+    "truth": 20
+  },
+  {
+    "count": 3,
+    "delta": 0,
+    "entry": 4,
+    "family": "D08",
+    "lists": 4,
+    "pairs": 4,
+    "task": "index",
+    "truth": 4
+  },
+  {
+    "count": 3,
+    "delta": 0,
+    "entry": 4,
+    "family": "D08",
+    "lists": 57,
+    "pairs": 57,
+    "task": "last_amplitude",
+    "truth": 57
+  },
+  {
+    "count": 3,
+    "delta": 0,
+    "entry": 4,
+    "family": "D08",
+    "lists": 57,
+    "pairs": 57,
+    "task": "last_index",
+    "truth": 57
+  }
+]

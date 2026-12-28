@@ -1,0 +1,4635 @@
+{
+  "ticks_per_second": 600,
+  "delta": 200,
+  "widths": [
+    1100,
+    200,
+    100,
+    400,
+    1200,
+    1400,
+    1300,
+    100,
+    0,
+    0,
+    0,
+    300
+  ],
+  "thresholds": [
+    1950,
+    3350,
+    5250,
+    6550,
+    7250
+  ],
+  "costs": {
+    "ABCDE": {
+      "0": {
+        "BCDEFG": 1,
+        "EFGH": 1,
+        "EFGHIJK": 1,
+        "CDEFGHI": 1,
+        "DEFGHIJ": 1
+      },
+      "1": {
+        "BCDEFG": 1,
+        "EFGH": 2,
+        "EFGHIJK": 2,
+        "CDEFGHI": 2,
+        "DEFGHIJ": 2
+      },
+      "2": {
+        "BCDEFG": 2,
+        "EFGH": 1,
+        "EFGHIJK": 2,
+        "CDEFGHI": 2,
+        "DEFGHIJ": 2
+      },
+      "3": {
+        "BCDEFG": 2,
+        "EFGH": 2,
+        "EFGHIJK": 1,
+        "CDEFGHI": 2,
+        "DEFGHIJ": 2
+      },
+      "4": {
+        "BCDEFG": 2,
+        "EFGH": 2,
+        "EFGHIJK": 2,
+        "CDEFGHI": 1,
+        "DEFGHIJ": 2
+      },
+      "5": {
+        "BCDEFG": 2,
+        "EFGH": 2,
+        "EFGHIJK": 2,
+        "CDEFGHI": 2,
+        "DEFGHIJ": 1
+      }
+    },
+    "BCDEFG": {
+      "0": {
+        "ABCDE": 1,
+        "EFGH": 1,
+        "EFGHIJK": 1,
+        "CDEFGHI": 1,
+        "DEFGHIJ": 1
+      },
+      "1": {
+        "ABCDE": 1,
+        "EFGH": 2,
+        "EFGHIJK": 2,
+        "CDEFGHI": 2,
+        "DEFGHIJ": 2
+      },
+      "2": {
+        "ABCDE": 1,
+        "EFGH": 1,
+        "EFGHIJK": 1,
+        "CDEFGHI": 1,
+        "DEFGHIJ": 1
+      },
+      "3": {
+        "ABCDE": 1,
+        "EFGH": 1,
+        "EFGHIJK": 1,
+        "CDEFGHI": 1,
+        "DEFGHIJ": 1
+      },
+      "4": {
+        "ABCDE": 2,
+        "EFGH": 2,
+        "EFGHIJK": 2,
+        "CDEFGHI": 2,
+        "DEFGHIJ": 2
+      },
+      "5": {
+        "ABCDE": 1,
+        "EFGH": 1,
+        "EFGHIJK": 1,
+        "CDEFGHI": 1,
+        "DEFGHIJ": 1
+      },
+      "6": {
+        "ABCDE": 1,
+        "EFGH": 1,
+        "EFGHIJK": 1,
+        "CDEFGHI": 1,
+        "DEFGHIJ": 1
+      },
+      "7": {
+        "ABCDE": 2,
+        "EFGH": 2,
+        "EFGHIJK": 2,
+        "CDEFGHI": 2,
+        "DEFGHIJ": 2
+      },
+      "8": {
+        "ABCDE": 2,
+        "EFGH": 2,
+        "EFGHIJK": 2,
+        "CDEFGHI": 2,
+        "DEFGHIJ": 2
+      }
+    },
+    "EFGH": {
+      "0": {
+        "ABCDE": 1,
+        "BCDEFG": 2,
+        "EFGHIJK": 2,
+        "CDEFGHI": 2,
+        "DEFGHIJ": 2
+      },
+      "1": {
+        "ABCDE": 2,
+        "BCDEFG": 2,
+        "EFGHIJK": 2,
+        "CDEFGHI": 2,
+        "DEFGHIJ": 2
+      },
+      "2": {
+        "ABCDE": 1,
+        "BCDEFG": 1,
+        "EFGHIJK": 1,
+        "CDEFGHI": 1,
+        "DEFGHIJ": 1
+      },
+      "3": {
+        "ABCDE": 2,
+        "BCDEFG": 2,
+        "EFGHIJK": 2,
+        "CDEFGHI": 2,
+        "DEFGHIJ": 2
+      },
+      "4": {
+        "ABCDE": 1,
+        "BCDEFG": 1,
+        "EFGHIJK": 1,
+        "CDEFGHI": 1,
+        "DEFGHIJ": 1
+      },
+      "5": {
+        "ABCDE": 2,
+        "BCDEFG": 2,
+        "EFGHIJK": 2,
+        "CDEFGHI": 2,
+        "DEFGHIJ": 2
+      },
+      "6": {
+        "ABCDE": 2,
+        "BCDEFG": 2,
+        "EFGHIJK": 3,
+        "CDEFGHI": 2,
+        "DEFGHIJ": 2
+      },
+      "7": {
+        "ABCDE": 1,
+        "BCDEFG": 2,
+        "EFGHIJK": 3,
+        "CDEFGHI": 2,
+        "DEFGHIJ": 2
+      }
+    },
+    "EFGHIJK": {
+      "0": {
+        "ABCDE": 1,
+        "BCDEFG": 2,
+        "EFGH": 2,
+        "CDEFGHI": 2,
+        "DEFGHIJ": 2
+      },
+      "1": {
+        "ABCDE": 1,
+        "BCDEFG": 2,
+        "EFGH": 2,
+        "CDEFGHI": 2,
+        "DEFGHIJ": 2
+      },
+      "2": {
+        "ABCDE": 2,
+        "BCDEFG": 2,
+        "EFGH": 2,
+        "CDEFGHI": 2,
+        "DEFGHIJ": 2
+      },
+      "3": {
+        "ABCDE": 1,
+        "BCDEFG": 1,
+        "EFGH": 1,
+        "CDEFGHI": 1,
+        "DEFGHIJ": 1
+      },
+      "4": {
+        "ABCDE": 2,
+        "BCDEFG": 2,
+        "EFGH": 2,
+        "CDEFGHI": 2,
+        "DEFGHIJ": 2
+      },
+      "5": {
+        "ABCDE": 1,
+        "BCDEFG": 1,
+        "EFGH": 1,
+        "CDEFGHI": 1,
+        "DEFGHIJ": 1
+      },
+      "6": {
+        "ABCDE": 2,
+        "BCDEFG": 2,
+        "EFGH": 2,
+        "CDEFGHI": 2,
+        "DEFGHIJ": 2
+      },
+      "7": {
+        "ABCDE": 2,
+        "BCDEFG": 2,
+        "EFGH": 3,
+        "CDEFGHI": 2,
+        "DEFGHIJ": 2
+      }
+    },
+    "CDEFGHI": {
+      "0": {
+        "ABCDE": 1,
+        "BCDEFG": 1,
+        "EFGH": 1,
+        "EFGHIJK": 1,
+        "DEFGHIJ": 1
+      },
+      "1": {
+        "ABCDE": 1,
+        "BCDEFG": 2,
+        "EFGH": 2,
+        "EFGHIJK": 2,
+        "DEFGHIJ": 2
+      },
+      "2": {
+        "ABCDE": 2,
+        "BCDEFG": 2,
+        "EFGH": 2,
+        "EFGHIJK": 2,
+        "DEFGHIJ": 2
+      },
+      "3": {
+        "ABCDE": 1,
+        "BCDEFG": 1,
+        "EFGH": 1,
+        "EFGHIJK": 1,
+        "DEFGHIJ": 1
+      },
+      "4": {
+        "ABCDE": 2,
+        "BCDEFG": 2,
+        "EFGH": 2,
+        "EFGHIJK": 2,
+        "DEFGHIJ": 2
+      },
+      "5": {
+        "ABCDE": 1,
+        "BCDEFG": 1,
+        "EFGH": 1,
+        "EFGHIJK": 1,
+        "DEFGHIJ": 1
+      },
+      "6": {
+        "ABCDE": 1,
+        "BCDEFG": 1,
+        "EFGH": 1,
+        "EFGHIJK": 1,
+        "DEFGHIJ": 1
+      },
+      "7": {
+        "ABCDE": 1,
+        "BCDEFG": 2,
+        "EFGH": 2,
+        "EFGHIJK": 2,
+        "DEFGHIJ": 2
+      },
+      "8": {
+        "ABCDE": 2,
+        "BCDEFG": 2,
+        "EFGH": 2,
+        "EFGHIJK": 2,
+        "DEFGHIJ": 2
+      }
+    },
+    "DEFGHIJ": {
+      "0": {
+        "ABCDE": 1,
+        "BCDEFG": 1,
+        "EFGH": 1,
+        "EFGHIJK": 1,
+        "CDEFGHI": 1
+      },
+      "1": {
+        "ABCDE": 1,
+        "BCDEFG": 2,
+        "EFGH": 2,
+        "EFGHIJK": 2,
+        "CDEFGHI": 2
+      },
+      "2": {
+        "ABCDE": 2,
+        "BCDEFG": 2,
+        "EFGH": 2,
+        "EFGHIJK": 2,
+        "CDEFGHI": 2
+      },
+      "3": {
+        "ABCDE": 1,
+        "BCDEFG": 1,
+        "EFGH": 1,
+        "EFGHIJK": 1,
+        "CDEFGHI": 1
+      },
+      "4": {
+        "ABCDE": 2,
+        "BCDEFG": 2,
+        "EFGH": 2,
+        "EFGHIJK": 2,
+        "CDEFGHI": 2
+      },
+      "5": {
+        "ABCDE": 1,
+        "BCDEFG": 1,
+        "EFGH": 1,
+        "EFGHIJK": 1,
+        "CDEFGHI": 1
+      },
+      "6": {
+        "ABCDE": 2,
+        "BCDEFG": 2,
+        "EFGH": 2,
+        "EFGHIJK": 2,
+        "CDEFGHI": 2
+      },
+      "7": {
+        "ABCDE": 1,
+        "BCDEFG": 2,
+        "EFGH": 2,
+        "EFGHIJK": 2,
+        "CDEFGHI": 2
+      },
+      "8": {
+        "ABCDE": 1,
+        "BCDEFG": 2,
+        "EFGH": 2,
+        "EFGHIJK": 2,
+        "CDEFGHI": 2
+      }
+    }
+  },
+  "scores": [
+    {
+      "catalog": "ABCDE+BCDEFG",
+      "fixed": 2,
+      "adaptive": 2,
+      "roots": {
+        "ABCDE": 2,
+        "BCDEFG": 2
+      }
+    },
+    {
+      "catalog": "ABCDE+EFGH",
+      "fixed": 2,
+      "adaptive": 2,
+      "roots": {
+        "ABCDE": 2,
+        "EFGH": 2
+      }
+    },
+    {
+      "catalog": "ABCDE+EFGHIJK",
+      "fixed": 2,
+      "adaptive": 2,
+      "roots": {
+        "ABCDE": 2,
+        "EFGHIJK": 2
+      }
+    },
+    {
+      "catalog": "ABCDE+CDEFGHI",
+      "fixed": 2,
+      "adaptive": 2,
+      "roots": {
+        "ABCDE": 2,
+        "CDEFGHI": 2
+      }
+    },
+    {
+      "catalog": "ABCDE+DEFGHIJ",
+      "fixed": 2,
+      "adaptive": 2,
+      "roots": {
+        "ABCDE": 2,
+        "DEFGHIJ": 2
+      }
+    },
+    {
+      "catalog": "BCDEFG+EFGH",
+      "fixed": 2,
+      "adaptive": 2,
+      "roots": {
+        "BCDEFG": 2,
+        "EFGH": 2
+      }
+    },
+    {
+      "catalog": "BCDEFG+EFGHIJK",
+      "fixed": 2,
+      "adaptive": 2,
+      "roots": {
+        "BCDEFG": 2,
+        "EFGHIJK": 2
+      }
+    },
+    {
+      "catalog": "BCDEFG+CDEFGHI",
+      "fixed": 2,
+      "adaptive": 2,
+      "roots": {
+        "BCDEFG": 2,
+        "CDEFGHI": 2
+      }
+    },
+    {
+      "catalog": "BCDEFG+DEFGHIJ",
+      "fixed": 2,
+      "adaptive": 2,
+      "roots": {
+        "BCDEFG": 2,
+        "DEFGHIJ": 2
+      }
+    },
+    {
+      "catalog": "EFGH+EFGHIJK",
+      "fixed": 3,
+      "adaptive": 3,
+      "roots": {
+        "EFGH": 3,
+        "EFGHIJK": 3
+      }
+    },
+    {
+      "catalog": "EFGH+CDEFGHI",
+      "fixed": 2,
+      "adaptive": 2,
+      "roots": {
+        "EFGH": 2,
+        "CDEFGHI": 2
+      }
+    },
+    {
+      "catalog": "EFGH+DEFGHIJ",
+      "fixed": 2,
+      "adaptive": 2,
+      "roots": {
+        "EFGH": 2,
+        "DEFGHIJ": 2
+      }
+    },
+    {
+      "catalog": "EFGHIJK+CDEFGHI",
+      "fixed": 2,
+      "adaptive": 2,
+      "roots": {
+        "EFGHIJK": 2,
+        "CDEFGHI": 2
+      }
+    },
+    {
+      "catalog": "EFGHIJK+DEFGHIJ",
+      "fixed": 2,
+      "adaptive": 2,
+      "roots": {
+        "EFGHIJK": 2,
+        "DEFGHIJ": 2
+      }
+    },
+    {
+      "catalog": "CDEFGHI+DEFGHIJ",
+      "fixed": 2,
+      "adaptive": 2,
+      "roots": {
+        "CDEFGHI": 2,
+        "DEFGHIJ": 2
+      }
+    },
+    {
+      "catalog": "ABCDE+BCDEFG+EFGH",
+      "fixed": 2,
+      "adaptive": 2,
+      "roots": {
+        "ABCDE": 2,
+        "BCDEFG": 2,
+        "EFGH": 2
+      }
+    },
+    {
+      "catalog": "ABCDE+BCDEFG+EFGHIJK",
+      "fixed": 2,
+      "adaptive": 2,
+      "roots": {
+        "ABCDE": 2,
+        "BCDEFG": 2,
+        "EFGHIJK": 2
+      }
+    },
+    {
+      "catalog": "ABCDE+BCDEFG+CDEFGHI",
+      "fixed": 2,
+      "adaptive": 2,
+      "roots": {
+        "ABCDE": 2,
+        "BCDEFG": 2,
+        "CDEFGHI": 2
+      }
+    },
+    {
+      "catalog": "ABCDE+BCDEFG+DEFGHIJ",
+      "fixed": 2,
+      "adaptive": 2,
+      "roots": {
+        "ABCDE": 2,
+        "BCDEFG": 2,
+        "DEFGHIJ": 2
+      }
+    },
+    {
+      "catalog": "ABCDE+EFGH+EFGHIJK",
+      "fixed": 2,
+      "adaptive": 2,
+      "roots": {
+        "ABCDE": 2,
+        "EFGH": 2,
+        "EFGHIJK": 2
+      }
+    },
+    {
+      "catalog": "ABCDE+EFGH+CDEFGHI",
+      "fixed": 2,
+      "adaptive": 2,
+      "roots": {
+        "ABCDE": 2,
+        "EFGH": 2,
+        "CDEFGHI": 2
+      }
+    },
+    {
+      "catalog": "ABCDE+EFGH+DEFGHIJ",
+      "fixed": 2,
+      "adaptive": 2,
+      "roots": {
+        "ABCDE": 2,
+        "EFGH": 2,
+        "DEFGHIJ": 2
+      }
+    },
+    {
+      "catalog": "ABCDE+EFGHIJK+CDEFGHI",
+      "fixed": 2,
+      "adaptive": 2,
+      "roots": {
+        "ABCDE": 2,
+        "EFGHIJK": 2,
+        "CDEFGHI": 2
+      }
+    },
+    {
+      "catalog": "ABCDE+EFGHIJK+DEFGHIJ",
+      "fixed": 2,
+      "adaptive": 2,
+      "roots": {
+        "ABCDE": 2,
+        "EFGHIJK": 2,
+        "DEFGHIJ": 2
+      }
+    },
+    {
+      "catalog": "ABCDE+CDEFGHI+DEFGHIJ",
+      "fixed": 2,
+      "adaptive": 2,
+      "roots": {
+        "ABCDE": 2,
+        "CDEFGHI": 2,
+        "DEFGHIJ": 2
+      }
+    },
+    {
+      "catalog": "BCDEFG+EFGH+EFGHIJK",
+      "fixed": 2,
+      "adaptive": 2,
+      "roots": {
+        "BCDEFG": 2,
+        "EFGH": 2,
+        "EFGHIJK": 2
+      }
+    },
+    {
+      "catalog": "BCDEFG+EFGH+CDEFGHI",
+      "fixed": 2,
+      "adaptive": 2,
+      "roots": {
+        "BCDEFG": 2,
+        "EFGH": 2,
+        "CDEFGHI": 2
+      }
+    },
+    {
+      "catalog": "BCDEFG+EFGH+DEFGHIJ",
+      "fixed": 2,
+      "adaptive": 2,
+      "roots": {
+        "BCDEFG": 2,
+        "EFGH": 2,
+        "DEFGHIJ": 2
+      }
+    },
+    {
+      "catalog": "BCDEFG+EFGHIJK+CDEFGHI",
+      "fixed": 2,
+      "adaptive": 2,
+      "roots": {
+        "BCDEFG": 2,
+        "EFGHIJK": 2,
+        "CDEFGHI": 2
+      }
+    },
+    {
+      "catalog": "BCDEFG+EFGHIJK+DEFGHIJ",
+      "fixed": 2,
+      "adaptive": 2,
+      "roots": {
+        "BCDEFG": 2,
+        "EFGHIJK": 2,
+        "DEFGHIJ": 2
+      }
+    },
+    {
+      "catalog": "BCDEFG+CDEFGHI+DEFGHIJ",
+      "fixed": 2,
+      "adaptive": 2,
+      "roots": {
+        "BCDEFG": 2,
+        "CDEFGHI": 2,
+        "DEFGHIJ": 2
+      }
+    },
+    {
+      "catalog": "EFGH+EFGHIJK+CDEFGHI",
+      "fixed": 2,
+      "adaptive": 2,
+      "roots": {
+        "EFGH": 2,
+        "EFGHIJK": 2,
+        "CDEFGHI": 2
+      }
+    },
+    {
+      "catalog": "EFGH+EFGHIJK+DEFGHIJ",
+      "fixed": 2,
+      "adaptive": 2,
+      "roots": {
+        "EFGH": 2,
+        "EFGHIJK": 2,
+        "DEFGHIJ": 2
+      }
+    },
+    {
+      "catalog": "EFGH+CDEFGHI+DEFGHIJ",
+      "fixed": 2,
+      "adaptive": 2,
+      "roots": {
+        "EFGH": 2,
+        "CDEFGHI": 2,
+        "DEFGHIJ": 2
+      }
+    },
+    {
+      "catalog": "EFGHIJK+CDEFGHI+DEFGHIJ",
+      "fixed": 2,
+      "adaptive": 2,
+      "roots": {
+        "EFGHIJK": 2,
+        "CDEFGHI": 2,
+        "DEFGHIJ": 2
+      }
+    },
+    {
+      "catalog": "ABCDE+BCDEFG+EFGH+EFGHIJK",
+      "fixed": 2,
+      "adaptive": 2,
+      "roots": {
+        "ABCDE": 2,
+        "BCDEFG": 2,
+        "EFGH": 2,
+        "EFGHIJK": 2
+      }
+    },
+    {
+      "catalog": "ABCDE+BCDEFG+EFGH+CDEFGHI",
+      "fixed": 2,
+      "adaptive": 2,
+      "roots": {
+        "ABCDE": 2,
+        "BCDEFG": 2,
+        "EFGH": 2,
+        "CDEFGHI": 2
+      }
+    },
+    {
+      "catalog": "ABCDE+BCDEFG+EFGH+DEFGHIJ",
+      "fixed": 2,
+      "adaptive": 2,
+      "roots": {
+        "ABCDE": 2,
+        "BCDEFG": 2,
+        "EFGH": 2,
+        "DEFGHIJ": 2
+      }
+    },
+    {
+      "catalog": "ABCDE+BCDEFG+EFGHIJK+CDEFGHI",
+      "fixed": 2,
+      "adaptive": 2,
+      "roots": {
+        "ABCDE": 2,
+        "BCDEFG": 2,
+        "EFGHIJK": 2,
+        "CDEFGHI": 2
+      }
+    },
+    {
+      "catalog": "ABCDE+BCDEFG+EFGHIJK+DEFGHIJ",
+      "fixed": 2,
+      "adaptive": 2,
+      "roots": {
+        "ABCDE": 2,
+        "BCDEFG": 2,
+        "EFGHIJK": 2,
+        "DEFGHIJ": 2
+      }
+    },
+    {
+      "catalog": "ABCDE+BCDEFG+CDEFGHI+DEFGHIJ",
+      "fixed": 2,
+      "adaptive": 2,
+      "roots": {
+        "ABCDE": 2,
+        "BCDEFG": 2,
+        "CDEFGHI": 2,
+        "DEFGHIJ": 2
+      }
+    },
+    {
+      "catalog": "ABCDE+EFGH+EFGHIJK+CDEFGHI",
+      "fixed": 2,
+      "adaptive": 2,
+      "roots": {
+        "ABCDE": 2,
+        "EFGH": 2,
+        "EFGHIJK": 2,
+        "CDEFGHI": 2
+      }
+    },
+    {
+      "catalog": "ABCDE+EFGH+EFGHIJK+DEFGHIJ",
+      "fixed": 2,
+      "adaptive": 2,
+      "roots": {
+        "ABCDE": 2,
+        "EFGH": 2,
+        "EFGHIJK": 2,
+        "DEFGHIJ": 2
+      }
+    },
+    {
+      "catalog": "ABCDE+EFGH+CDEFGHI+DEFGHIJ",
+      "fixed": 2,
+      "adaptive": 2,
+      "roots": {
+        "ABCDE": 2,
+        "EFGH": 2,
+        "CDEFGHI": 2,
+        "DEFGHIJ": 2
+      }
+    },
+    {
+      "catalog": "ABCDE+EFGHIJK+CDEFGHI+DEFGHIJ",
+      "fixed": 2,
+      "adaptive": 2,
+      "roots": {
+        "ABCDE": 2,
+        "EFGHIJK": 2,
+        "CDEFGHI": 2,
+        "DEFGHIJ": 2
+      }
+    },
+    {
+      "catalog": "BCDEFG+EFGH+EFGHIJK+CDEFGHI",
+      "fixed": 2,
+      "adaptive": 2,
+      "roots": {
+        "BCDEFG": 2,
+        "EFGH": 2,
+        "EFGHIJK": 2,
+        "CDEFGHI": 2
+      }
+    },
+    {
+      "catalog": "BCDEFG+EFGH+EFGHIJK+DEFGHIJ",
+      "fixed": 2,
+      "adaptive": 2,
+      "roots": {
+        "BCDEFG": 2,
+        "EFGH": 2,
+        "EFGHIJK": 2,
+        "DEFGHIJ": 2
+      }
+    },
+    {
+      "catalog": "BCDEFG+EFGH+CDEFGHI+DEFGHIJ",
+      "fixed": 2,
+      "adaptive": 2,
+      "roots": {
+        "BCDEFG": 2,
+        "EFGH": 2,
+        "CDEFGHI": 2,
+        "DEFGHIJ": 2
+      }
+    },
+    {
+      "catalog": "BCDEFG+EFGHIJK+CDEFGHI+DEFGHIJ",
+      "fixed": 2,
+      "adaptive": 2,
+      "roots": {
+        "BCDEFG": 2,
+        "EFGHIJK": 2,
+        "CDEFGHI": 2,
+        "DEFGHIJ": 2
+      }
+    },
+    {
+      "catalog": "EFGH+EFGHIJK+CDEFGHI+DEFGHIJ",
+      "fixed": 2,
+      "adaptive": 2,
+      "roots": {
+        "EFGH": 2,
+        "EFGHIJK": 2,
+        "CDEFGHI": 2,
+        "DEFGHIJ": 2
+      }
+    },
+    {
+      "catalog": "ABCDE+BCDEFG+EFGH+EFGHIJK+CDEFGHI",
+      "fixed": 2,
+      "adaptive": 2,
+      "roots": {
+        "ABCDE": 2,
+        "BCDEFG": 2,
+        "EFGH": 2,
+        "EFGHIJK": 2,
+        "CDEFGHI": 2
+      }
+    },
+    {
+      "catalog": "ABCDE+BCDEFG+EFGH+EFGHIJK+DEFGHIJ",
+      "fixed": 2,
+      "adaptive": 2,
+      "roots": {
+        "ABCDE": 2,
+        "BCDEFG": 2,
+        "EFGH": 2,
+        "EFGHIJK": 2,
+        "DEFGHIJ": 2
+      }
+    },
+    {
+      "catalog": "ABCDE+BCDEFG+EFGH+CDEFGHI+DEFGHIJ",
+      "fixed": 2,
+      "adaptive": 2,
+      "roots": {
+        "ABCDE": 2,
+        "BCDEFG": 2,
+        "EFGH": 2,
+        "CDEFGHI": 2,
+        "DEFGHIJ": 2
+      }
+    },
+    {
+      "catalog": "ABCDE+BCDEFG+EFGHIJK+CDEFGHI+DEFGHIJ",
+      "fixed": 2,
+      "adaptive": 2,
+      "roots": {
+        "ABCDE": 2,
+        "BCDEFG": 2,
+        "EFGHIJK": 2,
+        "CDEFGHI": 2,
+        "DEFGHIJ": 2
+      }
+    },
+    {
+      "catalog": "ABCDE+EFGH+EFGHIJK+CDEFGHI+DEFGHIJ",
+      "fixed": 2,
+      "adaptive": 2,
+      "roots": {
+        "ABCDE": 2,
+        "EFGH": 2,
+        "EFGHIJK": 2,
+        "CDEFGHI": 2,
+        "DEFGHIJ": 2
+      }
+    },
+    {
+      "catalog": "BCDEFG+EFGH+EFGHIJK+CDEFGHI+DEFGHIJ",
+      "fixed": 2,
+      "adaptive": 2,
+      "roots": {
+        "BCDEFG": 2,
+        "EFGH": 2,
+        "EFGHIJK": 2,
+        "CDEFGHI": 2,
+        "DEFGHIJ": 2
+      }
+    },
+    {
+      "catalog": "ABCDE+BCDEFG+EFGH+EFGHIJK+CDEFGHI+DEFGHIJ",
+      "fixed": 2,
+      "adaptive": 1,
+      "roots": {
+        "ABCDE": 1,
+        "BCDEFG": 2,
+        "EFGH": 2,
+        "EFGHIJK": 2,
+        "CDEFGHI": 2,
+        "DEFGHIJ": 2
+      }
+    }
+  ],
+  "branches": [
+    [
+      "ABCDE",
+      "BCDEFG",
+      0,
+      0,
+      1200,
+      2100
+    ],
+    [
+      "ABCDE",
+      "BCDEFG",
+      0,
+      1,
+      1400,
+      2700
+    ],
+    [
+      "ABCDE",
+      "BCDEFG",
+      0,
+      2,
+      2000,
+      3300
+    ],
+    [
+      "ABCDE",
+      "BCDEFG",
+      0,
+      3,
+      2600,
+      3900
+    ],
+    [
+      "ABCDE",
+      "BCDEFG",
+      0,
+      4,
+      3200,
+      4500
+    ],
+    [
+      "ABCDE",
+      "BCDEFG",
+      0,
+      5,
+      3800,
+      4600
+    ],
+    [
+      "ABCDE",
+      "BCDEFG",
+      1,
+      0,
+      1500,
+      2700
+    ],
+    [
+      "ABCDE",
+      "BCDEFG",
+      1,
+      1,
+      1500,
+      3300
+    ],
+    [
+      "ABCDE",
+      "BCDEFG",
+      1,
+      2,
+      2000,
+      3900
+    ],
+    [
+      "ABCDE",
+      "BCDEFG",
+      1,
+      3,
+      2600,
+      4500
+    ],
+    [
+      "ABCDE",
+      "BCDEFG",
+      1,
+      4,
+      3200,
+      5100
+    ],
+    [
+      "ABCDE",
+      "BCDEFG",
+      1,
+      5,
+      3800,
+      5200
+    ],
+    [
+      "ABCDE",
+      "BCDEFG",
+      1,
+      6,
+      4400,
+      5200
+    ],
+    [
+      "ABCDE",
+      "BCDEFG",
+      2,
+      0,
+      2100,
+      2900
+    ],
+    [
+      "ABCDE",
+      "BCDEFG",
+      2,
+      1,
+      2100,
+      3500
+    ],
+    [
+      "ABCDE",
+      "BCDEFG",
+      2,
+      2,
+      2100,
+      4100
+    ],
+    [
+      "ABCDE",
+      "BCDEFG",
+      2,
+      3,
+      2600,
+      4700
+    ],
+    [
+      "ABCDE",
+      "BCDEFG",
+      2,
+      4,
+      3200,
+      5300
+    ],
+    [
+      "ABCDE",
+      "BCDEFG",
+      2,
+      5,
+      3800,
+      5800
+    ],
+    [
+      "ABCDE",
+      "BCDEFG",
+      2,
+      6,
+      4400,
+      5800
+    ],
+    [
+      "ABCDE",
+      "BCDEFG",
+      2,
+      7,
+      5000,
+      5800
+    ],
+    [
+      "ABCDE",
+      "BCDEFG",
+      3,
+      1,
+      2700,
+      3500
+    ],
+    [
+      "ABCDE",
+      "BCDEFG",
+      3,
+      2,
+      2700,
+      4100
+    ],
+    [
+      "ABCDE",
+      "BCDEFG",
+      3,
+      3,
+      2700,
+      4700
+    ],
+    [
+      "ABCDE",
+      "BCDEFG",
+      3,
+      4,
+      3200,
+      5300
+    ],
+    [
+      "ABCDE",
+      "BCDEFG",
+      3,
+      5,
+      3800,
+      5900
+    ],
+    [
+      "ABCDE",
+      "BCDEFG",
+      3,
+      6,
+      4400,
+      6400
+    ],
+    [
+      "ABCDE",
+      "BCDEFG",
+      3,
+      7,
+      5000,
+      6400
+    ],
+    [
+      "ABCDE",
+      "BCDEFG",
+      3,
+      8,
+      5600,
+      6400
+    ],
+    [
+      "ABCDE",
+      "BCDEFG",
+      4,
+      2,
+      3300,
+      4100
+    ],
+    [
+      "ABCDE",
+      "BCDEFG",
+      4,
+      3,
+      3300,
+      4700
+    ],
+    [
+      "ABCDE",
+      "BCDEFG",
+      4,
+      4,
+      3400,
+      5300
+    ],
+    [
+      "ABCDE",
+      "BCDEFG",
+      4,
+      5,
+      4000,
+      5900
+    ],
+    [
+      "ABCDE",
+      "BCDEFG",
+      4,
+      6,
+      4600,
+      6500
+    ],
+    [
+      "ABCDE",
+      "BCDEFG",
+      4,
+      7,
+      5200,
+      7000
+    ],
+    [
+      "ABCDE",
+      "BCDEFG",
+      4,
+      8,
+      5800,
+      7000
+    ],
+    [
+      "ABCDE",
+      "BCDEFG",
+      5,
+      3,
+      3900,
+      4700
+    ],
+    [
+      "ABCDE",
+      "BCDEFG",
+      5,
+      4,
+      4000,
+      5300
+    ],
+    [
+      "ABCDE",
+      "BCDEFG",
+      5,
+      5,
+      4600,
+      5900
+    ],
+    [
+      "ABCDE",
+      "BCDEFG",
+      5,
+      6,
+      5200,
+      6500
+    ],
+    [
+      "ABCDE",
+      "BCDEFG",
+      5,
+      7,
+      5800,
+      7100
+    ],
+    [
+      "ABCDE",
+      "BCDEFG",
+      5,
+      8,
+      6400,
+      7300
+    ],
+    [
+      "ABCDE",
+      "EFGH",
+      0,
+      0,
+      1200,
+      2200
+    ],
+    [
+      "ABCDE",
+      "EFGH",
+      0,
+      1,
+      1600,
+      2800
+    ],
+    [
+      "ABCDE",
+      "EFGH",
+      0,
+      2,
+      2200,
+      3400
+    ],
+    [
+      "ABCDE",
+      "EFGH",
+      0,
+      3,
+      2800,
+      4000
+    ],
+    [
+      "ABCDE",
+      "EFGH",
+      0,
+      4,
+      3400,
+      4600
+    ],
+    [
+      "ABCDE",
+      "EFGH",
+      0,
+      5,
+      4000,
+      4600
+    ],
+    [
+      "ABCDE",
+      "EFGH",
+      1,
+      0,
+      1500,
+      2800
+    ],
+    [
+      "ABCDE",
+      "EFGH",
+      1,
+      1,
+      1600,
+      3400
+    ],
+    [
+      "ABCDE",
+      "EFGH",
+      1,
+      2,
+      2200,
+      4000
+    ],
+    [
+      "ABCDE",
+      "EFGH",
+      1,
+      3,
+      2800,
+      4600
+    ],
+    [
+      "ABCDE",
+      "EFGH",
+      1,
+      4,
+      3400,
+      5200
+    ],
+    [
+      "ABCDE",
+      "EFGH",
+      1,
+      5,
+      4000,
+      5200
+    ],
+    [
+      "ABCDE",
+      "EFGH",
+      1,
+      6,
+      4600,
+      5200
+    ],
+    [
+      "ABCDE",
+      "EFGH",
+      2,
+      0,
+      2100,
+      3400
+    ],
+    [
+      "ABCDE",
+      "EFGH",
+      2,
+      1,
+      2100,
+      4000
+    ],
+    [
+      "ABCDE",
+      "EFGH",
+      2,
+      2,
+      2200,
+      4600
+    ],
+    [
+      "ABCDE",
+      "EFGH",
+      2,
+      3,
+      2800,
+      5200
+    ],
+    [
+      "ABCDE",
+      "EFGH",
+      2,
+      4,
+      3400,
+      5800
+    ],
+    [
+      "ABCDE",
+      "EFGH",
+      2,
+      5,
+      4000,
+      5800
+    ],
+    [
+      "ABCDE",
+      "EFGH",
+      2,
+      6,
+      4600,
+      5800
+    ],
+    [
+      "ABCDE",
+      "EFGH",
+      2,
+      7,
+      5200,
+      5800
+    ],
+    [
+      "ABCDE",
+      "EFGH",
+      3,
+      0,
+      2700,
+      3700
+    ],
+    [
+      "ABCDE",
+      "EFGH",
+      3,
+      1,
+      2700,
+      4300
+    ],
+    [
+      "ABCDE",
+      "EFGH",
+      3,
+      2,
+      2700,
+      4900
+    ],
+    [
+      "ABCDE",
+      "EFGH",
+      3,
+      3,
+      3100,
+      5500
+    ],
+    [
+      "ABCDE",
+      "EFGH",
+      3,
+      4,
+      3700,
+      6100
+    ],
+    [
+      "ABCDE",
+      "EFGH",
+      3,
+      5,
+      4300,
+      6400
+    ],
+    [
+      "ABCDE",
+      "EFGH",
+      3,
+      6,
+      4900,
+      6400
+    ],
+    [
+      "ABCDE",
+      "EFGH",
+      3,
+      7,
+      5500,
+      6400
+    ],
+    [
+      "ABCDE",
+      "EFGH",
+      4,
+      0,
+      3300,
+      3700
+    ],
+    [
+      "ABCDE",
+      "EFGH",
+      4,
+      1,
+      3300,
+      4300
+    ],
+    [
+      "ABCDE",
+      "EFGH",
+      4,
+      2,
+      3300,
+      4900
+    ],
+    [
+      "ABCDE",
+      "EFGH",
+      4,
+      3,
+      3700,
+      5500
+    ],
+    [
+      "ABCDE",
+      "EFGH",
+      4,
+      4,
+      4300,
+      6100
+    ],
+    [
+      "ABCDE",
+      "EFGH",
+      4,
+      5,
+      4900,
+      6700
+    ],
+    [
+      "ABCDE",
+      "EFGH",
+      4,
+      6,
+      5500,
+      7000
+    ],
+    [
+      "ABCDE",
+      "EFGH",
+      4,
+      7,
+      6100,
+      7000
+    ],
+    [
+      "ABCDE",
+      "EFGH",
+      5,
+      1,
+      3900,
+      4300
+    ],
+    [
+      "ABCDE",
+      "EFGH",
+      5,
+      2,
+      3900,
+      4900
+    ],
+    [
+      "ABCDE",
+      "EFGH",
+      5,
+      3,
+      4300,
+      5500
+    ],
+    [
+      "ABCDE",
+      "EFGH",
+      5,
+      4,
+      4900,
+      6100
+    ],
+    [
+      "ABCDE",
+      "EFGH",
+      5,
+      5,
+      5500,
+      6700
+    ],
+    [
+      "ABCDE",
+      "EFGH",
+      5,
+      6,
+      6100,
+      7300
+    ],
+    [
+      "ABCDE",
+      "EFGH",
+      5,
+      7,
+      6700,
+      7300
+    ],
+    [
+      "ABCDE",
+      "EFGHIJK",
+      0,
+      0,
+      1200,
+      1900
+    ],
+    [
+      "ABCDE",
+      "EFGHIJK",
+      0,
+      1,
+      1300,
+      2500
+    ],
+    [
+      "ABCDE",
+      "EFGHIJK",
+      0,
+      2,
+      1900,
+      3100
+    ],
+    [
+      "ABCDE",
+      "EFGHIJK",
+      0,
+      3,
+      2500,
+      3700
+    ],
+    [
+      "ABCDE",
+      "EFGHIJK",
+      0,
+      4,
+      3100,
+      4300
+    ],
+    [
+      "ABCDE",
+      "EFGHIJK",
+      0,
+      5,
+      3700,
+      4600
+    ],
+    [
+      "ABCDE",
+      "EFGHIJK",
+      0,
+      6,
+      4300,
+      4600
+    ],
+    [
+      "ABCDE",
+      "EFGHIJK",
+      1,
+      0,
+      1500,
+      2500
+    ],
+    [
+      "ABCDE",
+      "EFGHIJK",
+      1,
+      1,
+      1500,
+      3100
+    ],
+    [
+      "ABCDE",
+      "EFGHIJK",
+      1,
+      2,
+      1900,
+      3700
+    ],
+    [
+      "ABCDE",
+      "EFGHIJK",
+      1,
+      3,
+      2500,
+      4300
+    ],
+    [
+      "ABCDE",
+      "EFGHIJK",
+      1,
+      4,
+      3100,
+      4900
+    ],
+    [
+      "ABCDE",
+      "EFGHIJK",
+      1,
+      5,
+      3700,
+      5200
+    ],
+    [
+      "ABCDE",
+      "EFGHIJK",
+      1,
+      6,
+      4300,
+      5200
+    ],
+    [
+      "ABCDE",
+      "EFGHIJK",
+      1,
+      7,
+      4900,
+      5200
+    ],
+    [
+      "ABCDE",
+      "EFGHIJK",
+      2,
+      0,
+      2100,
+      3100
+    ],
+    [
+      "ABCDE",
+      "EFGHIJK",
+      2,
+      1,
+      2100,
+      3700
+    ],
+    [
+      "ABCDE",
+      "EFGHIJK",
+      2,
+      2,
+      2100,
+      4300
+    ],
+    [
+      "ABCDE",
+      "EFGHIJK",
+      2,
+      3,
+      2500,
+      4900
+    ],
+    [
+      "ABCDE",
+      "EFGHIJK",
+      2,
+      4,
+      3100,
+      5500
+    ],
+    [
+      "ABCDE",
+      "EFGHIJK",
+      2,
+      5,
+      3700,
+      5800
+    ],
+    [
+      "ABCDE",
+      "EFGHIJK",
+      2,
+      6,
+      4300,
+      5800
+    ],
+    [
+      "ABCDE",
+      "EFGHIJK",
+      2,
+      7,
+      4900,
+      5800
+    ],
+    [
+      "ABCDE",
+      "EFGHIJK",
+      3,
+      0,
+      2700,
+      3400
+    ],
+    [
+      "ABCDE",
+      "EFGHIJK",
+      3,
+      1,
+      2700,
+      4000
+    ],
+    [
+      "ABCDE",
+      "EFGHIJK",
+      3,
+      2,
+      2700,
+      4600
+    ],
+    [
+      "ABCDE",
+      "EFGHIJK",
+      3,
+      3,
+      2800,
+      5200
+    ],
+    [
+      "ABCDE",
+      "EFGHIJK",
+      3,
+      4,
+      3400,
+      5800
+    ],
+    [
+      "ABCDE",
+      "EFGHIJK",
+      3,
+      5,
+      4000,
+      6400
+    ],
+    [
+      "ABCDE",
+      "EFGHIJK",
+      3,
+      6,
+      4600,
+      6400
+    ],
+    [
+      "ABCDE",
+      "EFGHIJK",
+      3,
+      7,
+      5200,
+      6400
+    ],
+    [
+      "ABCDE",
+      "EFGHIJK",
+      4,
+      1,
+      3300,
+      4000
+    ],
+    [
+      "ABCDE",
+      "EFGHIJK",
+      4,
+      2,
+      3300,
+      4600
+    ],
+    [
+      "ABCDE",
+      "EFGHIJK",
+      4,
+      3,
+      3400,
+      5200
+    ],
+    [
+      "ABCDE",
+      "EFGHIJK",
+      4,
+      4,
+      4000,
+      5800
+    ],
+    [
+      "ABCDE",
+      "EFGHIJK",
+      4,
+      5,
+      4600,
+      6400
+    ],
+    [
+      "ABCDE",
+      "EFGHIJK",
+      4,
+      6,
+      5200,
+      7000
+    ],
+    [
+      "ABCDE",
+      "EFGHIJK",
+      4,
+      7,
+      5800,
+      7000
+    ],
+    [
+      "ABCDE",
+      "EFGHIJK",
+      5,
+      2,
+      3900,
+      4600
+    ],
+    [
+      "ABCDE",
+      "EFGHIJK",
+      5,
+      3,
+      4000,
+      5200
+    ],
+    [
+      "ABCDE",
+      "EFGHIJK",
+      5,
+      4,
+      4600,
+      5800
+    ],
+    [
+      "ABCDE",
+      "EFGHIJK",
+      5,
+      5,
+      5200,
+      6400
+    ],
+    [
+      "ABCDE",
+      "EFGHIJK",
+      5,
+      6,
+      5800,
+      7000
+    ],
+    [
+      "ABCDE",
+      "EFGHIJK",
+      5,
+      7,
+      6400,
+      7300
+    ],
+    [
+      "ABCDE",
+      "CDEFGHI",
+      0,
+      0,
+      1200,
+      1900
+    ],
+    [
+      "ABCDE",
+      "CDEFGHI",
+      0,
+      1,
+      1300,
+      2500
+    ],
+    [
+      "ABCDE",
+      "CDEFGHI",
+      0,
+      2,
+      1900,
+      3100
+    ],
+    [
+      "ABCDE",
+      "CDEFGHI",
+      0,
+      3,
+      2500,
+      3700
+    ],
+    [
+      "ABCDE",
+      "CDEFGHI",
+      0,
+      4,
+      3100,
+      4300
+    ],
+    [
+      "ABCDE",
+      "CDEFGHI",
+      0,
+      5,
+      3700,
+      4600
+    ],
+    [
+      "ABCDE",
+      "CDEFGHI",
+      0,
+      6,
+      4300,
+      4600
+    ],
+    [
+      "ABCDE",
+      "CDEFGHI",
+      1,
+      0,
+      1500,
+      2500
+    ],
+    [
+      "ABCDE",
+      "CDEFGHI",
+      1,
+      1,
+      1500,
+      3100
+    ],
+    [
+      "ABCDE",
+      "CDEFGHI",
+      1,
+      2,
+      1900,
+      3700
+    ],
+    [
+      "ABCDE",
+      "CDEFGHI",
+      1,
+      3,
+      2500,
+      4300
+    ],
+    [
+      "ABCDE",
+      "CDEFGHI",
+      1,
+      4,
+      3100,
+      4900
+    ],
+    [
+      "ABCDE",
+      "CDEFGHI",
+      1,
+      5,
+      3700,
+      5200
+    ],
+    [
+      "ABCDE",
+      "CDEFGHI",
+      1,
+      6,
+      4300,
+      5200
+    ],
+    [
+      "ABCDE",
+      "CDEFGHI",
+      1,
+      7,
+      4900,
+      5200
+    ],
+    [
+      "ABCDE",
+      "CDEFGHI",
+      2,
+      0,
+      2100,
+      2900
+    ],
+    [
+      "ABCDE",
+      "CDEFGHI",
+      2,
+      1,
+      2100,
+      3500
+    ],
+    [
+      "ABCDE",
+      "CDEFGHI",
+      2,
+      2,
+      2100,
+      4100
+    ],
+    [
+      "ABCDE",
+      "CDEFGHI",
+      2,
+      3,
+      2500,
+      4700
+    ],
+    [
+      "ABCDE",
+      "CDEFGHI",
+      2,
+      4,
+      3100,
+      5300
+    ],
+    [
+      "ABCDE",
+      "CDEFGHI",
+      2,
+      5,
+      3700,
+      5800
+    ],
+    [
+      "ABCDE",
+      "CDEFGHI",
+      2,
+      6,
+      4300,
+      5800
+    ],
+    [
+      "ABCDE",
+      "CDEFGHI",
+      2,
+      7,
+      4900,
+      5800
+    ],
+    [
+      "ABCDE",
+      "CDEFGHI",
+      2,
+      8,
+      5500,
+      5800
+    ],
+    [
+      "ABCDE",
+      "CDEFGHI",
+      3,
+      1,
+      2700,
+      3500
+    ],
+    [
+      "ABCDE",
+      "CDEFGHI",
+      3,
+      2,
+      2700,
+      4100
+    ],
+    [
+      "ABCDE",
+      "CDEFGHI",
+      3,
+      3,
+      2700,
+      4700
+    ],
+    [
+      "ABCDE",
+      "CDEFGHI",
+      3,
+      4,
+      3100,
+      5300
+    ],
+    [
+      "ABCDE",
+      "CDEFGHI",
+      3,
+      5,
+      3700,
+      5900
+    ],
+    [
+      "ABCDE",
+      "CDEFGHI",
+      3,
+      6,
+      4300,
+      6400
+    ],
+    [
+      "ABCDE",
+      "CDEFGHI",
+      3,
+      7,
+      4900,
+      6400
+    ],
+    [
+      "ABCDE",
+      "CDEFGHI",
+      3,
+      8,
+      5500,
+      6400
+    ],
+    [
+      "ABCDE",
+      "CDEFGHI",
+      4,
+      2,
+      3300,
+      4100
+    ],
+    [
+      "ABCDE",
+      "CDEFGHI",
+      4,
+      3,
+      3300,
+      4700
+    ],
+    [
+      "ABCDE",
+      "CDEFGHI",
+      4,
+      4,
+      3500,
+      5300
+    ],
+    [
+      "ABCDE",
+      "CDEFGHI",
+      4,
+      5,
+      4100,
+      5900
+    ],
+    [
+      "ABCDE",
+      "CDEFGHI",
+      4,
+      6,
+      4700,
+      6500
+    ],
+    [
+      "ABCDE",
+      "CDEFGHI",
+      4,
+      7,
+      5300,
+      7000
+    ],
+    [
+      "ABCDE",
+      "CDEFGHI",
+      4,
+      8,
+      5900,
+      7000
+    ],
+    [
+      "ABCDE",
+      "CDEFGHI",
+      5,
+      3,
+      3900,
+      4700
+    ],
+    [
+      "ABCDE",
+      "CDEFGHI",
+      5,
+      4,
+      4100,
+      5300
+    ],
+    [
+      "ABCDE",
+      "CDEFGHI",
+      5,
+      5,
+      4700,
+      5900
+    ],
+    [
+      "ABCDE",
+      "CDEFGHI",
+      5,
+      6,
+      5300,
+      6500
+    ],
+    [
+      "ABCDE",
+      "CDEFGHI",
+      5,
+      7,
+      5900,
+      7100
+    ],
+    [
+      "ABCDE",
+      "CDEFGHI",
+      5,
+      8,
+      6500,
+      7300
+    ],
+    [
+      "ABCDE",
+      "DEFGHIJ",
+      0,
+      0,
+      1200,
+      1900
+    ],
+    [
+      "ABCDE",
+      "DEFGHIJ",
+      0,
+      1,
+      1300,
+      2500
+    ],
+    [
+      "ABCDE",
+      "DEFGHIJ",
+      0,
+      2,
+      1900,
+      3100
+    ],
+    [
+      "ABCDE",
+      "DEFGHIJ",
+      0,
+      3,
+      2500,
+      3700
+    ],
+    [
+      "ABCDE",
+      "DEFGHIJ",
+      0,
+      4,
+      3100,
+      4300
+    ],
+    [
+      "ABCDE",
+      "DEFGHIJ",
+      0,
+      5,
+      3700,
+      4600
+    ],
+    [
+      "ABCDE",
+      "DEFGHIJ",
+      0,
+      6,
+      4300,
+      4600
+    ],
+    [
+      "ABCDE",
+      "DEFGHIJ",
+      1,
+      0,
+      1500,
+      2500
+    ],
+    [
+      "ABCDE",
+      "DEFGHIJ",
+      1,
+      1,
+      1500,
+      3100
+    ],
+    [
+      "ABCDE",
+      "DEFGHIJ",
+      1,
+      2,
+      1900,
+      3700
+    ],
+    [
+      "ABCDE",
+      "DEFGHIJ",
+      1,
+      3,
+      2500,
+      4300
+    ],
+    [
+      "ABCDE",
+      "DEFGHIJ",
+      1,
+      4,
+      3100,
+      4900
+    ],
+    [
+      "ABCDE",
+      "DEFGHIJ",
+      1,
+      5,
+      3700,
+      5200
+    ],
+    [
+      "ABCDE",
+      "DEFGHIJ",
+      1,
+      6,
+      4300,
+      5200
+    ],
+    [
+      "ABCDE",
+      "DEFGHIJ",
+      1,
+      7,
+      4900,
+      5200
+    ],
+    [
+      "ABCDE",
+      "DEFGHIJ",
+      2,
+      0,
+      2100,
+      3000
+    ],
+    [
+      "ABCDE",
+      "DEFGHIJ",
+      2,
+      1,
+      2100,
+      3600
+    ],
+    [
+      "ABCDE",
+      "DEFGHIJ",
+      2,
+      2,
+      2100,
+      4200
+    ],
+    [
+      "ABCDE",
+      "DEFGHIJ",
+      2,
+      3,
+      2500,
+      4800
+    ],
+    [
+      "ABCDE",
+      "DEFGHIJ",
+      2,
+      4,
+      3100,
+      5400
+    ],
+    [
+      "ABCDE",
+      "DEFGHIJ",
+      2,
+      5,
+      3700,
+      5800
+    ],
+    [
+      "ABCDE",
+      "DEFGHIJ",
+      2,
+      6,
+      4300,
+      5800
+    ],
+    [
+      "ABCDE",
+      "DEFGHIJ",
+      2,
+      7,
+      4900,
+      5800
+    ],
+    [
+      "ABCDE",
+      "DEFGHIJ",
+      2,
+      8,
+      5500,
+      5800
+    ],
+    [
+      "ABCDE",
+      "DEFGHIJ",
+      3,
+      0,
+      2700,
+      3000
+    ],
+    [
+      "ABCDE",
+      "DEFGHIJ",
+      3,
+      1,
+      2700,
+      3600
+    ],
+    [
+      "ABCDE",
+      "DEFGHIJ",
+      3,
+      2,
+      2700,
+      4200
+    ],
+    [
+      "ABCDE",
+      "DEFGHIJ",
+      3,
+      3,
+      2700,
+      4800
+    ],
+    [
+      "ABCDE",
+      "DEFGHIJ",
+      3,
+      4,
+      3100,
+      5400
+    ],
+    [
+      "ABCDE",
+      "DEFGHIJ",
+      3,
+      5,
+      3700,
+      6000
+    ],
+    [
+      "ABCDE",
+      "DEFGHIJ",
+      3,
+      6,
+      4300,
+      6400
+    ],
+    [
+      "ABCDE",
+      "DEFGHIJ",
+      3,
+      7,
+      4900,
+      6400
+    ],
+    [
+      "ABCDE",
+      "DEFGHIJ",
+      3,
+      8,
+      5500,
+      6400
+    ],
+    [
+      "ABCDE",
+      "DEFGHIJ",
+      4,
+      1,
+      3300,
+      3600
+    ],
+    [
+      "ABCDE",
+      "DEFGHIJ",
+      4,
+      2,
+      3300,
+      4200
+    ],
+    [
+      "ABCDE",
+      "DEFGHIJ",
+      4,
+      3,
+      3300,
+      4800
+    ],
+    [
+      "ABCDE",
+      "DEFGHIJ",
+      4,
+      4,
+      3600,
+      5400
+    ],
+    [
+      "ABCDE",
+      "DEFGHIJ",
+      4,
+      5,
+      4200,
+      6000
+    ],
+    [
+      "ABCDE",
+      "DEFGHIJ",
+      4,
+      6,
+      4800,
+      6600
+    ],
+    [
+      "ABCDE",
+      "DEFGHIJ",
+      4,
+      7,
+      5400,
+      7000
+    ],
+    [
+      "ABCDE",
+      "DEFGHIJ",
+      4,
+      8,
+      6000,
+      7000
+    ],
+    [
+      "ABCDE",
+      "DEFGHIJ",
+      5,
+      2,
+      3900,
+      4200
+    ],
+    [
+      "ABCDE",
+      "DEFGHIJ",
+      5,
+      3,
+      3900,
+      4800
+    ],
+    [
+      "ABCDE",
+      "DEFGHIJ",
+      5,
+      4,
+      4200,
+      5400
+    ],
+    [
+      "ABCDE",
+      "DEFGHIJ",
+      5,
+      5,
+      4800,
+      6000
+    ],
+    [
+      "ABCDE",
+      "DEFGHIJ",
+      5,
+      6,
+      5400,
+      6600
+    ],
+    [
+      "ABCDE",
+      "DEFGHIJ",
+      5,
+      7,
+      6000,
+      7200
+    ],
+    [
+      "ABCDE",
+      "DEFGHIJ",
+      5,
+      8,
+      6600,
+      7300
+    ],
+    [
+      "BCDEFG",
+      "EFGH",
+      0,
+      0,
+      1200,
+      2900
+    ],
+    [
+      "BCDEFG",
+      "EFGH",
+      1,
+      0,
+      1400,
+      3500
+    ],
+    [
+      "BCDEFG",
+      "EFGH",
+      1,
+      1,
+      1600,
+      3500
+    ],
+    [
+      "BCDEFG",
+      "EFGH",
+      2,
+      0,
+      2000,
+      3700
+    ],
+    [
+      "BCDEFG",
+      "EFGH",
+      2,
+      1,
+      2000,
+      4100
+    ],
+    [
+      "BCDEFG",
+      "EFGH",
+      2,
+      2,
+      2200,
+      4100
+    ],
+    [
+      "BCDEFG",
+      "EFGH",
+      3,
+      1,
+      2600,
+      4300
+    ],
+    [
+      "BCDEFG",
+      "EFGH",
+      3,
+      2,
+      2600,
+      4700
+    ],
+    [
+      "BCDEFG",
+      "EFGH",
+      3,
+      3,
+      2800,
+      4700
+    ],
+    [
+      "BCDEFG",
+      "EFGH",
+      4,
+      2,
+      3200,
+      4900
+    ],
+    [
+      "BCDEFG",
+      "EFGH",
+      4,
+      3,
+      3200,
+      5300
+    ],
+    [
+      "BCDEFG",
+      "EFGH",
+      4,
+      4,
+      3400,
+      5300
+    ],
+    [
+      "BCDEFG",
+      "EFGH",
+      5,
+      3,
+      3800,
+      5500
+    ],
+    [
+      "BCDEFG",
+      "EFGH",
+      5,
+      4,
+      3800,
+      5900
+    ],
+    [
+      "BCDEFG",
+      "EFGH",
+      5,
+      5,
+      4000,
+      5900
+    ],
+    [
+      "BCDEFG",
+      "EFGH",
+      6,
+      4,
+      4400,
+      6100
+    ],
+    [
+      "BCDEFG",
+      "EFGH",
+      6,
+      5,
+      4400,
+      6500
+    ],
+    [
+      "BCDEFG",
+      "EFGH",
+      6,
+      6,
+      4600,
+      6500
+    ],
+    [
+      "BCDEFG",
+      "EFGH",
+      7,
+      5,
+      5000,
+      6700
+    ],
+    [
+      "BCDEFG",
+      "EFGH",
+      7,
+      6,
+      5000,
+      7100
+    ],
+    [
+      "BCDEFG",
+      "EFGH",
+      7,
+      7,
+      5200,
+      7100
+    ],
+    [
+      "BCDEFG",
+      "EFGH",
+      8,
+      6,
+      5600,
+      7300
+    ],
+    [
+      "BCDEFG",
+      "EFGH",
+      8,
+      7,
+      5700,
+      7300
+    ],
+    [
+      "BCDEFG",
+      "EFGHIJK",
+      0,
+      0,
+      1200,
+      2900
+    ],
+    [
+      "BCDEFG",
+      "EFGHIJK",
+      0,
+      1,
+      1300,
+      2900
+    ],
+    [
+      "BCDEFG",
+      "EFGHIJK",
+      1,
+      0,
+      1400,
+      3400
+    ],
+    [
+      "BCDEFG",
+      "EFGHIJK",
+      1,
+      1,
+      1400,
+      3500
+    ],
+    [
+      "BCDEFG",
+      "EFGHIJK",
+      1,
+      2,
+      1900,
+      3500
+    ],
+    [
+      "BCDEFG",
+      "EFGHIJK",
+      2,
+      0,
+      2000,
+      3400
+    ],
+    [
+      "BCDEFG",
+      "EFGHIJK",
+      2,
+      1,
+      2000,
+      4000
+    ],
+    [
+      "BCDEFG",
+      "EFGHIJK",
+      2,
+      2,
+      2000,
+      4100
+    ],
+    [
+      "BCDEFG",
+      "EFGHIJK",
+      2,
+      3,
+      2500,
+      4100
+    ],
+    [
+      "BCDEFG",
+      "EFGHIJK",
+      3,
+      1,
+      2600,
+      4000
+    ],
+    [
+      "BCDEFG",
+      "EFGHIJK",
+      3,
+      2,
+      2600,
+      4600
+    ],
+    [
+      "BCDEFG",
+      "EFGHIJK",
+      3,
+      3,
+      2600,
+      4700
+    ],
+    [
+      "BCDEFG",
+      "EFGHIJK",
+      3,
+      4,
+      3100,
+      4700
+    ],
+    [
+      "BCDEFG",
+      "EFGHIJK",
+      4,
+      2,
+      3200,
+      4600
+    ],
+    [
+      "BCDEFG",
+      "EFGHIJK",
+      4,
+      3,
+      3200,
+      5200
+    ],
+    [
+      "BCDEFG",
+      "EFGHIJK",
+      4,
+      4,
+      3200,
+      5300
+    ],
+    [
+      "BCDEFG",
+      "EFGHIJK",
+      4,
+      5,
+      3700,
+      5300
+    ],
+    [
+      "BCDEFG",
+      "EFGHIJK",
+      5,
+      3,
+      3800,
+      5200
+    ],
+    [
+      "BCDEFG",
+      "EFGHIJK",
+      5,
+      4,
+      3800,
+      5800
+    ],
+    [
+      "BCDEFG",
+      "EFGHIJK",
+      5,
+      5,
+      3800,
+      5900
+    ],
+    [
+      "BCDEFG",
+      "EFGHIJK",
+      5,
+      6,
+      4300,
+      5900
+    ],
+    [
+      "BCDEFG",
+      "EFGHIJK",
+      6,
+      4,
+      4400,
+      5800
+    ],
+    [
+      "BCDEFG",
+      "EFGHIJK",
+      6,
+      5,
+      4400,
+      6400
+    ],
+    [
+      "BCDEFG",
+      "EFGHIJK",
+      6,
+      6,
+      4400,
+      6500
+    ],
+    [
+      "BCDEFG",
+      "EFGHIJK",
+      6,
+      7,
+      4900,
+      6500
+    ],
+    [
+      "BCDEFG",
+      "EFGHIJK",
+      7,
+      5,
+      5000,
+      6400
+    ],
+    [
+      "BCDEFG",
+      "EFGHIJK",
+      7,
+      6,
+      5000,
+      7000
+    ],
+    [
+      "BCDEFG",
+      "EFGHIJK",
+      7,
+      7,
+      5000,
+      7100
+    ],
+    [
+      "BCDEFG",
+      "EFGHIJK",
+      8,
+      6,
+      5600,
+      7000
+    ],
+    [
+      "BCDEFG",
+      "EFGHIJK",
+      8,
+      7,
+      5600,
+      7300
+    ],
+    [
+      "BCDEFG",
+      "CDEFGHI",
+      0,
+      0,
+      1200,
+      2900
+    ],
+    [
+      "BCDEFG",
+      "CDEFGHI",
+      0,
+      1,
+      1300,
+      2900
+    ],
+    [
+      "BCDEFG",
+      "CDEFGHI",
+      1,
+      0,
+      1400,
+      2900
+    ],
+    [
+      "BCDEFG",
+      "CDEFGHI",
+      1,
+      1,
+      1400,
+      3500
+    ],
+    [
+      "BCDEFG",
+      "CDEFGHI",
+      1,
+      2,
+      1900,
+      3500
+    ],
+    [
+      "BCDEFG",
+      "CDEFGHI",
+      2,
+      1,
+      2000,
+      3500
+    ],
+    [
+      "BCDEFG",
+      "CDEFGHI",
+      2,
+      2,
+      2000,
+      4100
+    ],
+    [
+      "BCDEFG",
+      "CDEFGHI",
+      2,
+      3,
+      2500,
+      4100
+    ],
+    [
+      "BCDEFG",
+      "CDEFGHI",
+      3,
+      2,
+      2600,
+      4100
+    ],
+    [
+      "BCDEFG",
+      "CDEFGHI",
+      3,
+      3,
+      2600,
+      4700
+    ],
+    [
+      "BCDEFG",
+      "CDEFGHI",
+      3,
+      4,
+      3100,
+      4700
+    ],
+    [
+      "BCDEFG",
+      "CDEFGHI",
+      4,
+      3,
+      3200,
+      4700
+    ],
+    [
+      "BCDEFG",
+      "CDEFGHI",
+      4,
+      4,
+      3200,
+      5300
+    ],
+    [
+      "BCDEFG",
+      "CDEFGHI",
+      4,
+      5,
+      3700,
+      5300
+    ],
+    [
+      "BCDEFG",
+      "CDEFGHI",
+      5,
+      4,
+      3800,
+      5300
+    ],
+    [
+      "BCDEFG",
+      "CDEFGHI",
+      5,
+      5,
+      3800,
+      5900
+    ],
+    [
+      "BCDEFG",
+      "CDEFGHI",
+      5,
+      6,
+      4300,
+      5900
+    ],
+    [
+      "BCDEFG",
+      "CDEFGHI",
+      6,
+      5,
+      4400,
+      5900
+    ],
+    [
+      "BCDEFG",
+      "CDEFGHI",
+      6,
+      6,
+      4400,
+      6500
+    ],
+    [
+      "BCDEFG",
+      "CDEFGHI",
+      6,
+      7,
+      4900,
+      6500
+    ],
+    [
+      "BCDEFG",
+      "CDEFGHI",
+      7,
+      6,
+      5000,
+      6500
+    ],
+    [
+      "BCDEFG",
+      "CDEFGHI",
+      7,
+      7,
+      5000,
+      7100
+    ],
+    [
+      "BCDEFG",
+      "CDEFGHI",
+      7,
+      8,
+      5500,
+      7100
+    ],
+    [
+      "BCDEFG",
+      "CDEFGHI",
+      8,
+      7,
+      5600,
+      7100
+    ],
+    [
+      "BCDEFG",
+      "CDEFGHI",
+      8,
+      8,
+      5600,
+      7300
+    ],
+    [
+      "BCDEFG",
+      "DEFGHIJ",
+      0,
+      0,
+      1200,
+      2900
+    ],
+    [
+      "BCDEFG",
+      "DEFGHIJ",
+      0,
+      1,
+      1300,
+      2900
+    ],
+    [
+      "BCDEFG",
+      "DEFGHIJ",
+      1,
+      0,
+      1400,
+      3000
+    ],
+    [
+      "BCDEFG",
+      "DEFGHIJ",
+      1,
+      1,
+      1400,
+      3500
+    ],
+    [
+      "BCDEFG",
+      "DEFGHIJ",
+      1,
+      2,
+      1900,
+      3500
+    ],
+    [
+      "BCDEFG",
+      "DEFGHIJ",
+      2,
+      1,
+      2000,
+      3600
+    ],
+    [
+      "BCDEFG",
+      "DEFGHIJ",
+      2,
+      2,
+      2000,
+      4100
+    ],
+    [
+      "BCDEFG",
+      "DEFGHIJ",
+      2,
+      3,
+      2500,
+      4100
+    ],
+    [
+      "BCDEFG",
+      "DEFGHIJ",
+      3,
+      2,
+      2600,
+      4200
+    ],
+    [
+      "BCDEFG",
+      "DEFGHIJ",
+      3,
+      3,
+      2600,
+      4700
+    ],
+    [
+      "BCDEFG",
+      "DEFGHIJ",
+      3,
+      4,
+      3100,
+      4700
+    ],
+    [
+      "BCDEFG",
+      "DEFGHIJ",
+      4,
+      3,
+      3200,
+      4800
+    ],
+    [
+      "BCDEFG",
+      "DEFGHIJ",
+      4,
+      4,
+      3200,
+      5300
+    ],
+    [
+      "BCDEFG",
+      "DEFGHIJ",
+      4,
+      5,
+      3700,
+      5300
+    ],
+    [
+      "BCDEFG",
+      "DEFGHIJ",
+      5,
+      4,
+      3800,
+      5400
+    ],
+    [
+      "BCDEFG",
+      "DEFGHIJ",
+      5,
+      5,
+      3800,
+      5900
+    ],
+    [
+      "BCDEFG",
+      "DEFGHIJ",
+      5,
+      6,
+      4300,
+      5900
+    ],
+    [
+      "BCDEFG",
+      "DEFGHIJ",
+      6,
+      5,
+      4400,
+      6000
+    ],
+    [
+      "BCDEFG",
+      "DEFGHIJ",
+      6,
+      6,
+      4400,
+      6500
+    ],
+    [
+      "BCDEFG",
+      "DEFGHIJ",
+      6,
+      7,
+      4900,
+      6500
+    ],
+    [
+      "BCDEFG",
+      "DEFGHIJ",
+      7,
+      6,
+      5000,
+      6600
+    ],
+    [
+      "BCDEFG",
+      "DEFGHIJ",
+      7,
+      7,
+      5000,
+      7100
+    ],
+    [
+      "BCDEFG",
+      "DEFGHIJ",
+      7,
+      8,
+      5500,
+      7100
+    ],
+    [
+      "BCDEFG",
+      "DEFGHIJ",
+      8,
+      7,
+      5600,
+      7200
+    ],
+    [
+      "BCDEFG",
+      "DEFGHIJ",
+      8,
+      8,
+      5600,
+      7300
+    ],
+    [
+      "EFGH",
+      "EFGHIJK",
+      0,
+      0,
+      1200,
+      3400
+    ],
+    [
+      "EFGH",
+      "EFGHIJK",
+      0,
+      1,
+      1300,
+      3700
+    ],
+    [
+      "EFGH",
+      "EFGHIJK",
+      1,
+      1,
+      1600,
+      4000
+    ],
+    [
+      "EFGH",
+      "EFGHIJK",
+      1,
+      2,
+      1900,
+      4300
+    ],
+    [
+      "EFGH",
+      "EFGHIJK",
+      2,
+      2,
+      2200,
+      4600
+    ],
+    [
+      "EFGH",
+      "EFGHIJK",
+      2,
+      3,
+      2500,
+      4900
+    ],
+    [
+      "EFGH",
+      "EFGHIJK",
+      3,
+      3,
+      2800,
+      5200
+    ],
+    [
+      "EFGH",
+      "EFGHIJK",
+      3,
+      4,
+      3100,
+      5500
+    ],
+    [
+      "EFGH",
+      "EFGHIJK",
+      4,
+      4,
+      3400,
+      5800
+    ],
+    [
+      "EFGH",
+      "EFGHIJK",
+      4,
+      5,
+      3700,
+      6100
+    ],
+    [
+      "EFGH",
+      "EFGHIJK",
+      5,
+      5,
+      4000,
+      6400
+    ],
+    [
+      "EFGH",
+      "EFGHIJK",
+      5,
+      6,
+      4300,
+      6700
+    ],
+    [
+      "EFGH",
+      "EFGHIJK",
+      6,
+      6,
+      4600,
+      7000
+    ],
+    [
+      "EFGH",
+      "EFGHIJK",
+      6,
+      7,
+      4900,
+      7300
+    ],
+    [
+      "EFGH",
+      "EFGHIJK",
+      7,
+      7,
+      5200,
+      7300
+    ],
+    [
+      "EFGH",
+      "CDEFGHI",
+      0,
+      0,
+      1200,
+      2900
+    ],
+    [
+      "EFGH",
+      "CDEFGHI",
+      0,
+      1,
+      1300,
+      3500
+    ],
+    [
+      "EFGH",
+      "CDEFGHI",
+      0,
+      2,
+      1900,
+      3700
+    ],
+    [
+      "EFGH",
+      "CDEFGHI",
+      1,
+      1,
+      1600,
+      3500
+    ],
+    [
+      "EFGH",
+      "CDEFGHI",
+      1,
+      2,
+      1900,
+      4100
+    ],
+    [
+      "EFGH",
+      "CDEFGHI",
+      1,
+      3,
+      2500,
+      4300
+    ],
+    [
+      "EFGH",
+      "CDEFGHI",
+      2,
+      2,
+      2200,
+      4100
+    ],
+    [
+      "EFGH",
+      "CDEFGHI",
+      2,
+      3,
+      2500,
+      4700
+    ],
+    [
+      "EFGH",
+      "CDEFGHI",
+      2,
+      4,
+      3100,
+      4900
+    ],
+    [
+      "EFGH",
+      "CDEFGHI",
+      3,
+      3,
+      2800,
+      4700
+    ],
+    [
+      "EFGH",
+      "CDEFGHI",
+      3,
+      4,
+      3100,
+      5300
+    ],
+    [
+      "EFGH",
+      "CDEFGHI",
+      3,
+      5,
+      3700,
+      5500
+    ],
+    [
+      "EFGH",
+      "CDEFGHI",
+      4,
+      4,
+      3400,
+      5300
+    ],
+    [
+      "EFGH",
+      "CDEFGHI",
+      4,
+      5,
+      3700,
+      5900
+    ],
+    [
+      "EFGH",
+      "CDEFGHI",
+      4,
+      6,
+      4300,
+      6100
+    ],
+    [
+      "EFGH",
+      "CDEFGHI",
+      5,
+      5,
+      4000,
+      5900
+    ],
+    [
+      "EFGH",
+      "CDEFGHI",
+      5,
+      6,
+      4300,
+      6500
+    ],
+    [
+      "EFGH",
+      "CDEFGHI",
+      5,
+      7,
+      4900,
+      6700
+    ],
+    [
+      "EFGH",
+      "CDEFGHI",
+      6,
+      6,
+      4600,
+      6500
+    ],
+    [
+      "EFGH",
+      "CDEFGHI",
+      6,
+      7,
+      4900,
+      7100
+    ],
+    [
+      "EFGH",
+      "CDEFGHI",
+      6,
+      8,
+      5500,
+      7300
+    ],
+    [
+      "EFGH",
+      "CDEFGHI",
+      7,
+      7,
+      5200,
+      7100
+    ],
+    [
+      "EFGH",
+      "CDEFGHI",
+      7,
+      8,
+      5500,
+      7300
+    ],
+    [
+      "EFGH",
+      "DEFGHIJ",
+      0,
+      0,
+      1200,
+      3000
+    ],
+    [
+      "EFGH",
+      "DEFGHIJ",
+      0,
+      1,
+      1300,
+      3600
+    ],
+    [
+      "EFGH",
+      "DEFGHIJ",
+      0,
+      2,
+      1900,
+      3700
+    ],
+    [
+      "EFGH",
+      "DEFGHIJ",
+      1,
+      1,
+      1600,
+      3600
+    ],
+    [
+      "EFGH",
+      "DEFGHIJ",
+      1,
+      2,
+      1900,
+      4200
+    ],
+    [
+      "EFGH",
+      "DEFGHIJ",
+      1,
+      3,
+      2500,
+      4300
+    ],
+    [
+      "EFGH",
+      "DEFGHIJ",
+      2,
+      2,
+      2200,
+      4200
+    ],
+    [
+      "EFGH",
+      "DEFGHIJ",
+      2,
+      3,
+      2500,
+      4800
+    ],
+    [
+      "EFGH",
+      "DEFGHIJ",
+      2,
+      4,
+      3100,
+      4900
+    ],
+    [
+      "EFGH",
+      "DEFGHIJ",
+      3,
+      3,
+      2800,
+      4800
+    ],
+    [
+      "EFGH",
+      "DEFGHIJ",
+      3,
+      4,
+      3100,
+      5400
+    ],
+    [
+      "EFGH",
+      "DEFGHIJ",
+      3,
+      5,
+      3700,
+      5500
+    ],
+    [
+      "EFGH",
+      "DEFGHIJ",
+      4,
+      4,
+      3400,
+      5400
+    ],
+    [
+      "EFGH",
+      "DEFGHIJ",
+      4,
+      5,
+      3700,
+      6000
+    ],
+    [
+      "EFGH",
+      "DEFGHIJ",
+      4,
+      6,
+      4300,
+      6100
+    ],
+    [
+      "EFGH",
+      "DEFGHIJ",
+      5,
+      5,
+      4000,
+      6000
+    ],
+    [
+      "EFGH",
+      "DEFGHIJ",
+      5,
+      6,
+      4300,
+      6600
+    ],
+    [
+      "EFGH",
+      "DEFGHIJ",
+      5,
+      7,
+      4900,
+      6700
+    ],
+    [
+      "EFGH",
+      "DEFGHIJ",
+      6,
+      6,
+      4600,
+      6600
+    ],
+    [
+      "EFGH",
+      "DEFGHIJ",
+      6,
+      7,
+      4900,
+      7200
+    ],
+    [
+      "EFGH",
+      "DEFGHIJ",
+      6,
+      8,
+      5500,
+      7300
+    ],
+    [
+      "EFGH",
+      "DEFGHIJ",
+      7,
+      7,
+      5200,
+      7200
+    ],
+    [
+      "EFGH",
+      "DEFGHIJ",
+      7,
+      8,
+      5500,
+      7300
+    ],
+    [
+      "EFGHIJK",
+      "CDEFGHI",
+      0,
+      0,
+      1200,
+      2900
+    ],
+    [
+      "EFGHIJK",
+      "CDEFGHI",
+      0,
+      1,
+      1300,
+      3400
+    ],
+    [
+      "EFGHIJK",
+      "CDEFGHI",
+      1,
+      0,
+      1300,
+      2900
+    ],
+    [
+      "EFGHIJK",
+      "CDEFGHI",
+      1,
+      1,
+      1300,
+      3500
+    ],
+    [
+      "EFGHIJK",
+      "CDEFGHI",
+      1,
+      2,
+      1900,
+      4000
+    ],
+    [
+      "EFGHIJK",
+      "CDEFGHI",
+      2,
+      1,
+      1900,
+      3500
+    ],
+    [
+      "EFGHIJK",
+      "CDEFGHI",
+      2,
+      2,
+      1900,
+      4100
+    ],
+    [
+      "EFGHIJK",
+      "CDEFGHI",
+      2,
+      3,
+      2500,
+      4600
+    ],
+    [
+      "EFGHIJK",
+      "CDEFGHI",
+      3,
+      2,
+      2500,
+      4100
+    ],
+    [
+      "EFGHIJK",
+      "CDEFGHI",
+      3,
+      3,
+      2500,
+      4700
+    ],
+    [
+      "EFGHIJK",
+      "CDEFGHI",
+      3,
+      4,
+      3100,
+      5200
+    ],
+    [
+      "EFGHIJK",
+      "CDEFGHI",
+      4,
+      3,
+      3100,
+      4700
+    ],
+    [
+      "EFGHIJK",
+      "CDEFGHI",
+      4,
+      4,
+      3100,
+      5300
+    ],
+    [
+      "EFGHIJK",
+      "CDEFGHI",
+      4,
+      5,
+      3700,
+      5800
+    ],
+    [
+      "EFGHIJK",
+      "CDEFGHI",
+      5,
+      4,
+      3700,
+      5300
+    ],
+    [
+      "EFGHIJK",
+      "CDEFGHI",
+      5,
+      5,
+      3700,
+      5900
+    ],
+    [
+      "EFGHIJK",
+      "CDEFGHI",
+      5,
+      6,
+      4300,
+      6400
+    ],
+    [
+      "EFGHIJK",
+      "CDEFGHI",
+      6,
+      5,
+      4300,
+      5900
+    ],
+    [
+      "EFGHIJK",
+      "CDEFGHI",
+      6,
+      6,
+      4300,
+      6500
+    ],
+    [
+      "EFGHIJK",
+      "CDEFGHI",
+      6,
+      7,
+      4900,
+      7000
+    ],
+    [
+      "EFGHIJK",
+      "CDEFGHI",
+      7,
+      6,
+      4900,
+      6500
+    ],
+    [
+      "EFGHIJK",
+      "CDEFGHI",
+      7,
+      7,
+      4900,
+      7100
+    ],
+    [
+      "EFGHIJK",
+      "CDEFGHI",
+      7,
+      8,
+      5500,
+      7300
+    ],
+    [
+      "EFGHIJK",
+      "DEFGHIJ",
+      0,
+      0,
+      1200,
+      3000
+    ],
+    [
+      "EFGHIJK",
+      "DEFGHIJ",
+      0,
+      1,
+      1300,
+      3400
+    ],
+    [
+      "EFGHIJK",
+      "DEFGHIJ",
+      1,
+      0,
+      1300,
+      3000
+    ],
+    [
+      "EFGHIJK",
+      "DEFGHIJ",
+      1,
+      1,
+      1300,
+      3600
+    ],
+    [
+      "EFGHIJK",
+      "DEFGHIJ",
+      1,
+      2,
+      1900,
+      4000
+    ],
+    [
+      "EFGHIJK",
+      "DEFGHIJ",
+      2,
+      1,
+      1900,
+      3600
+    ],
+    [
+      "EFGHIJK",
+      "DEFGHIJ",
+      2,
+      2,
+      1900,
+      4200
+    ],
+    [
+      "EFGHIJK",
+      "DEFGHIJ",
+      2,
+      3,
+      2500,
+      4600
+    ],
+    [
+      "EFGHIJK",
+      "DEFGHIJ",
+      3,
+      2,
+      2500,
+      4200
+    ],
+    [
+      "EFGHIJK",
+      "DEFGHIJ",
+      3,
+      3,
+      2500,
+      4800
+    ],
+    [
+      "EFGHIJK",
+      "DEFGHIJ",
+      3,
+      4,
+      3100,
+      5200
+    ],
+    [
+      "EFGHIJK",
+      "DEFGHIJ",
+      4,
+      3,
+      3100,
+      4800
+    ],
+    [
+      "EFGHIJK",
+      "DEFGHIJ",
+      4,
+      4,
+      3100,
+      5400
+    ],
+    [
+      "EFGHIJK",
+      "DEFGHIJ",
+      4,
+      5,
+      3700,
+      5800
+    ],
+    [
+      "EFGHIJK",
+      "DEFGHIJ",
+      5,
+      4,
+      3700,
+      5400
+    ],
+    [
+      "EFGHIJK",
+      "DEFGHIJ",
+      5,
+      5,
+      3700,
+      6000
+    ],
+    [
+      "EFGHIJK",
+      "DEFGHIJ",
+      5,
+      6,
+      4300,
+      6400
+    ],
+    [
+      "EFGHIJK",
+      "DEFGHIJ",
+      6,
+      5,
+      4300,
+      6000
+    ],
+    [
+      "EFGHIJK",
+      "DEFGHIJ",
+      6,
+      6,
+      4300,
+      6600
+    ],
+    [
+      "EFGHIJK",
+      "DEFGHIJ",
+      6,
+      7,
+      4900,
+      7000
+    ],
+    [
+      "EFGHIJK",
+      "DEFGHIJ",
+      7,
+      6,
+      4900,
+      6600
+    ],
+    [
+      "EFGHIJK",
+      "DEFGHIJ",
+      7,
+      7,
+      4900,
+      7200
+    ],
+    [
+      "EFGHIJK",
+      "DEFGHIJ",
+      7,
+      8,
+      5500,
+      7300
+    ],
+    [
+      "CDEFGHI",
+      "DEFGHIJ",
+      0,
+      0,
+      1200,
+      2900
+    ],
+    [
+      "CDEFGHI",
+      "DEFGHIJ",
+      0,
+      1,
+      1300,
+      2900
+    ],
+    [
+      "CDEFGHI",
+      "DEFGHIJ",
+      1,
+      0,
+      1300,
+      3000
+    ],
+    [
+      "CDEFGHI",
+      "DEFGHIJ",
+      1,
+      1,
+      1300,
+      3500
+    ],
+    [
+      "CDEFGHI",
+      "DEFGHIJ",
+      1,
+      2,
+      1900,
+      3500
+    ],
+    [
+      "CDEFGHI",
+      "DEFGHIJ",
+      2,
+      1,
+      1900,
+      3600
+    ],
+    [
+      "CDEFGHI",
+      "DEFGHIJ",
+      2,
+      2,
+      1900,
+      4100
+    ],
+    [
+      "CDEFGHI",
+      "DEFGHIJ",
+      2,
+      3,
+      2500,
+      4100
+    ],
+    [
+      "CDEFGHI",
+      "DEFGHIJ",
+      3,
+      2,
+      2500,
+      4200
+    ],
+    [
+      "CDEFGHI",
+      "DEFGHIJ",
+      3,
+      3,
+      2500,
+      4700
+    ],
+    [
+      "CDEFGHI",
+      "DEFGHIJ",
+      3,
+      4,
+      3100,
+      4700
+    ],
+    [
+      "CDEFGHI",
+      "DEFGHIJ",
+      4,
+      3,
+      3100,
+      4800
+    ],
+    [
+      "CDEFGHI",
+      "DEFGHIJ",
+      4,
+      4,
+      3100,
+      5300
+    ],
+    [
+      "CDEFGHI",
+      "DEFGHIJ",
+      4,
+      5,
+      3700,
+      5300
+    ],
+    [
+      "CDEFGHI",
+      "DEFGHIJ",
+      5,
+      4,
+      3700,
+      5400
+    ],
+    [
+      "CDEFGHI",
+      "DEFGHIJ",
+      5,
+      5,
+      3700,
+      5900
+    ],
+    [
+      "CDEFGHI",
+      "DEFGHIJ",
+      5,
+      6,
+      4300,
+      5900
+    ],
+    [
+      "CDEFGHI",
+      "DEFGHIJ",
+      6,
+      5,
+      4300,
+      6000
+    ],
+    [
+      "CDEFGHI",
+      "DEFGHIJ",
+      6,
+      6,
+      4300,
+      6500
+    ],
+    [
+      "CDEFGHI",
+      "DEFGHIJ",
+      6,
+      7,
+      4900,
+      6500
+    ],
+    [
+      "CDEFGHI",
+      "DEFGHIJ",
+      7,
+      6,
+      4900,
+      6600
+    ],
+    [
+      "CDEFGHI",
+      "DEFGHIJ",
+      7,
+      7,
+      4900,
+      7100
+    ],
+    [
+      "CDEFGHI",
+      "DEFGHIJ",
+      7,
+      8,
+      5500,
+      7100
+    ],
+    [
+      "CDEFGHI",
+      "DEFGHIJ",
+      8,
+      7,
+      5500,
+      7200
+    ],
+    [
+      "CDEFGHI",
+      "DEFGHIJ",
+      8,
+      8,
+      5500,
+      7300
+    ]
+  ]
+}
