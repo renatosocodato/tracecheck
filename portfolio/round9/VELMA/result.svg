@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="390" viewBox="0 0 900 390">
+<title>Quando a ordem do texto diverge da cronologia</title><desc>Cada célula conta famílias com os dois tempos corretos em oito casos selecionados.</desc>
+<rect width="900" height="390" fill="white"/>
+<text x="32" y="34" text-anchor="start" fill="#00746e" font-family="Arial, sans-serif" font-size="15" font-weight="700">VELMA    /    TRACECHECK</text>
+<text x="32" y="72" text-anchor="start" fill="#183048" font-family="Arial, sans-serif" font-size="26" font-weight="700">Quando a ordem do texto diverge da cronologia</text>
+<text x="32" y="365" text-anchor="start" fill="#183048" font-family="Arial, sans-serif" font-size="16" font-weight="400">Cada célula conta famílias com os dois tempos corretos em oito casos selecionados.</text>
+<text x="333.0" y="108" text-anchor="middle" fill="#183048" font-family="Arial, sans-serif" font-size="16" font-weight="700">Original</text>
+<text x="32" y="153" text-anchor="start" fill="#183048" font-family="Arial, sans-serif" font-size="17" font-weight="400">first / last</text>
+<rect x="258.0" y="131" width="146.0" height="36" fill="#e7eef1"/>
+<text x="333.0" y="153" text-anchor="middle" fill="#183048" font-family="Arial, sans-serif" font-size="19" font-weight="700">1</text>
+<text x="32" y="197" text-anchor="start" fill="#183048" font-family="Arial, sans-serif" font-size="17" font-weight="400">earliest / latest</text>
+<rect x="258.0" y="175" width="146.0" height="36" fill="#00746e"/>
+<text x="333.0" y="197" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="19" font-weight="700">5</text>
+<text x="483.0" y="108" text-anchor="middle" fill="#183048" font-family="Arial, sans-serif" font-size="16" font-weight="700">Permutado</text>
+<rect x="408.0" y="131" width="146.0" height="36" fill="#e7eef1"/>
+<text x="483.0" y="153" text-anchor="middle" fill="#183048" font-family="Arial, sans-serif" font-size="19" font-weight="700">0</text>
+<rect x="408.0" y="175" width="146.0" height="36" fill="#00746e"/>
+<text x="483.0" y="197" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="19" font-weight="700">0</text>
+<text x="633.0" y="108" text-anchor="middle" fill="#183048" font-family="Arial, sans-serif" font-size="16" font-weight="700">Alterado</text>
+<rect x="558.0" y="131" width="146.0" height="36" fill="#e7eef1"/>
+<text x="633.0" y="153" text-anchor="middle" fill="#183048" font-family="Arial, sans-serif" font-size="19" font-weight="700">4</text>
+<rect x="558.0" y="175" width="146.0" height="36" fill="#00746e"/>
+<text x="633.0" y="197" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="19" font-weight="700">6</text>
+<text x="783.0" y="108" text-anchor="middle" fill="#183048" font-family="Arial, sans-serif" font-size="16" font-weight="700">Ambos</text>
+<rect x="708.0" y="131" width="146.0" height="36" fill="#e7eef1"/>
+<text x="783.0" y="153" text-anchor="middle" fill="#183048" font-family="Arial, sans-serif" font-size="19" font-weight="700">0</text>
+<rect x="708.0" y="175" width="146.0" height="36" fill="#00746e"/>
+<text x="783.0" y="197" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="19" font-weight="700">0</text>
+<text x="32" y="332" text-anchor="start" fill="#00746e" font-family="Arial, sans-serif" font-size="17" font-weight="700">Alterado indica mudança dos tempos exteriores. Ambos inclui a permutação.</text>
+</svg>

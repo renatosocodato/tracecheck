@@ -1,0 +1,287 @@
+{
+  "calls": 128,
+  "cells": {
+    "00_ordinal": {
+      "0": {
+        "chronological+textual+old": 7,
+        "truth": 1
+      },
+      "1": {
+        "chronological+textual+old": 1,
+        "outside": 1,
+        "truth": 6
+      },
+      "both": 1,
+      "early_hit": 1,
+      "late_hit": 6
+    },
+    "00_temporal": {
+      "0": {
+        "chronological+textual+old": 2,
+        "truth": 6
+      },
+      "1": {
+        "chronological+textual+old": 1,
+        "outside": 1,
+        "truth": 6
+      },
+      "both": 5,
+      "early_hit": 6,
+      "late_hit": 6
+    },
+    "01_ordinal": {
+      "0": {
+        "other": 5,
+        "textual": 1,
+        "truth": 2
+      },
+      "1": {
+        "other": 4,
+        "truth": 4
+      },
+      "both": 0,
+      "early_hit": 2,
+      "late_hit": 4
+    },
+    "01_temporal": {
+      "0": {
+        "chronological+old": 1,
+        "other": 5,
+        "textual": 1,
+        "truth": 1
+      },
+      "1": {
+        "other": 4,
+        "truth": 4
+      },
+      "both": 0,
+      "early_hit": 1,
+      "late_hit": 4
+    },
+    "10_ordinal": {
+      "0": {
+        "chronological+textual": 2,
+        "truth": 6
+      },
+      "1": {
+        "chronological+textual": 1,
+        "outside": 1,
+        "truth": 6
+      },
+      "both": 4,
+      "early_hit": 6,
+      "late_hit": 6
+    },
+    "10_temporal": {
+      "0": {
+        "outside": 1,
+        "truth": 7
+      },
+      "1": {
+        "outside": 1,
+        "truth": 7
+      },
+      "both": 6,
+      "early_hit": 7,
+      "late_hit": 7
+    },
+    "11_ordinal": {
+      "0": {
+        "other": 5,
+        "outside": 1,
+        "textual": 1,
+        "truth": 1
+      },
+      "1": {
+        "other": 5,
+        "truth": 3
+      },
+      "both": 0,
+      "early_hit": 1,
+      "late_hit": 3
+    },
+    "11_temporal": {
+      "0": {
+        "chronological": 1,
+        "other": 5,
+        "textual": 1,
+        "truth": 1
+      },
+      "1": {
+        "other": 4,
+        "truth": 4
+      },
+      "both": 0,
+      "early_hit": 1,
+      "late_hit": 4
+    }
+  },
+  "contrasts": {
+    "permutation": {
+      "gains": 0,
+      "loo_pp": [
+        -57.14286,
+        -42.85714
+      ],
+      "losses": 16,
+      "n": 32,
+      "pp": -50.0
+    },
+    "shift": {
+      "gains": 4,
+      "loo_pp": [
+        10.71429,
+        14.28571
+      ],
+      "losses": 0,
+      "n": 32,
+      "pp": 12.5
+    },
+    "wording": {
+      "gains": 6,
+      "loo_pp": [
+        14.28571,
+        21.42857
+      ],
+      "losses": 0,
+      "n": 32,
+      "pp": 18.75
+    }
+  },
+  "families": {
+    "D01": {
+      "both": 4,
+      "correct": 11,
+      "earliest": [
+        13,
+        23,
+        13,
+        23
+      ],
+      "first": [
+        13,
+        23,
+        13,
+        23
+      ]
+    },
+    "D02": {
+      "both": 3,
+      "correct": 11,
+      "earliest": [
+        14,
+        37,
+        14,
+        37
+      ],
+      "first": [
+        10,
+        37,
+        14,
+        37
+      ]
+    },
+    "D03": {
+      "both": 2,
+      "correct": 6,
+      "earliest": [
+        15,
+        51,
+        15,
+        51
+      ],
+      "first": [
+        10,
+        51,
+        11,
+        51
+      ]
+    },
+    "D04": {
+      "both": 1,
+      "correct": 7,
+      "earliest": [
+        10,
+        11,
+        16,
+        12
+      ],
+      "first": [
+        10,
+        11,
+        16,
+        12
+      ]
+    },
+    "D05": {
+      "both": 3,
+      "correct": 7,
+      "earliest": [
+        17,
+        47,
+        17,
+        47
+      ],
+      "first": [
+        10,
+        47,
+        17,
+        47
+      ]
+    },
+    "D06": {
+      "both": 0,
+      "correct": 5,
+      "earliest": [
+        10,
+        10,
+        12,
+        11
+      ],
+      "first": [
+        10,
+        18,
+        11,
+        3
+      ]
+    },
+    "D07": {
+      "both": 3,
+      "correct": 11,
+      "earliest": [
+        19,
+        19,
+        19,
+        19
+      ],
+      "first": [
+        10,
+        19,
+        19,
+        19
+      ]
+    },
+    "D08": {
+      "both": 0,
+      "correct": 7,
+      "earliest": [
+        20,
+        57,
+        20,
+        57
+      ],
+      "first": [
+        10,
+        57,
+        20,
+        57
+      ]
+    }
+  },
+  "input_tokens": 24320,
+  "invalid": 0,
+  "output_tokens_with_eog": 383,
+  "repeated": 16,
+  "reproduced": 16,
+  "seconds": 91.707412
+}
