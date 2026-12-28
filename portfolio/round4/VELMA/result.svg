@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="390" viewBox="0 0 900 390">
+<title>O modelo identificou melhor a saída do que a entrada</title><desc>Qwen2.5 7B  ·  32 séries por condição  ·  Cada pergunta foi feita em separado.</desc>
+<rect width="900" height="390" fill="white"/>
+<text x="32" y="34" text-anchor="start" fill="#00746e" font-family="Arial, sans-serif" font-size="15" font-weight="700">VELMA    /    TRACECHECK</text>
+<text x="32" y="72" text-anchor="start" fill="#183048" font-family="Arial, sans-serif" font-size="26" font-weight="700">O modelo identificou melhor a saída do que a entrada</text>
+<text x="32" y="365" text-anchor="start" fill="#183048" font-family="Arial, sans-serif" font-size="16" font-weight="400">Qwen2.5 7B  ·  32 séries por condição  ·  Cada pergunta foi feita em separado.</text>
+<text x="32" y="158" text-anchor="start" fill="#183048" font-family="Arial, sans-serif" font-size="18" font-weight="400">Neutro</text>
+<text x="358" y="115" text-anchor="middle" fill="#183048" font-family="Arial, sans-serif" font-size="17" font-weight="700">Entrada</text>
+<rect x="268" y="128" width="180" height="45" fill="#e7eef1"/>
+<rect x="268" y="167" width="16.875" height="6" fill="#00746e"/>
+<text x="358" y="155" text-anchor="middle" fill="#183048" font-family="Arial, sans-serif" font-size="20" font-weight="700">3 / 32</text>
+<text x="553" y="115" text-anchor="middle" fill="#183048" font-family="Arial, sans-serif" font-size="17" font-weight="700">Saída</text>
+<rect x="463" y="128" width="180" height="45" fill="#e7eef1"/>
+<rect x="463" y="167" width="11.25" height="6" fill="#00746e"/>
+<text x="553" y="155" text-anchor="middle" fill="#183048" font-family="Arial, sans-serif" font-size="20" font-weight="700">2 / 32</text>
+<text x="748" y="115" text-anchor="middle" fill="#183048" font-family="Arial, sans-serif" font-size="17" font-weight="700">Duração</text>
+<rect x="658" y="128" width="180" height="45" fill="#e7eef1"/>
+<rect x="658" y="167" width="0.0" height="6" fill="#00746e"/>
+<text x="748" y="155" text-anchor="middle" fill="#183048" font-family="Arial, sans-serif" font-size="20" font-weight="700">0 / 32</text>
+<text x="32" y="211" text-anchor="start" fill="#183048" font-family="Arial, sans-serif" font-size="18" font-weight="400">Destaque genérico</text>
+<rect x="268" y="181" width="180" height="45" fill="#e7eef1"/>
+<rect x="268" y="220" width="0.0" height="6" fill="#00746e"/>
+<text x="358" y="208" text-anchor="middle" fill="#183048" font-family="Arial, sans-serif" font-size="20" font-weight="700">0 / 32</text>
+<rect x="463" y="181" width="180" height="45" fill="#e7eef1"/>
+<rect x="463" y="220" width="174.375" height="6" fill="#00746e"/>
+<text x="553" y="208" text-anchor="middle" fill="#183048" font-family="Arial, sans-serif" font-size="20" font-weight="700">31 / 32</text>
+<rect x="658" y="181" width="180" height="45" fill="#e7eef1"/>
+<rect x="658" y="220" width="0.0" height="6" fill="#00746e"/>
+<text x="748" y="208" text-anchor="middle" fill="#183048" font-family="Arial, sans-serif" font-size="20" font-weight="700">0 / 32</text>
+<text x="32" y="264" text-anchor="start" fill="#183048" font-family="Arial, sans-serif" font-size="18" font-weight="400">Entrada e saída</text>
+<rect x="268" y="234" width="180" height="45" fill="#e7eef1"/>
+<rect x="268" y="273" width="11.25" height="6" fill="#00746e"/>
+<text x="358" y="261" text-anchor="middle" fill="#183048" font-family="Arial, sans-serif" font-size="20" font-weight="700">2 / 32</text>
+<rect x="463" y="234" width="180" height="45" fill="#e7eef1"/>
+<rect x="463" y="273" width="151.875" height="6" fill="#00746e"/>
+<text x="553" y="261" text-anchor="middle" fill="#183048" font-family="Arial, sans-serif" font-size="20" font-weight="700">27 / 32</text>
+<rect x="658" y="234" width="180" height="45" fill="#e7eef1"/>
+<rect x="658" y="273" width="0.0" height="6" fill="#00746e"/>
+<text x="748" y="261" text-anchor="middle" fill="#183048" font-family="Arial, sans-serif" font-size="20" font-weight="700">0 / 32</text>
+<text x="32" y="320" text-anchor="start" fill="#00746e" font-family="Arial, sans-serif" font-size="18" font-weight="700">Com a subtração escrita na pergunta, acertou 32/32 na presença da lista completa.</text>
+</svg>

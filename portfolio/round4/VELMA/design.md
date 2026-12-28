@@ -1,0 +1,11 @@
+# VELMA · Desenho de desenvolvimento anterior às respostas
+
+Na ronda 3, 0/32 durações exatas com ou sem marcas genéricas contrastaram com 32/32 ao fornecer apenas os limites identificados na ronda 2. A marcação pode não revelar a função de cada tempo. Outra possibilidade é que o modelo consiga devolver ambos em pedidos separados sem conseguir combiná-los na pergunta sobre duração.
+
+Reutilizar exclusivamente as 32 séries D01–D08 da ronda 3. Conservar todos os dados e a convenção. Aplicar três condições a cada pergunta independente de entrada, saída e duração. Usar seis etiquetas normal, substituir a segunda e a quinta por entry e exit ou por duas etiquetas marked como controlo de destaque sem função explícita. Este placebo conserva as posições informativas. Verificar que mudam apenas dois tokens nos mesmos lugares dentro de cada triplo. A instrução comum pede apenas um inteiro. A saída é a primeira leitura exterior após a visita.
+
+Décimo pedido por série, no mesmo contexto integral neutro, com a subtração escrita saída menos entrada, sem revelar o resultado. É um controlo de acessibilidade da operação, com informação adicional e outra pergunta. Total de 320 pedidos locais independentes em ordem baralhada fixa, uma resposta greedy por pedido, no máximo 32 tokens, sem repetição. Recusar texto além de um inteiro não negativo isolado, contando respostas inválidas como erros.
+
+Comparar explicitamente com neutro e destaque genérico nos mesmos sinais. Estimar acerto de cada tempo, ambos corretos, duração direta, diferença exata dos tempos devolvidos e subtração fornecida. Medir ganhos e perdas, diferença em pontos percentuais, amplitude ao retirar uma família, erro absoluto nas respostas válidas e recuperação do deslocamento por irmã (+5 s para saída e duração, zero para entrada). Relatar a concordância entre duração direta e diferença extraída. A diferença é calculada externamente, com duas chamadas.
+
+Se os dois tempos melhorarem sem a duração e a subtração explícita funcionar, testar depois a ligação dos operandos à operação. Se os tempos continuarem errados, localizar as falhas de leitura ou associação. Se a subtração também falhar, separar a interferência dos números circundantes da formulação da conta. O desempenho por posição fixa e em oito famílias já expostas não identifica o algoritmo interno nem mede transferência.

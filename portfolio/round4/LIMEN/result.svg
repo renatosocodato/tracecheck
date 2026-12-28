@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="390" viewBox="0 0 900 390">
+<title>A origem da quantização delimita o ganho adaptativo</title><desc>Dois exemplos com limiares fixos. Círculo cheio inclui a fronteira e círculo aberto exclui-a.</desc>
+<rect width="900" height="390" fill="white"/>
+<text x="32" y="34" text-anchor="start" fill="#00746e" font-family="Arial, sans-serif" font-size="15" font-weight="700">LIMEN    /    TRACECHECK</text>
+<text x="32" y="72" text-anchor="start" fill="#183048" font-family="Arial, sans-serif" font-size="26" font-weight="700">A origem da quantização delimita o ganho adaptativo</text>
+<text x="32" y="365" text-anchor="start" fill="#183048" font-family="Arial, sans-serif" font-size="16" font-weight="400">Dois exemplos com limiares fixos. Círculo cheio inclui a fronteira e círculo aberto exclui-a.</text>
+<text x="32" y="112" text-anchor="start" fill="#183048" font-family="Arial, sans-serif" font-size="17" font-weight="700">Origem (s)</text>
+<text x="215" y="112" text-anchor="middle" fill="#183048" font-family="Arial, sans-serif" font-size="17" font-weight="400">0</text>
+<path d="M215 124v170" stroke="#e7eef1" stroke-width="2"/>
+<text x="370.0" y="112" text-anchor="middle" fill="#183048" font-family="Arial, sans-serif" font-size="17" font-weight="400">0,25</text>
+<path d="M370.0 124v170" stroke="#e7eef1" stroke-width="2"/>
+<text x="525.0" y="112" text-anchor="middle" fill="#183048" font-family="Arial, sans-serif" font-size="17" font-weight="400">0,5</text>
+<path d="M525.0 124v170" stroke="#e7eef1" stroke-width="2"/>
+<text x="680.0" y="112" text-anchor="middle" fill="#183048" font-family="Arial, sans-serif" font-size="17" font-weight="400">0,75</text>
+<path d="M680.0 124v170" stroke="#e7eef1" stroke-width="2"/>
+<text x="835" y="112" text-anchor="middle" fill="#183048" font-family="Arial, sans-serif" font-size="17" font-weight="400">1</text>
+<path d="M835 124v170" stroke="#e7eef1" stroke-width="2"/>
+<text x="32" y="166" text-anchor="start" fill="#183048" font-family="Arial, sans-serif" font-size="18" font-weight="400">3 intervalos</text>
+<path d="M215 160h620" stroke="#e7eef1" stroke-width="8"/>
+<path d="M525.0 160H680.0" stroke="#00746e" stroke-width="10"/>
+<circle cx="525.0" cy="160" r="7" stroke="#00746e" stroke-width="3" fill="#00746e"/>
+<circle cx="680.0" cy="160" r="7" stroke="#00746e" stroke-width="3" fill="white"/>
+<text x="602.5" y="199" text-anchor="middle" fill="#00746e" font-family="Arial, sans-serif" font-size="18" font-weight="700">[0,5 – 0,75) s</text>
+<text x="32" y="261" text-anchor="start" fill="#183048" font-family="Arial, sans-serif" font-size="18" font-weight="400">4 intervalos</text>
+<path d="M215 255h620" stroke="#e7eef1" stroke-width="8"/>
+<path d="M494.0 255H540.5" stroke="#00746e" stroke-width="10"/>
+<circle cx="494.0" cy="255" r="7" stroke="#00746e" stroke-width="3" fill="#00746e"/>
+<circle cx="540.5" cy="255" r="7" stroke="#00746e" stroke-width="3" fill="white"/>
+<text x="517.25" y="294" text-anchor="middle" fill="#00746e" font-family="Arial, sans-serif" font-size="18" font-weight="700">[0,45 – 0,525) s</text>
+</svg>

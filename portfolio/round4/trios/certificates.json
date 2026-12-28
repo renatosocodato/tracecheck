@@ -1,0 +1,5475 @@
+{
+  "grid": [
+    {
+      "costs": {
+        "A": {
+          "-1": {
+            "BC": 2,
+            "BCD": 2,
+            "CDE": 3
+          },
+          "0": {
+            "BC": 3,
+            "BCD": 3,
+            "CDE": 3
+          },
+          "1": {
+            "BC": 2,
+            "BCD": 2,
+            "CDE": 3
+          }
+        },
+        "BC": {
+          "-1": {
+            "A": 2,
+            "BCD": 2,
+            "CDE": 2
+          },
+          "0": {
+            "A": 3,
+            "BCD": 3,
+            "CDE": 2
+          },
+          "1": {
+            "A": 2,
+            "BCD": 2,
+            "CDE": 2
+          },
+          "2": {
+            "A": 3,
+            "BCD": 2,
+            "CDE": 3
+          },
+          "3": {
+            "A": 2,
+            "BCD": 3,
+            "CDE": 3
+          },
+          "4": {
+            "A": 2,
+            "BCD": 2,
+            "CDE": 2
+          }
+        },
+        "BCD": {
+          "0": {
+            "A": 2,
+            "BC": 2,
+            "CDE": 2
+          },
+          "1": {
+            "A": 3,
+            "BC": 3,
+            "CDE": 3
+          },
+          "2": {
+            "A": 2,
+            "BC": 2,
+            "CDE": 2
+          },
+          "3": {
+            "A": 2,
+            "BC": 2,
+            "CDE": 2
+          },
+          "4": {
+            "A": 2,
+            "BC": 3,
+            "CDE": 3
+          },
+          "5": {
+            "A": 2,
+            "BC": 2,
+            "CDE": 2
+          }
+        },
+        "CDE": {
+          "0": {
+            "A": 3,
+            "BC": 2,
+            "BCD": 2
+          },
+          "1": {
+            "A": 3,
+            "BC": 2,
+            "BCD": 3
+          },
+          "2": {
+            "A": 3,
+            "BC": 3,
+            "BCD": 2
+          },
+          "3": {
+            "A": 3,
+            "BC": 3,
+            "BCD": 3
+          },
+          "4": {
+            "A": 3,
+            "BC": 2,
+            "BCD": 2
+          }
+        }
+      },
+      "nodes": [
+        4,
+        3,
+        3,
+        4,
+        3,
+        4
+      ],
+      "origin_s": 0.5,
+      "results": {
+        "A+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "A": 3,
+            "BCD": 3
+          },
+          "fixed": 3
+        },
+        "A+BCD+CDE": {
+          "adaptive": 3,
+          "by_root": {
+            "A": 3,
+            "BCD": 3,
+            "CDE": 3
+          },
+          "fixed": 3
+        },
+        "A+CDE": {
+          "adaptive": 3,
+          "by_root": {
+            "A": 3,
+            "CDE": 3
+          },
+          "fixed": 3
+        },
+        "BC+A": {
+          "adaptive": 3,
+          "by_root": {
+            "A": 3,
+            "BC": 3
+          },
+          "fixed": 3
+        },
+        "BC+A+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "A": 3,
+            "BC": 3,
+            "BCD": 3
+          },
+          "fixed": 3
+        },
+        "BC+A+BCD+CDE": {
+          "adaptive": 2,
+          "by_root": {
+            "A": 3,
+            "BC": 2,
+            "BCD": 3,
+            "CDE": 3
+          },
+          "fixed": 3
+        },
+        "BC+A+CDE": {
+          "adaptive": 3,
+          "by_root": {
+            "A": 3,
+            "BC": 3,
+            "CDE": 3
+          },
+          "fixed": 3
+        },
+        "BC+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "BC": 3,
+            "BCD": 3
+          },
+          "fixed": 3
+        },
+        "BC+BCD+CDE": {
+          "adaptive": 3,
+          "by_root": {
+            "BC": 3,
+            "BCD": 3,
+            "CDE": 3
+          },
+          "fixed": 3
+        },
+        "BC+CDE": {
+          "adaptive": 3,
+          "by_root": {
+            "BC": 3,
+            "CDE": 3
+          },
+          "fixed": 3
+        },
+        "BCD+CDE": {
+          "adaptive": 3,
+          "by_root": {
+            "BCD": 3,
+            "CDE": 3
+          },
+          "fixed": 3
+        }
+      },
+      "thresholds_s": [
+        2.8,
+        4.4,
+        6.0,
+        7.6,
+        9.2
+      ],
+      "times_s": "23212",
+      "trial": 12499
+    },
+    {
+      "costs": {
+        "A": {
+          "-1": {
+            "BC": 2,
+            "BCD": 2,
+            "CDE": 2
+          },
+          "0": {
+            "BC": 3,
+            "BCD": 3,
+            "CDE": 3
+          },
+          "1": {
+            "BC": 2,
+            "BCD": 2,
+            "CDE": 2
+          }
+        },
+        "BC": {
+          "-1": {
+            "A": 2,
+            "BCD": 2,
+            "CDE": 2
+          },
+          "0": {
+            "A": 3,
+            "BCD": 3,
+            "CDE": 2
+          },
+          "1": {
+            "A": 2,
+            "BCD": 2,
+            "CDE": 2
+          },
+          "2": {
+            "A": 3,
+            "BCD": 2,
+            "CDE": 3
+          },
+          "3": {
+            "A": 2,
+            "BCD": 3,
+            "CDE": 3
+          },
+          "4": {
+            "A": 2,
+            "BCD": 2,
+            "CDE": 2
+          }
+        },
+        "BCD": {
+          "0": {
+            "A": 2,
+            "BC": 2,
+            "CDE": 2
+          },
+          "1": {
+            "A": 3,
+            "BC": 3,
+            "CDE": 3
+          },
+          "2": {
+            "A": 2,
+            "BC": 2,
+            "CDE": 2
+          },
+          "3": {
+            "A": 2,
+            "BC": 2,
+            "CDE": 2
+          },
+          "4": {
+            "A": 2,
+            "BC": 3,
+            "CDE": 3
+          },
+          "5": {
+            "A": 2,
+            "BC": 2,
+            "CDE": 2
+          }
+        },
+        "CDE": {
+          "0": {
+            "A": 2,
+            "BC": 2,
+            "BCD": 2
+          },
+          "1": {
+            "A": 3,
+            "BC": 2,
+            "BCD": 3
+          },
+          "2": {
+            "A": 2,
+            "BC": 2,
+            "BCD": 2
+          },
+          "3": {
+            "A": 3,
+            "BC": 3,
+            "BCD": 2
+          },
+          "4": {
+            "A": 2,
+            "BC": 3,
+            "BCD": 3
+          },
+          "5": {
+            "A": 2,
+            "BC": 2,
+            "BCD": 2
+          }
+        }
+      },
+      "nodes": [
+        4,
+        3,
+        3,
+        4,
+        3,
+        4
+      ],
+      "origin_s": 0.5,
+      "results": {
+        "A+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "A": 3,
+            "BCD": 3
+          },
+          "fixed": 3
+        },
+        "A+BCD+CDE": {
+          "adaptive": 3,
+          "by_root": {
+            "A": 3,
+            "BCD": 3,
+            "CDE": 3
+          },
+          "fixed": 3
+        },
+        "A+CDE": {
+          "adaptive": 3,
+          "by_root": {
+            "A": 3,
+            "CDE": 3
+          },
+          "fixed": 3
+        },
+        "BC+A": {
+          "adaptive": 3,
+          "by_root": {
+            "A": 3,
+            "BC": 3
+          },
+          "fixed": 3
+        },
+        "BC+A+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "A": 3,
+            "BC": 3,
+            "BCD": 3
+          },
+          "fixed": 3
+        },
+        "BC+A+BCD+CDE": {
+          "adaptive": 2,
+          "by_root": {
+            "A": 3,
+            "BC": 2,
+            "BCD": 3,
+            "CDE": 2
+          },
+          "fixed": 3
+        },
+        "BC+A+CDE": {
+          "adaptive": 3,
+          "by_root": {
+            "A": 3,
+            "BC": 3,
+            "CDE": 3
+          },
+          "fixed": 3
+        },
+        "BC+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "BC": 3,
+            "BCD": 3
+          },
+          "fixed": 3
+        },
+        "BC+BCD+CDE": {
+          "adaptive": 3,
+          "by_root": {
+            "BC": 3,
+            "BCD": 3,
+            "CDE": 3
+          },
+          "fixed": 3
+        },
+        "BC+CDE": {
+          "adaptive": 3,
+          "by_root": {
+            "BC": 3,
+            "CDE": 3
+          },
+          "fixed": 3
+        },
+        "BCD+CDE": {
+          "adaptive": 3,
+          "by_root": {
+            "BCD": 3,
+            "CDE": 3
+          },
+          "fixed": 3
+        }
+      },
+      "thresholds_s": [
+        2.8,
+        4.4,
+        6.0,
+        7.6,
+        9.2
+      ],
+      "times_s": "22312",
+      "trial": 13267
+    },
+    {
+      "costs": {
+        "A": {
+          "-1": {
+            "BC": 2,
+            "BCD": 2,
+            "CDE": 2
+          },
+          "0": {
+            "BC": 3,
+            "BCD": 3,
+            "CDE": 3
+          },
+          "1": {
+            "BC": 2,
+            "BCD": 2,
+            "CDE": 2
+          }
+        },
+        "BC": {
+          "0": {
+            "A": 2,
+            "BCD": 2,
+            "CDE": 2
+          },
+          "1": {
+            "A": 3,
+            "BCD": 3,
+            "CDE": 2
+          },
+          "2": {
+            "A": 2,
+            "BCD": 2,
+            "CDE": 2
+          },
+          "3": {
+            "A": 3,
+            "BCD": 2,
+            "CDE": 3
+          },
+          "4": {
+            "A": 2,
+            "BCD": 3,
+            "CDE": 3
+          },
+          "5": {
+            "A": 2,
+            "BCD": 2,
+            "CDE": 2
+          }
+        },
+        "BCD": {
+          "1": {
+            "A": 2,
+            "BC": 2,
+            "CDE": 2
+          },
+          "2": {
+            "A": 3,
+            "BC": 3,
+            "CDE": 3
+          },
+          "3": {
+            "A": 2,
+            "BC": 2,
+            "CDE": 2
+          },
+          "4": {
+            "A": 2,
+            "BC": 2,
+            "CDE": 2
+          },
+          "5": {
+            "A": 2,
+            "BC": 3,
+            "CDE": 3
+          },
+          "6": {
+            "A": 2,
+            "BC": 2,
+            "CDE": 2
+          }
+        },
+        "CDE": {
+          "0": {
+            "A": 2,
+            "BC": 2,
+            "BCD": 2
+          },
+          "1": {
+            "A": 3,
+            "BC": 2,
+            "BCD": 3
+          },
+          "2": {
+            "A": 2,
+            "BC": 2,
+            "BCD": 2
+          },
+          "3": {
+            "A": 3,
+            "BC": 3,
+            "BCD": 2
+          },
+          "4": {
+            "A": 2,
+            "BC": 3,
+            "BCD": 3
+          },
+          "5": {
+            "A": 2,
+            "BC": 2,
+            "BCD": 2
+          }
+        }
+      },
+      "nodes": [
+        3,
+        4,
+        4,
+        3,
+        4,
+        3
+      ],
+      "origin_s": 0.5,
+      "results": {
+        "A+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "A": 3,
+            "BCD": 3
+          },
+          "fixed": 3
+        },
+        "A+BCD+CDE": {
+          "adaptive": 3,
+          "by_root": {
+            "A": 3,
+            "BCD": 3,
+            "CDE": 3
+          },
+          "fixed": 3
+        },
+        "A+CDE": {
+          "adaptive": 3,
+          "by_root": {
+            "A": 3,
+            "CDE": 3
+          },
+          "fixed": 3
+        },
+        "BC+A": {
+          "adaptive": 3,
+          "by_root": {
+            "A": 3,
+            "BC": 3
+          },
+          "fixed": 3
+        },
+        "BC+A+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "A": 3,
+            "BC": 3,
+            "BCD": 3
+          },
+          "fixed": 3
+        },
+        "BC+A+BCD+CDE": {
+          "adaptive": 2,
+          "by_root": {
+            "A": 3,
+            "BC": 2,
+            "BCD": 3,
+            "CDE": 2
+          },
+          "fixed": 3
+        },
+        "BC+A+CDE": {
+          "adaptive": 3,
+          "by_root": {
+            "A": 3,
+            "BC": 3,
+            "CDE": 3
+          },
+          "fixed": 3
+        },
+        "BC+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "BC": 3,
+            "BCD": 3
+          },
+          "fixed": 3
+        },
+        "BC+BCD+CDE": {
+          "adaptive": 3,
+          "by_root": {
+            "BC": 3,
+            "BCD": 3,
+            "CDE": 3
+          },
+          "fixed": 3
+        },
+        "BC+CDE": {
+          "adaptive": 3,
+          "by_root": {
+            "BC": 3,
+            "CDE": 3
+          },
+          "fixed": 3
+        },
+        "BCD+CDE": {
+          "adaptive": 3,
+          "by_root": {
+            "BCD": 3,
+            "CDE": 3
+          },
+          "fixed": 3
+        }
+      },
+      "thresholds_s": [
+        3.8,
+        5.4,
+        7.0,
+        8.6,
+        10.2
+      ],
+      "times_s": "23312",
+      "trial": 13613
+    },
+    {
+      "costs": {
+        "AB": {
+          "-1": {
+            "ABC": 2,
+            "BCD": 2,
+            "D": 2
+          },
+          "0": {
+            "ABC": 3,
+            "BCD": 2,
+            "D": 3
+          },
+          "1": {
+            "ABC": 2,
+            "BCD": 2,
+            "D": 2
+          },
+          "2": {
+            "ABC": 2,
+            "BCD": 3,
+            "D": 3
+          },
+          "3": {
+            "ABC": 3,
+            "BCD": 3,
+            "D": 2
+          },
+          "4": {
+            "ABC": 2,
+            "BCD": 2,
+            "D": 2
+          }
+        },
+        "ABC": {
+          "0": {
+            "AB": 2,
+            "BCD": 2,
+            "D": 2
+          },
+          "1": {
+            "AB": 3,
+            "BCD": 3,
+            "D": 3
+          },
+          "2": {
+            "AB": 2,
+            "BCD": 2,
+            "D": 2
+          },
+          "3": {
+            "AB": 2,
+            "BCD": 2,
+            "D": 2
+          },
+          "4": {
+            "AB": 3,
+            "BCD": 3,
+            "D": 2
+          },
+          "5": {
+            "AB": 2,
+            "BCD": 2,
+            "D": 2
+          }
+        },
+        "BCD": {
+          "0": {
+            "AB": 2,
+            "ABC": 2,
+            "D": 3
+          },
+          "1": {
+            "AB": 2,
+            "ABC": 3,
+            "D": 3
+          },
+          "2": {
+            "AB": 3,
+            "ABC": 2,
+            "D": 3
+          },
+          "3": {
+            "AB": 3,
+            "ABC": 3,
+            "D": 4
+          },
+          "4": {
+            "AB": 2,
+            "ABC": 2,
+            "D": 3
+          }
+        },
+        "D": {
+          "-1": {
+            "AB": 2,
+            "ABC": 2,
+            "BCD": 3
+          },
+          "0": {
+            "AB": 3,
+            "ABC": 3,
+            "BCD": 4
+          },
+          "1": {
+            "AB": 2,
+            "ABC": 2,
+            "BCD": 4
+          }
+        }
+      },
+      "nodes": [
+        3,
+        3,
+        4,
+        3,
+        4,
+        3
+      ],
+      "origin_s": 0.5,
+      "results": {
+        "AB+ABC": {
+          "adaptive": 3,
+          "by_root": {
+            "AB": 3,
+            "ABC": 3
+          },
+          "fixed": 3
+        },
+        "AB+ABC+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "AB": 3,
+            "ABC": 3,
+            "BCD": 3
+          },
+          "fixed": 3
+        },
+        "AB+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "AB": 3,
+            "BCD": 3
+          },
+          "fixed": 3
+        },
+        "AB+D": {
+          "adaptive": 3,
+          "by_root": {
+            "AB": 3,
+            "D": 3
+          },
+          "fixed": 3
+        },
+        "AB+D+ABC": {
+          "adaptive": 3,
+          "by_root": {
+            "AB": 3,
+            "ABC": 3,
+            "D": 3
+          },
+          "fixed": 3
+        },
+        "AB+D+ABC+BCD": {
+          "adaptive": 2,
+          "by_root": {
+            "AB": 2,
+            "ABC": 3,
+            "BCD": 3,
+            "D": 3
+          },
+          "fixed": 3
+        },
+        "AB+D+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "AB": 3,
+            "BCD": 3,
+            "D": 3
+          },
+          "fixed": 3
+        },
+        "ABC+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "ABC": 3,
+            "BCD": 3
+          },
+          "fixed": 3
+        },
+        "D+ABC": {
+          "adaptive": 3,
+          "by_root": {
+            "ABC": 3,
+            "D": 3
+          },
+          "fixed": 3
+        },
+        "D+ABC+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "ABC": 3,
+            "BCD": 3,
+            "D": 3
+          },
+          "fixed": 3
+        },
+        "D+BCD": {
+          "adaptive": 4,
+          "by_root": {
+            "BCD": 4,
+            "D": 4
+          },
+          "fixed": 4
+        }
+      },
+      "thresholds_s": [
+        2.8,
+        4.4,
+        6.0,
+        7.6,
+        9.2
+      ],
+      "times_s": "32122",
+      "trial": 14505
+    },
+    {
+      "costs": {
+        "AB": {
+          "-1": {
+            "ABC": 2,
+            "BCD": 2,
+            "D": 2
+          },
+          "0": {
+            "ABC": 3,
+            "BCD": 2,
+            "D": 3
+          },
+          "1": {
+            "ABC": 2,
+            "BCD": 2,
+            "D": 2
+          },
+          "2": {
+            "ABC": 2,
+            "BCD": 3,
+            "D": 3
+          },
+          "3": {
+            "ABC": 3,
+            "BCD": 3,
+            "D": 2
+          },
+          "4": {
+            "ABC": 2,
+            "BCD": 2,
+            "D": 2
+          }
+        },
+        "ABC": {
+          "0": {
+            "AB": 2,
+            "BCD": 2,
+            "D": 2
+          },
+          "1": {
+            "AB": 3,
+            "BCD": 3,
+            "D": 3
+          },
+          "2": {
+            "AB": 2,
+            "BCD": 2,
+            "D": 2
+          },
+          "3": {
+            "AB": 2,
+            "BCD": 2,
+            "D": 2
+          },
+          "4": {
+            "AB": 3,
+            "BCD": 3,
+            "D": 2
+          },
+          "5": {
+            "AB": 2,
+            "BCD": 2,
+            "D": 2
+          }
+        },
+        "BCD": {
+          "0": {
+            "AB": 2,
+            "ABC": 2,
+            "D": 2
+          },
+          "1": {
+            "AB": 2,
+            "ABC": 3,
+            "D": 3
+          },
+          "2": {
+            "AB": 2,
+            "ABC": 2,
+            "D": 2
+          },
+          "3": {
+            "AB": 3,
+            "ABC": 2,
+            "D": 3
+          },
+          "4": {
+            "AB": 3,
+            "ABC": 3,
+            "D": 3
+          },
+          "5": {
+            "AB": 2,
+            "ABC": 2,
+            "D": 2
+          }
+        },
+        "D": {
+          "-1": {
+            "AB": 2,
+            "ABC": 2,
+            "BCD": 3
+          },
+          "0": {
+            "AB": 3,
+            "ABC": 3,
+            "BCD": 3
+          },
+          "1": {
+            "AB": 2,
+            "ABC": 2,
+            "BCD": 3
+          }
+        }
+      },
+      "nodes": [
+        3,
+        3,
+        4,
+        3,
+        4,
+        3
+      ],
+      "origin_s": 0.5,
+      "results": {
+        "AB+ABC": {
+          "adaptive": 3,
+          "by_root": {
+            "AB": 3,
+            "ABC": 3
+          },
+          "fixed": 3
+        },
+        "AB+ABC+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "AB": 3,
+            "ABC": 3,
+            "BCD": 3
+          },
+          "fixed": 3
+        },
+        "AB+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "AB": 3,
+            "BCD": 3
+          },
+          "fixed": 3
+        },
+        "AB+D": {
+          "adaptive": 3,
+          "by_root": {
+            "AB": 3,
+            "D": 3
+          },
+          "fixed": 3
+        },
+        "AB+D+ABC": {
+          "adaptive": 3,
+          "by_root": {
+            "AB": 3,
+            "ABC": 3,
+            "D": 3
+          },
+          "fixed": 3
+        },
+        "AB+D+ABC+BCD": {
+          "adaptive": 2,
+          "by_root": {
+            "AB": 2,
+            "ABC": 3,
+            "BCD": 3,
+            "D": 3
+          },
+          "fixed": 3
+        },
+        "AB+D+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "AB": 3,
+            "BCD": 3,
+            "D": 3
+          },
+          "fixed": 3
+        },
+        "ABC+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "ABC": 3,
+            "BCD": 3
+          },
+          "fixed": 3
+        },
+        "D+ABC": {
+          "adaptive": 3,
+          "by_root": {
+            "ABC": 3,
+            "D": 3
+          },
+          "fixed": 3
+        },
+        "D+ABC+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "ABC": 3,
+            "BCD": 3,
+            "D": 3
+          },
+          "fixed": 3
+        },
+        "D+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "BCD": 3,
+            "D": 3
+          },
+          "fixed": 3
+        }
+      },
+      "thresholds_s": [
+        2.8,
+        4.4,
+        6.0,
+        7.6,
+        9.2
+      ],
+      "times_s": "23122",
+      "trial": 14761
+    },
+    {
+      "costs": {
+        "AB": {
+          "0": {
+            "ABC": 2,
+            "BCD": 2,
+            "D": 2
+          },
+          "1": {
+            "ABC": 3,
+            "BCD": 2,
+            "D": 3
+          },
+          "2": {
+            "ABC": 2,
+            "BCD": 2,
+            "D": 2
+          },
+          "3": {
+            "ABC": 2,
+            "BCD": 3,
+            "D": 3
+          },
+          "4": {
+            "ABC": 3,
+            "BCD": 3,
+            "D": 2
+          },
+          "5": {
+            "ABC": 2,
+            "BCD": 2,
+            "D": 2
+          }
+        },
+        "ABC": {
+          "1": {
+            "AB": 2,
+            "BCD": 2,
+            "D": 2
+          },
+          "2": {
+            "AB": 3,
+            "BCD": 3,
+            "D": 3
+          },
+          "3": {
+            "AB": 2,
+            "BCD": 2,
+            "D": 2
+          },
+          "4": {
+            "AB": 2,
+            "BCD": 2,
+            "D": 2
+          },
+          "5": {
+            "AB": 3,
+            "BCD": 3,
+            "D": 2
+          },
+          "6": {
+            "AB": 2,
+            "BCD": 2,
+            "D": 2
+          }
+        },
+        "BCD": {
+          "0": {
+            "AB": 2,
+            "ABC": 2,
+            "D": 2
+          },
+          "1": {
+            "AB": 2,
+            "ABC": 3,
+            "D": 3
+          },
+          "2": {
+            "AB": 2,
+            "ABC": 2,
+            "D": 2
+          },
+          "3": {
+            "AB": 3,
+            "ABC": 2,
+            "D": 3
+          },
+          "4": {
+            "AB": 3,
+            "ABC": 3,
+            "D": 3
+          },
+          "5": {
+            "AB": 2,
+            "ABC": 2,
+            "D": 2
+          }
+        },
+        "D": {
+          "-1": {
+            "AB": 2,
+            "ABC": 2,
+            "BCD": 3
+          },
+          "0": {
+            "AB": 3,
+            "ABC": 3,
+            "BCD": 3
+          },
+          "1": {
+            "AB": 2,
+            "ABC": 2,
+            "BCD": 3
+          }
+        }
+      },
+      "nodes": [
+        4,
+        4,
+        3,
+        4,
+        3,
+        4
+      ],
+      "origin_s": 0.5,
+      "results": {
+        "AB+ABC": {
+          "adaptive": 3,
+          "by_root": {
+            "AB": 3,
+            "ABC": 3
+          },
+          "fixed": 3
+        },
+        "AB+ABC+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "AB": 3,
+            "ABC": 3,
+            "BCD": 3
+          },
+          "fixed": 3
+        },
+        "AB+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "AB": 3,
+            "BCD": 3
+          },
+          "fixed": 3
+        },
+        "AB+D": {
+          "adaptive": 3,
+          "by_root": {
+            "AB": 3,
+            "D": 3
+          },
+          "fixed": 3
+        },
+        "AB+D+ABC": {
+          "adaptive": 3,
+          "by_root": {
+            "AB": 3,
+            "ABC": 3,
+            "D": 3
+          },
+          "fixed": 3
+        },
+        "AB+D+ABC+BCD": {
+          "adaptive": 2,
+          "by_root": {
+            "AB": 2,
+            "ABC": 3,
+            "BCD": 3,
+            "D": 3
+          },
+          "fixed": 3
+        },
+        "AB+D+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "AB": 3,
+            "BCD": 3,
+            "D": 3
+          },
+          "fixed": 3
+        },
+        "ABC+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "ABC": 3,
+            "BCD": 3
+          },
+          "fixed": 3
+        },
+        "D+ABC": {
+          "adaptive": 3,
+          "by_root": {
+            "ABC": 3,
+            "D": 3
+          },
+          "fixed": 3
+        },
+        "D+ABC+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "ABC": 3,
+            "BCD": 3,
+            "D": 3
+          },
+          "fixed": 3
+        },
+        "D+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "BCD": 3,
+            "D": 3
+          },
+          "fixed": 3
+        }
+      },
+      "thresholds_s": [
+        3.8,
+        5.4,
+        7.0,
+        8.6,
+        10.2
+      ],
+      "times_s": "33122",
+      "trial": 14935
+    },
+    {
+      "costs": {
+        "A": {
+          "-1": {
+            "BCD": 2,
+            "CDE": 2,
+            "DE": 3
+          },
+          "0": {
+            "BCD": 3,
+            "CDE": 3,
+            "DE": 3
+          },
+          "1": {
+            "BCD": 2,
+            "CDE": 2,
+            "DE": 3
+          }
+        },
+        "BCD": {
+          "0": {
+            "A": 2,
+            "CDE": 2,
+            "DE": 2
+          },
+          "1": {
+            "A": 3,
+            "CDE": 3,
+            "DE": 2
+          },
+          "2": {
+            "A": 2,
+            "CDE": 2,
+            "DE": 2
+          },
+          "3": {
+            "A": 3,
+            "CDE": 2,
+            "DE": 3
+          },
+          "4": {
+            "A": 2,
+            "CDE": 3,
+            "DE": 3
+          },
+          "5": {
+            "A": 2,
+            "CDE": 2,
+            "DE": 2
+          }
+        },
+        "CDE": {
+          "0": {
+            "A": 2,
+            "BCD": 2,
+            "DE": 2
+          },
+          "1": {
+            "A": 3,
+            "BCD": 3,
+            "DE": 3
+          },
+          "2": {
+            "A": 2,
+            "BCD": 2,
+            "DE": 2
+          },
+          "3": {
+            "A": 2,
+            "BCD": 2,
+            "DE": 2
+          },
+          "4": {
+            "A": 2,
+            "BCD": 3,
+            "DE": 3
+          },
+          "5": {
+            "A": 2,
+            "BCD": 2,
+            "DE": 2
+          }
+        },
+        "DE": {
+          "-1": {
+            "A": 3,
+            "BCD": 2,
+            "CDE": 3
+          },
+          "0": {
+            "A": 3,
+            "BCD": 2,
+            "CDE": 3
+          },
+          "1": {
+            "A": 3,
+            "BCD": 3,
+            "CDE": 2
+          },
+          "2": {
+            "A": 3,
+            "BCD": 3,
+            "CDE": 3
+          },
+          "3": {
+            "A": 3,
+            "BCD": 2,
+            "CDE": 3
+          }
+        }
+      },
+      "nodes": [
+        3,
+        4,
+        3,
+        4,
+        3,
+        3
+      ],
+      "origin_s": 0.5,
+      "results": {
+        "A+CDE": {
+          "adaptive": 3,
+          "by_root": {
+            "A": 3,
+            "CDE": 3
+          },
+          "fixed": 3
+        },
+        "A+DE": {
+          "adaptive": 3,
+          "by_root": {
+            "A": 3,
+            "DE": 3
+          },
+          "fixed": 3
+        },
+        "A+DE+CDE": {
+          "adaptive": 3,
+          "by_root": {
+            "A": 3,
+            "CDE": 3,
+            "DE": 3
+          },
+          "fixed": 3
+        },
+        "BCD+A": {
+          "adaptive": 3,
+          "by_root": {
+            "A": 3,
+            "BCD": 3
+          },
+          "fixed": 3
+        },
+        "BCD+A+CDE": {
+          "adaptive": 3,
+          "by_root": {
+            "A": 3,
+            "BCD": 3,
+            "CDE": 3
+          },
+          "fixed": 3
+        },
+        "BCD+A+DE": {
+          "adaptive": 3,
+          "by_root": {
+            "A": 3,
+            "BCD": 3,
+            "DE": 3
+          },
+          "fixed": 3
+        },
+        "BCD+A+DE+CDE": {
+          "adaptive": 2,
+          "by_root": {
+            "A": 3,
+            "BCD": 2,
+            "CDE": 3,
+            "DE": 3
+          },
+          "fixed": 3
+        },
+        "BCD+CDE": {
+          "adaptive": 3,
+          "by_root": {
+            "BCD": 3,
+            "CDE": 3
+          },
+          "fixed": 3
+        },
+        "BCD+DE": {
+          "adaptive": 3,
+          "by_root": {
+            "BCD": 3,
+            "DE": 3
+          },
+          "fixed": 3
+        },
+        "BCD+DE+CDE": {
+          "adaptive": 3,
+          "by_root": {
+            "BCD": 3,
+            "CDE": 3,
+            "DE": 3
+          },
+          "fixed": 3
+        },
+        "DE+CDE": {
+          "adaptive": 3,
+          "by_root": {
+            "CDE": 3,
+            "DE": 3
+          },
+          "fixed": 3
+        }
+      },
+      "thresholds_s": [
+        2.8,
+        4.4,
+        6.0,
+        7.6,
+        9.2
+      ],
+      "times_s": "22222",
+      "trial": 15509
+    },
+    {
+      "costs": {
+        "AB": {
+          "-1": {
+            "ABC": 3,
+            "BCD": 2,
+            "E": 3
+          },
+          "0": {
+            "ABC": 3,
+            "BCD": 2,
+            "E": 3
+          },
+          "1": {
+            "ABC": 2,
+            "BCD": 3,
+            "E": 3
+          },
+          "2": {
+            "ABC": 3,
+            "BCD": 3,
+            "E": 3
+          },
+          "3": {
+            "ABC": 3,
+            "BCD": 2,
+            "E": 3
+          }
+        },
+        "ABC": {
+          "0": {
+            "AB": 2,
+            "BCD": 2,
+            "E": 2
+          },
+          "1": {
+            "AB": 3,
+            "BCD": 3,
+            "E": 3
+          },
+          "2": {
+            "AB": 2,
+            "BCD": 2,
+            "E": 2
+          },
+          "3": {
+            "AB": 2,
+            "BCD": 2,
+            "E": 2
+          },
+          "4": {
+            "AB": 3,
+            "BCD": 3,
+            "E": 2
+          },
+          "5": {
+            "AB": 2,
+            "BCD": 2,
+            "E": 2
+          }
+        },
+        "BCD": {
+          "0": {
+            "AB": 2,
+            "ABC": 2,
+            "E": 2
+          },
+          "1": {
+            "AB": 2,
+            "ABC": 3,
+            "E": 3
+          },
+          "2": {
+            "AB": 2,
+            "ABC": 2,
+            "E": 2
+          },
+          "3": {
+            "AB": 3,
+            "ABC": 2,
+            "E": 3
+          },
+          "4": {
+            "AB": 3,
+            "ABC": 3,
+            "E": 2
+          },
+          "5": {
+            "AB": 2,
+            "ABC": 2,
+            "E": 2
+          }
+        },
+        "E": {
+          "-1": {
+            "AB": 3,
+            "ABC": 2,
+            "BCD": 2
+          },
+          "0": {
+            "AB": 3,
+            "ABC": 3,
+            "BCD": 3
+          },
+          "1": {
+            "AB": 3,
+            "ABC": 2,
+            "BCD": 2
+          }
+        }
+      },
+      "nodes": [
+        3,
+        3,
+        4,
+        3,
+        4,
+        3
+      ],
+      "origin_s": 0.5,
+      "results": {
+        "AB+ABC": {
+          "adaptive": 3,
+          "by_root": {
+            "AB": 3,
+            "ABC": 3
+          },
+          "fixed": 3
+        },
+        "BCD+AB": {
+          "adaptive": 3,
+          "by_root": {
+            "AB": 3,
+            "BCD": 3
+          },
+          "fixed": 3
+        },
+        "BCD+AB+ABC": {
+          "adaptive": 3,
+          "by_root": {
+            "AB": 3,
+            "ABC": 3,
+            "BCD": 3
+          },
+          "fixed": 3
+        },
+        "BCD+ABC": {
+          "adaptive": 3,
+          "by_root": {
+            "ABC": 3,
+            "BCD": 3
+          },
+          "fixed": 3
+        },
+        "BCD+E": {
+          "adaptive": 3,
+          "by_root": {
+            "BCD": 3,
+            "E": 3
+          },
+          "fixed": 3
+        },
+        "BCD+E+AB": {
+          "adaptive": 3,
+          "by_root": {
+            "AB": 3,
+            "BCD": 3,
+            "E": 3
+          },
+          "fixed": 3
+        },
+        "BCD+E+AB+ABC": {
+          "adaptive": 2,
+          "by_root": {
+            "AB": 3,
+            "ABC": 3,
+            "BCD": 2,
+            "E": 3
+          },
+          "fixed": 3
+        },
+        "BCD+E+ABC": {
+          "adaptive": 3,
+          "by_root": {
+            "ABC": 3,
+            "BCD": 3,
+            "E": 3
+          },
+          "fixed": 3
+        },
+        "E+AB": {
+          "adaptive": 3,
+          "by_root": {
+            "AB": 3,
+            "E": 3
+          },
+          "fixed": 3
+        },
+        "E+AB+ABC": {
+          "adaptive": 3,
+          "by_root": {
+            "AB": 3,
+            "ABC": 3,
+            "E": 3
+          },
+          "fixed": 3
+        },
+        "E+ABC": {
+          "adaptive": 3,
+          "by_root": {
+            "ABC": 3,
+            "E": 3
+          },
+          "fixed": 3
+        }
+      },
+      "thresholds_s": [
+        2.8,
+        4.4,
+        6.0,
+        7.6,
+        9.2
+      ],
+      "times_s": "22222",
+      "trial": 15529
+    },
+    {
+      "costs": {
+        "ABC": {
+          "0": {
+            "BCD": 2,
+            "CD": 2,
+            "E": 2
+          },
+          "1": {
+            "BCD": 3,
+            "CD": 2,
+            "E": 3
+          },
+          "2": {
+            "BCD": 2,
+            "CD": 2,
+            "E": 2
+          },
+          "3": {
+            "BCD": 2,
+            "CD": 3,
+            "E": 3
+          },
+          "4": {
+            "BCD": 3,
+            "CD": 3,
+            "E": 2
+          },
+          "5": {
+            "BCD": 2,
+            "CD": 2,
+            "E": 2
+          }
+        },
+        "BCD": {
+          "0": {
+            "ABC": 2,
+            "CD": 2,
+            "E": 2
+          },
+          "1": {
+            "ABC": 3,
+            "CD": 3,
+            "E": 3
+          },
+          "2": {
+            "ABC": 2,
+            "CD": 2,
+            "E": 2
+          },
+          "3": {
+            "ABC": 2,
+            "CD": 2,
+            "E": 2
+          },
+          "4": {
+            "ABC": 3,
+            "CD": 3,
+            "E": 2
+          },
+          "5": {
+            "ABC": 2,
+            "CD": 2,
+            "E": 2
+          }
+        },
+        "CD": {
+          "-1": {
+            "ABC": 2,
+            "BCD": 3,
+            "E": 3
+          },
+          "0": {
+            "ABC": 2,
+            "BCD": 3,
+            "E": 3
+          },
+          "1": {
+            "ABC": 3,
+            "BCD": 2,
+            "E": 3
+          },
+          "2": {
+            "ABC": 3,
+            "BCD": 3,
+            "E": 3
+          },
+          "3": {
+            "ABC": 2,
+            "BCD": 3,
+            "E": 3
+          }
+        },
+        "E": {
+          "-1": {
+            "ABC": 2,
+            "BCD": 2,
+            "CD": 3
+          },
+          "0": {
+            "ABC": 3,
+            "BCD": 3,
+            "CD": 3
+          },
+          "1": {
+            "ABC": 2,
+            "BCD": 2,
+            "CD": 3
+          }
+        }
+      },
+      "nodes": [
+        4,
+        3,
+        4,
+        3,
+        3,
+        4
+      ],
+      "origin_s": 0.5,
+      "results": {
+        "ABC+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "ABC": 3,
+            "BCD": 3
+          },
+          "fixed": 3
+        },
+        "ABC+CD": {
+          "adaptive": 3,
+          "by_root": {
+            "ABC": 3,
+            "CD": 3
+          },
+          "fixed": 3
+        },
+        "ABC+CD+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "ABC": 3,
+            "BCD": 3,
+            "CD": 3
+          },
+          "fixed": 3
+        },
+        "ABC+E": {
+          "adaptive": 3,
+          "by_root": {
+            "ABC": 3,
+            "E": 3
+          },
+          "fixed": 3
+        },
+        "ABC+E+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "ABC": 3,
+            "BCD": 3,
+            "E": 3
+          },
+          "fixed": 3
+        },
+        "ABC+E+CD": {
+          "adaptive": 3,
+          "by_root": {
+            "ABC": 3,
+            "CD": 3,
+            "E": 3
+          },
+          "fixed": 3
+        },
+        "ABC+E+CD+BCD": {
+          "adaptive": 2,
+          "by_root": {
+            "ABC": 2,
+            "BCD": 3,
+            "CD": 3,
+            "E": 3
+          },
+          "fixed": 3
+        },
+        "CD+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "BCD": 3,
+            "CD": 3
+          },
+          "fixed": 3
+        },
+        "E+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "BCD": 3,
+            "E": 3
+          },
+          "fixed": 3
+        },
+        "E+CD": {
+          "adaptive": 3,
+          "by_root": {
+            "CD": 3,
+            "E": 3
+          },
+          "fixed": 3
+        },
+        "E+CD+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "BCD": 3,
+            "CD": 3,
+            "E": 3
+          },
+          "fixed": 3
+        }
+      },
+      "thresholds_s": [
+        2.8,
+        4.4,
+        6.0,
+        7.6,
+        9.2
+      ],
+      "times_s": "22222",
+      "trial": 15563
+    },
+    {
+      "costs": {
+        "A": {
+          "-1": {
+            "BC": 3,
+            "BCD": 2,
+            "CDE": 2
+          },
+          "0": {
+            "BC": 3,
+            "BCD": 3,
+            "CDE": 3
+          },
+          "1": {
+            "BC": 3,
+            "BCD": 2,
+            "CDE": 2
+          }
+        },
+        "BC": {
+          "-1": {
+            "A": 3,
+            "BCD": 3,
+            "CDE": 2
+          },
+          "0": {
+            "A": 3,
+            "BCD": 3,
+            "CDE": 2
+          },
+          "1": {
+            "A": 3,
+            "BCD": 2,
+            "CDE": 3
+          },
+          "2": {
+            "A": 3,
+            "BCD": 3,
+            "CDE": 3
+          },
+          "3": {
+            "A": 3,
+            "BCD": 3,
+            "CDE": 2
+          }
+        },
+        "BCD": {
+          "0": {
+            "A": 2,
+            "BC": 2,
+            "CDE": 2
+          },
+          "1": {
+            "A": 3,
+            "BC": 3,
+            "CDE": 3
+          },
+          "2": {
+            "A": 2,
+            "BC": 2,
+            "CDE": 2
+          },
+          "3": {
+            "A": 2,
+            "BC": 2,
+            "CDE": 2
+          },
+          "4": {
+            "A": 2,
+            "BC": 3,
+            "CDE": 3
+          },
+          "5": {
+            "A": 2,
+            "BC": 2,
+            "CDE": 2
+          }
+        },
+        "CDE": {
+          "0": {
+            "A": 2,
+            "BC": 2,
+            "BCD": 2
+          },
+          "1": {
+            "A": 3,
+            "BC": 2,
+            "BCD": 3
+          },
+          "2": {
+            "A": 2,
+            "BC": 2,
+            "BCD": 2
+          },
+          "3": {
+            "A": 3,
+            "BC": 3,
+            "BCD": 2
+          },
+          "4": {
+            "A": 2,
+            "BC": 3,
+            "BCD": 3
+          },
+          "5": {
+            "A": 2,
+            "BC": 2,
+            "BCD": 2
+          }
+        }
+      },
+      "nodes": [
+        4,
+        3,
+        3,
+        4,
+        3,
+        4
+      ],
+      "origin_s": 0.5,
+      "results": {
+        "A+BC": {
+          "adaptive": 3,
+          "by_root": {
+            "A": 3,
+            "BC": 3
+          },
+          "fixed": 3
+        },
+        "A+BC+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "A": 3,
+            "BC": 3,
+            "BCD": 3
+          },
+          "fixed": 3
+        },
+        "A+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "A": 3,
+            "BCD": 3
+          },
+          "fixed": 3
+        },
+        "BC+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "BC": 3,
+            "BCD": 3
+          },
+          "fixed": 3
+        },
+        "CDE+A": {
+          "adaptive": 3,
+          "by_root": {
+            "A": 3,
+            "CDE": 3
+          },
+          "fixed": 3
+        },
+        "CDE+A+BC": {
+          "adaptive": 3,
+          "by_root": {
+            "A": 3,
+            "BC": 3,
+            "CDE": 3
+          },
+          "fixed": 3
+        },
+        "CDE+A+BC+BCD": {
+          "adaptive": 2,
+          "by_root": {
+            "A": 3,
+            "BC": 3,
+            "BCD": 3,
+            "CDE": 2
+          },
+          "fixed": 3
+        },
+        "CDE+A+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "A": 3,
+            "BCD": 3,
+            "CDE": 3
+          },
+          "fixed": 3
+        },
+        "CDE+BC": {
+          "adaptive": 3,
+          "by_root": {
+            "BC": 3,
+            "CDE": 3
+          },
+          "fixed": 3
+        },
+        "CDE+BC+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "BC": 3,
+            "BCD": 3,
+            "CDE": 3
+          },
+          "fixed": 3
+        },
+        "CDE+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "BCD": 3,
+            "CDE": 3
+          },
+          "fixed": 3
+        }
+      },
+      "thresholds_s": [
+        2.8,
+        4.4,
+        6.0,
+        7.6,
+        9.2
+      ],
+      "times_s": "22222",
+      "trial": 15571
+    },
+    {
+      "costs": {
+        "AB": {
+          "0": {
+            "ABC": 3,
+            "BCD": 2,
+            "E": 3
+          },
+          "1": {
+            "ABC": 3,
+            "BCD": 2,
+            "E": 3
+          },
+          "2": {
+            "ABC": 2,
+            "BCD": 3,
+            "E": 3
+          },
+          "3": {
+            "ABC": 3,
+            "BCD": 3,
+            "E": 3
+          },
+          "4": {
+            "ABC": 3,
+            "BCD": 2,
+            "E": 3
+          }
+        },
+        "ABC": {
+          "1": {
+            "AB": 2,
+            "BCD": 2,
+            "E": 2
+          },
+          "2": {
+            "AB": 3,
+            "BCD": 3,
+            "E": 3
+          },
+          "3": {
+            "AB": 2,
+            "BCD": 2,
+            "E": 2
+          },
+          "4": {
+            "AB": 2,
+            "BCD": 2,
+            "E": 2
+          },
+          "5": {
+            "AB": 3,
+            "BCD": 3,
+            "E": 2
+          },
+          "6": {
+            "AB": 2,
+            "BCD": 2,
+            "E": 2
+          }
+        },
+        "BCD": {
+          "0": {
+            "AB": 2,
+            "ABC": 2,
+            "E": 2
+          },
+          "1": {
+            "AB": 2,
+            "ABC": 3,
+            "E": 3
+          },
+          "2": {
+            "AB": 2,
+            "ABC": 2,
+            "E": 2
+          },
+          "3": {
+            "AB": 3,
+            "ABC": 2,
+            "E": 3
+          },
+          "4": {
+            "AB": 3,
+            "ABC": 3,
+            "E": 2
+          },
+          "5": {
+            "AB": 2,
+            "ABC": 2,
+            "E": 2
+          }
+        },
+        "E": {
+          "-1": {
+            "AB": 3,
+            "ABC": 2,
+            "BCD": 2
+          },
+          "0": {
+            "AB": 3,
+            "ABC": 3,
+            "BCD": 3
+          },
+          "1": {
+            "AB": 3,
+            "ABC": 2,
+            "BCD": 2
+          }
+        }
+      },
+      "nodes": [
+        4,
+        4,
+        3,
+        4,
+        3,
+        4
+      ],
+      "origin_s": 0.5,
+      "results": {
+        "AB+ABC": {
+          "adaptive": 3,
+          "by_root": {
+            "AB": 3,
+            "ABC": 3
+          },
+          "fixed": 3
+        },
+        "BCD+AB": {
+          "adaptive": 3,
+          "by_root": {
+            "AB": 3,
+            "BCD": 3
+          },
+          "fixed": 3
+        },
+        "BCD+AB+ABC": {
+          "adaptive": 3,
+          "by_root": {
+            "AB": 3,
+            "ABC": 3,
+            "BCD": 3
+          },
+          "fixed": 3
+        },
+        "BCD+ABC": {
+          "adaptive": 3,
+          "by_root": {
+            "ABC": 3,
+            "BCD": 3
+          },
+          "fixed": 3
+        },
+        "BCD+E": {
+          "adaptive": 3,
+          "by_root": {
+            "BCD": 3,
+            "E": 3
+          },
+          "fixed": 3
+        },
+        "BCD+E+AB": {
+          "adaptive": 3,
+          "by_root": {
+            "AB": 3,
+            "BCD": 3,
+            "E": 3
+          },
+          "fixed": 3
+        },
+        "BCD+E+AB+ABC": {
+          "adaptive": 2,
+          "by_root": {
+            "AB": 3,
+            "ABC": 3,
+            "BCD": 2,
+            "E": 3
+          },
+          "fixed": 3
+        },
+        "BCD+E+ABC": {
+          "adaptive": 3,
+          "by_root": {
+            "ABC": 3,
+            "BCD": 3,
+            "E": 3
+          },
+          "fixed": 3
+        },
+        "E+AB": {
+          "adaptive": 3,
+          "by_root": {
+            "AB": 3,
+            "E": 3
+          },
+          "fixed": 3
+        },
+        "E+AB+ABC": {
+          "adaptive": 3,
+          "by_root": {
+            "AB": 3,
+            "ABC": 3,
+            "E": 3
+          },
+          "fixed": 3
+        },
+        "E+ABC": {
+          "adaptive": 3,
+          "by_root": {
+            "ABC": 3,
+            "E": 3
+          },
+          "fixed": 3
+        }
+      },
+      "thresholds_s": [
+        3.8,
+        5.4,
+        7.0,
+        8.6,
+        10.2
+      ],
+      "times_s": "32222",
+      "trial": 15703
+    },
+    {
+      "costs": {
+        "A": {
+          "-1": {
+            "BC": 3,
+            "BCD": 2,
+            "CDE": 2
+          },
+          "0": {
+            "BC": 3,
+            "BCD": 3,
+            "CDE": 3
+          },
+          "1": {
+            "BC": 3,
+            "BCD": 2,
+            "CDE": 2
+          }
+        },
+        "BC": {
+          "0": {
+            "A": 3,
+            "BCD": 3,
+            "CDE": 2
+          },
+          "1": {
+            "A": 3,
+            "BCD": 3,
+            "CDE": 2
+          },
+          "2": {
+            "A": 3,
+            "BCD": 2,
+            "CDE": 3
+          },
+          "3": {
+            "A": 3,
+            "BCD": 3,
+            "CDE": 3
+          },
+          "4": {
+            "A": 3,
+            "BCD": 3,
+            "CDE": 2
+          }
+        },
+        "BCD": {
+          "1": {
+            "A": 2,
+            "BC": 2,
+            "CDE": 2
+          },
+          "2": {
+            "A": 3,
+            "BC": 3,
+            "CDE": 3
+          },
+          "3": {
+            "A": 2,
+            "BC": 2,
+            "CDE": 2
+          },
+          "4": {
+            "A": 2,
+            "BC": 2,
+            "CDE": 2
+          },
+          "5": {
+            "A": 2,
+            "BC": 3,
+            "CDE": 3
+          },
+          "6": {
+            "A": 2,
+            "BC": 2,
+            "CDE": 2
+          }
+        },
+        "CDE": {
+          "0": {
+            "A": 2,
+            "BC": 2,
+            "BCD": 2
+          },
+          "1": {
+            "A": 3,
+            "BC": 2,
+            "BCD": 3
+          },
+          "2": {
+            "A": 2,
+            "BC": 2,
+            "BCD": 2
+          },
+          "3": {
+            "A": 3,
+            "BC": 3,
+            "BCD": 2
+          },
+          "4": {
+            "A": 2,
+            "BC": 3,
+            "BCD": 3
+          },
+          "5": {
+            "A": 2,
+            "BC": 2,
+            "BCD": 2
+          }
+        }
+      },
+      "nodes": [
+        3,
+        4,
+        4,
+        3,
+        4,
+        3
+      ],
+      "origin_s": 0.5,
+      "results": {
+        "A+BC": {
+          "adaptive": 3,
+          "by_root": {
+            "A": 3,
+            "BC": 3
+          },
+          "fixed": 3
+        },
+        "A+BC+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "A": 3,
+            "BC": 3,
+            "BCD": 3
+          },
+          "fixed": 3
+        },
+        "A+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "A": 3,
+            "BCD": 3
+          },
+          "fixed": 3
+        },
+        "BC+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "BC": 3,
+            "BCD": 3
+          },
+          "fixed": 3
+        },
+        "CDE+A": {
+          "adaptive": 3,
+          "by_root": {
+            "A": 3,
+            "CDE": 3
+          },
+          "fixed": 3
+        },
+        "CDE+A+BC": {
+          "adaptive": 3,
+          "by_root": {
+            "A": 3,
+            "BC": 3,
+            "CDE": 3
+          },
+          "fixed": 3
+        },
+        "CDE+A+BC+BCD": {
+          "adaptive": 2,
+          "by_root": {
+            "A": 3,
+            "BC": 3,
+            "BCD": 3,
+            "CDE": 2
+          },
+          "fixed": 3
+        },
+        "CDE+A+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "A": 3,
+            "BCD": 3,
+            "CDE": 3
+          },
+          "fixed": 3
+        },
+        "CDE+BC": {
+          "adaptive": 3,
+          "by_root": {
+            "BC": 3,
+            "CDE": 3
+          },
+          "fixed": 3
+        },
+        "CDE+BC+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "BC": 3,
+            "BCD": 3,
+            "CDE": 3
+          },
+          "fixed": 3
+        },
+        "CDE+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "BCD": 3,
+            "CDE": 3
+          },
+          "fixed": 3
+        }
+      },
+      "thresholds_s": [
+        3.8,
+        5.4,
+        7.0,
+        8.6,
+        10.2
+      ],
+      "times_s": "23222",
+      "trial": 15917
+    },
+    {
+      "costs": {
+        "A": {
+          "-1": {
+            "ABC": 3,
+            "BCD": 2,
+            "CD": 2
+          },
+          "0": {
+            "ABC": 3,
+            "BCD": 3,
+            "CD": 3
+          },
+          "1": {
+            "ABC": 3,
+            "BCD": 2,
+            "CD": 2
+          }
+        },
+        "ABC": {
+          "0": {
+            "A": 2,
+            "BCD": 2,
+            "CD": 2
+          },
+          "1": {
+            "A": 3,
+            "BCD": 3,
+            "CD": 2
+          },
+          "2": {
+            "A": 2,
+            "BCD": 2,
+            "CD": 2
+          },
+          "3": {
+            "A": 3,
+            "BCD": 2,
+            "CD": 3
+          },
+          "4": {
+            "A": 3,
+            "BCD": 3,
+            "CD": 3
+          },
+          "5": {
+            "A": 2,
+            "BCD": 2,
+            "CD": 2
+          }
+        },
+        "BCD": {
+          "0": {
+            "A": 2,
+            "ABC": 2,
+            "CD": 2
+          },
+          "1": {
+            "A": 3,
+            "ABC": 3,
+            "CD": 3
+          },
+          "2": {
+            "A": 2,
+            "ABC": 2,
+            "CD": 2
+          },
+          "3": {
+            "A": 2,
+            "ABC": 2,
+            "CD": 2
+          },
+          "4": {
+            "A": 2,
+            "ABC": 3,
+            "CD": 3
+          },
+          "5": {
+            "A": 2,
+            "ABC": 2,
+            "CD": 2
+          }
+        },
+        "CD": {
+          "-1": {
+            "A": 2,
+            "ABC": 2,
+            "BCD": 2
+          },
+          "0": {
+            "A": 3,
+            "ABC": 2,
+            "BCD": 3
+          },
+          "1": {
+            "A": 2,
+            "ABC": 2,
+            "BCD": 2
+          },
+          "2": {
+            "A": 3,
+            "ABC": 3,
+            "BCD": 2
+          },
+          "3": {
+            "A": 2,
+            "ABC": 3,
+            "BCD": 3
+          },
+          "4": {
+            "A": 2,
+            "ABC": 2,
+            "BCD": 2
+          }
+        }
+      },
+      "nodes": [
+        4,
+        3,
+        4,
+        3,
+        3,
+        4
+      ],
+      "origin_s": 0.5,
+      "results": {
+        "A+ABC": {
+          "adaptive": 3,
+          "by_root": {
+            "A": 3,
+            "ABC": 3
+          },
+          "fixed": 3
+        },
+        "A+ABC+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "A": 3,
+            "ABC": 3,
+            "BCD": 3
+          },
+          "fixed": 3
+        },
+        "A+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "A": 3,
+            "BCD": 3
+          },
+          "fixed": 3
+        },
+        "ABC+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "ABC": 3,
+            "BCD": 3
+          },
+          "fixed": 3
+        },
+        "CD+A": {
+          "adaptive": 3,
+          "by_root": {
+            "A": 3,
+            "CD": 3
+          },
+          "fixed": 3
+        },
+        "CD+A+ABC": {
+          "adaptive": 3,
+          "by_root": {
+            "A": 3,
+            "ABC": 3,
+            "CD": 3
+          },
+          "fixed": 3
+        },
+        "CD+A+ABC+BCD": {
+          "adaptive": 2,
+          "by_root": {
+            "A": 3,
+            "ABC": 3,
+            "BCD": 3,
+            "CD": 2
+          },
+          "fixed": 3
+        },
+        "CD+A+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "A": 3,
+            "BCD": 3,
+            "CD": 3
+          },
+          "fixed": 3
+        },
+        "CD+ABC": {
+          "adaptive": 3,
+          "by_root": {
+            "ABC": 3,
+            "CD": 3
+          },
+          "fixed": 3
+        },
+        "CD+ABC+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "ABC": 3,
+            "BCD": 3,
+            "CD": 3
+          },
+          "fixed": 3
+        },
+        "CD+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "BCD": 3,
+            "CD": 3
+          },
+          "fixed": 3
+        }
+      },
+      "thresholds_s": [
+        2.8,
+        4.4,
+        6.0,
+        7.6,
+        9.2
+      ],
+      "times_s": "21322",
+      "trial": 16331
+    },
+    {
+      "costs": {
+        "A": {
+          "-1": {
+            "BCD": 2,
+            "CDE": 2,
+            "DE": 2
+          },
+          "0": {
+            "BCD": 3,
+            "CDE": 3,
+            "DE": 3
+          },
+          "1": {
+            "BCD": 2,
+            "CDE": 2,
+            "DE": 2
+          }
+        },
+        "BCD": {
+          "0": {
+            "A": 2,
+            "CDE": 2,
+            "DE": 2
+          },
+          "1": {
+            "A": 3,
+            "CDE": 3,
+            "DE": 2
+          },
+          "2": {
+            "A": 2,
+            "CDE": 2,
+            "DE": 2
+          },
+          "3": {
+            "A": 3,
+            "CDE": 2,
+            "DE": 3
+          },
+          "4": {
+            "A": 2,
+            "CDE": 3,
+            "DE": 3
+          },
+          "5": {
+            "A": 2,
+            "CDE": 2,
+            "DE": 2
+          }
+        },
+        "CDE": {
+          "0": {
+            "A": 2,
+            "BCD": 2,
+            "DE": 2
+          },
+          "1": {
+            "A": 3,
+            "BCD": 3,
+            "DE": 3
+          },
+          "2": {
+            "A": 2,
+            "BCD": 2,
+            "DE": 2
+          },
+          "3": {
+            "A": 2,
+            "BCD": 2,
+            "DE": 2
+          },
+          "4": {
+            "A": 2,
+            "BCD": 3,
+            "DE": 3
+          },
+          "5": {
+            "A": 2,
+            "BCD": 2,
+            "DE": 2
+          }
+        },
+        "DE": {
+          "-1": {
+            "A": 2,
+            "BCD": 2,
+            "CDE": 2
+          },
+          "0": {
+            "A": 3,
+            "BCD": 2,
+            "CDE": 3
+          },
+          "1": {
+            "A": 2,
+            "BCD": 2,
+            "CDE": 2
+          },
+          "2": {
+            "A": 3,
+            "BCD": 3,
+            "CDE": 2
+          },
+          "3": {
+            "A": 2,
+            "BCD": 3,
+            "CDE": 3
+          },
+          "4": {
+            "A": 2,
+            "BCD": 2,
+            "CDE": 2
+          }
+        }
+      },
+      "nodes": [
+        3,
+        4,
+        3,
+        4,
+        3,
+        3
+      ],
+      "origin_s": 0.5,
+      "results": {
+        "A+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "A": 3,
+            "BCD": 3
+          },
+          "fixed": 3
+        },
+        "A+BCD+CDE": {
+          "adaptive": 3,
+          "by_root": {
+            "A": 3,
+            "BCD": 3,
+            "CDE": 3
+          },
+          "fixed": 3
+        },
+        "A+CDE": {
+          "adaptive": 3,
+          "by_root": {
+            "A": 3,
+            "CDE": 3
+          },
+          "fixed": 3
+        },
+        "BCD+CDE": {
+          "adaptive": 3,
+          "by_root": {
+            "BCD": 3,
+            "CDE": 3
+          },
+          "fixed": 3
+        },
+        "DE+A": {
+          "adaptive": 3,
+          "by_root": {
+            "A": 3,
+            "DE": 3
+          },
+          "fixed": 3
+        },
+        "DE+A+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "A": 3,
+            "BCD": 3,
+            "DE": 3
+          },
+          "fixed": 3
+        },
+        "DE+A+BCD+CDE": {
+          "adaptive": 2,
+          "by_root": {
+            "A": 3,
+            "BCD": 2,
+            "CDE": 3,
+            "DE": 2
+          },
+          "fixed": 3
+        },
+        "DE+A+CDE": {
+          "adaptive": 3,
+          "by_root": {
+            "A": 3,
+            "CDE": 3,
+            "DE": 3
+          },
+          "fixed": 3
+        },
+        "DE+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "BCD": 3,
+            "DE": 3
+          },
+          "fixed": 3
+        },
+        "DE+BCD+CDE": {
+          "adaptive": 3,
+          "by_root": {
+            "BCD": 3,
+            "CDE": 3,
+            "DE": 3
+          },
+          "fixed": 3
+        },
+        "DE+CDE": {
+          "adaptive": 3,
+          "by_root": {
+            "CDE": 3,
+            "DE": 3
+          },
+          "fixed": 3
+        }
+      },
+      "thresholds_s": [
+        2.8,
+        4.4,
+        6.0,
+        7.6,
+        9.2
+      ],
+      "times_s": "22132",
+      "trial": 17813
+    },
+    {
+      "costs": {
+        "A": {
+          "-1": {
+            "ABC": 3,
+            "BCD": 2,
+            "CD": 2
+          },
+          "0": {
+            "ABC": 4,
+            "BCD": 3,
+            "CD": 3
+          },
+          "1": {
+            "ABC": 4,
+            "BCD": 2,
+            "CD": 2
+          }
+        },
+        "ABC": {
+          "0": {
+            "A": 3,
+            "BCD": 2,
+            "CD": 2
+          },
+          "1": {
+            "A": 3,
+            "BCD": 3,
+            "CD": 2
+          },
+          "2": {
+            "A": 3,
+            "BCD": 2,
+            "CD": 3
+          },
+          "3": {
+            "A": 4,
+            "BCD": 3,
+            "CD": 3
+          },
+          "4": {
+            "A": 3,
+            "BCD": 2,
+            "CD": 2
+          }
+        },
+        "BCD": {
+          "0": {
+            "A": 2,
+            "ABC": 2,
+            "CD": 2
+          },
+          "1": {
+            "A": 3,
+            "ABC": 3,
+            "CD": 3
+          },
+          "2": {
+            "A": 2,
+            "ABC": 2,
+            "CD": 2
+          },
+          "3": {
+            "A": 2,
+            "ABC": 2,
+            "CD": 2
+          },
+          "4": {
+            "A": 2,
+            "ABC": 3,
+            "CD": 3
+          },
+          "5": {
+            "A": 2,
+            "ABC": 2,
+            "CD": 2
+          }
+        },
+        "CD": {
+          "-1": {
+            "A": 2,
+            "ABC": 2,
+            "BCD": 2
+          },
+          "0": {
+            "A": 3,
+            "ABC": 2,
+            "BCD": 3
+          },
+          "1": {
+            "A": 2,
+            "ABC": 2,
+            "BCD": 2
+          },
+          "2": {
+            "A": 3,
+            "ABC": 3,
+            "BCD": 2
+          },
+          "3": {
+            "A": 2,
+            "ABC": 3,
+            "BCD": 3
+          },
+          "4": {
+            "A": 2,
+            "ABC": 2,
+            "BCD": 2
+          }
+        }
+      },
+      "nodes": [
+        4,
+        3,
+        4,
+        3,
+        3,
+        4
+      ],
+      "origin_s": 0.5,
+      "results": {
+        "A+ABC": {
+          "adaptive": 4,
+          "by_root": {
+            "A": 4,
+            "ABC": 4
+          },
+          "fixed": 4
+        },
+        "A+ABC+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "A": 3,
+            "ABC": 3,
+            "BCD": 3
+          },
+          "fixed": 3
+        },
+        "A+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "A": 3,
+            "BCD": 3
+          },
+          "fixed": 3
+        },
+        "ABC+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "ABC": 3,
+            "BCD": 3
+          },
+          "fixed": 3
+        },
+        "CD+A": {
+          "adaptive": 3,
+          "by_root": {
+            "A": 3,
+            "CD": 3
+          },
+          "fixed": 3
+        },
+        "CD+A+ABC": {
+          "adaptive": 3,
+          "by_root": {
+            "A": 3,
+            "ABC": 3,
+            "CD": 3
+          },
+          "fixed": 3
+        },
+        "CD+A+ABC+BCD": {
+          "adaptive": 2,
+          "by_root": {
+            "A": 3,
+            "ABC": 3,
+            "BCD": 3,
+            "CD": 2
+          },
+          "fixed": 3
+        },
+        "CD+A+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "A": 3,
+            "BCD": 3,
+            "CD": 3
+          },
+          "fixed": 3
+        },
+        "CD+ABC": {
+          "adaptive": 3,
+          "by_root": {
+            "ABC": 3,
+            "CD": 3
+          },
+          "fixed": 3
+        },
+        "CD+ABC+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "ABC": 3,
+            "BCD": 3,
+            "CD": 3
+          },
+          "fixed": 3
+        },
+        "CD+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "BCD": 3,
+            "CD": 3
+          },
+          "fixed": 3
+        }
+      },
+      "thresholds_s": [
+        2.8,
+        4.4,
+        6.0,
+        7.6,
+        9.2
+      ],
+      "times_s": "21232",
+      "trial": 18635
+    },
+    {
+      "costs": {
+        "ABC": {
+          "0": {
+            "BCD": 2,
+            "CD": 2,
+            "E": 2
+          },
+          "1": {
+            "BCD": 3,
+            "CD": 2,
+            "E": 3
+          },
+          "2": {
+            "BCD": 2,
+            "CD": 2,
+            "E": 2
+          },
+          "3": {
+            "BCD": 2,
+            "CD": 3,
+            "E": 3
+          },
+          "4": {
+            "BCD": 3,
+            "CD": 3,
+            "E": 2
+          },
+          "5": {
+            "BCD": 2,
+            "CD": 2,
+            "E": 2
+          }
+        },
+        "BCD": {
+          "1": {
+            "ABC": 2,
+            "CD": 2,
+            "E": 2
+          },
+          "2": {
+            "ABC": 3,
+            "CD": 3,
+            "E": 3
+          },
+          "3": {
+            "ABC": 2,
+            "CD": 2,
+            "E": 2
+          },
+          "4": {
+            "ABC": 2,
+            "CD": 2,
+            "E": 2
+          },
+          "5": {
+            "ABC": 3,
+            "CD": 3,
+            "E": 2
+          },
+          "6": {
+            "ABC": 2,
+            "CD": 2,
+            "E": 2
+          }
+        },
+        "CD": {
+          "0": {
+            "ABC": 2,
+            "BCD": 3,
+            "E": 3
+          },
+          "1": {
+            "ABC": 2,
+            "BCD": 3,
+            "E": 3
+          },
+          "2": {
+            "ABC": 3,
+            "BCD": 2,
+            "E": 3
+          },
+          "3": {
+            "ABC": 3,
+            "BCD": 3,
+            "E": 3
+          },
+          "4": {
+            "ABC": 2,
+            "BCD": 3,
+            "E": 3
+          }
+        },
+        "E": {
+          "-1": {
+            "ABC": 2,
+            "BCD": 2,
+            "CD": 3
+          },
+          "0": {
+            "ABC": 3,
+            "BCD": 3,
+            "CD": 3
+          },
+          "1": {
+            "ABC": 2,
+            "BCD": 2,
+            "CD": 3
+          }
+        }
+      },
+      "nodes": [
+        3,
+        4,
+        3,
+        4,
+        4,
+        3
+      ],
+      "origin_s": 0.5,
+      "results": {
+        "ABC+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "ABC": 3,
+            "BCD": 3
+          },
+          "fixed": 3
+        },
+        "ABC+CD": {
+          "adaptive": 3,
+          "by_root": {
+            "ABC": 3,
+            "CD": 3
+          },
+          "fixed": 3
+        },
+        "ABC+CD+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "ABC": 3,
+            "BCD": 3,
+            "CD": 3
+          },
+          "fixed": 3
+        },
+        "ABC+E": {
+          "adaptive": 3,
+          "by_root": {
+            "ABC": 3,
+            "E": 3
+          },
+          "fixed": 3
+        },
+        "ABC+E+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "ABC": 3,
+            "BCD": 3,
+            "E": 3
+          },
+          "fixed": 3
+        },
+        "ABC+E+CD": {
+          "adaptive": 3,
+          "by_root": {
+            "ABC": 3,
+            "CD": 3,
+            "E": 3
+          },
+          "fixed": 3
+        },
+        "ABC+E+CD+BCD": {
+          "adaptive": 2,
+          "by_root": {
+            "ABC": 2,
+            "BCD": 3,
+            "CD": 3,
+            "E": 3
+          },
+          "fixed": 3
+        },
+        "CD+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "BCD": 3,
+            "CD": 3
+          },
+          "fixed": 3
+        },
+        "E+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "BCD": 3,
+            "E": 3
+          },
+          "fixed": 3
+        },
+        "E+CD": {
+          "adaptive": 3,
+          "by_root": {
+            "CD": 3,
+            "E": 3
+          },
+          "fixed": 3
+        },
+        "E+CD+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "BCD": 3,
+            "CD": 3,
+            "E": 3
+          },
+          "fixed": 3
+        }
+      },
+      "thresholds_s": [
+        3.8,
+        5.4,
+        7.0,
+        8.6,
+        10.2
+      ],
+      "times_s": "22232",
+      "trial": 18997
+    },
+    {
+      "costs": {
+        "A": {
+          "-1": {
+            "ABC": 3,
+            "BCD": 2,
+            "CD": 2
+          },
+          "0": {
+            "ABC": 3,
+            "BCD": 3,
+            "CD": 3
+          },
+          "1": {
+            "ABC": 3,
+            "BCD": 2,
+            "CD": 2
+          }
+        },
+        "ABC": {
+          "0": {
+            "A": 2,
+            "BCD": 2,
+            "CD": 2
+          },
+          "1": {
+            "A": 3,
+            "BCD": 3,
+            "CD": 2
+          },
+          "2": {
+            "A": 2,
+            "BCD": 2,
+            "CD": 2
+          },
+          "3": {
+            "A": 3,
+            "BCD": 2,
+            "CD": 3
+          },
+          "4": {
+            "A": 3,
+            "BCD": 3,
+            "CD": 3
+          },
+          "5": {
+            "A": 2,
+            "BCD": 2,
+            "CD": 2
+          }
+        },
+        "BCD": {
+          "1": {
+            "A": 2,
+            "ABC": 2,
+            "CD": 2
+          },
+          "2": {
+            "A": 3,
+            "ABC": 3,
+            "CD": 3
+          },
+          "3": {
+            "A": 2,
+            "ABC": 2,
+            "CD": 2
+          },
+          "4": {
+            "A": 2,
+            "ABC": 2,
+            "CD": 2
+          },
+          "5": {
+            "A": 2,
+            "ABC": 3,
+            "CD": 3
+          },
+          "6": {
+            "A": 2,
+            "ABC": 2,
+            "CD": 2
+          }
+        },
+        "CD": {
+          "0": {
+            "A": 2,
+            "ABC": 2,
+            "BCD": 2
+          },
+          "1": {
+            "A": 3,
+            "ABC": 2,
+            "BCD": 3
+          },
+          "2": {
+            "A": 2,
+            "ABC": 2,
+            "BCD": 2
+          },
+          "3": {
+            "A": 3,
+            "ABC": 3,
+            "BCD": 2
+          },
+          "4": {
+            "A": 2,
+            "ABC": 3,
+            "BCD": 3
+          },
+          "5": {
+            "A": 2,
+            "ABC": 2,
+            "BCD": 2
+          }
+        }
+      },
+      "nodes": [
+        3,
+        4,
+        3,
+        4,
+        4,
+        3
+      ],
+      "origin_s": 0.5,
+      "results": {
+        "A+ABC": {
+          "adaptive": 3,
+          "by_root": {
+            "A": 3,
+            "ABC": 3
+          },
+          "fixed": 3
+        },
+        "A+ABC+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "A": 3,
+            "ABC": 3,
+            "BCD": 3
+          },
+          "fixed": 3
+        },
+        "A+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "A": 3,
+            "BCD": 3
+          },
+          "fixed": 3
+        },
+        "ABC+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "ABC": 3,
+            "BCD": 3
+          },
+          "fixed": 3
+        },
+        "CD+A": {
+          "adaptive": 3,
+          "by_root": {
+            "A": 3,
+            "CD": 3
+          },
+          "fixed": 3
+        },
+        "CD+A+ABC": {
+          "adaptive": 3,
+          "by_root": {
+            "A": 3,
+            "ABC": 3,
+            "CD": 3
+          },
+          "fixed": 3
+        },
+        "CD+A+ABC+BCD": {
+          "adaptive": 2,
+          "by_root": {
+            "A": 3,
+            "ABC": 3,
+            "BCD": 3,
+            "CD": 2
+          },
+          "fixed": 3
+        },
+        "CD+A+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "A": 3,
+            "BCD": 3,
+            "CD": 3
+          },
+          "fixed": 3
+        },
+        "CD+ABC": {
+          "adaptive": 3,
+          "by_root": {
+            "ABC": 3,
+            "CD": 3
+          },
+          "fixed": 3
+        },
+        "CD+ABC+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "ABC": 3,
+            "BCD": 3,
+            "CD": 3
+          },
+          "fixed": 3
+        },
+        "CD+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "BCD": 3,
+            "CD": 3
+          },
+          "fixed": 3
+        }
+      },
+      "thresholds_s": [
+        3.8,
+        5.4,
+        7.0,
+        8.6,
+        10.2
+      ],
+      "times_s": "21332",
+      "trial": 19765
+    },
+    {
+      "costs": {
+        "A": {
+          "-1": {
+            "BCD": 3,
+            "CDE": 2,
+            "DE": 2
+          },
+          "0": {
+            "BCD": 3,
+            "CDE": 3,
+            "DE": 3
+          },
+          "1": {
+            "BCD": 3,
+            "CDE": 2,
+            "DE": 2
+          }
+        },
+        "BCD": {
+          "0": {
+            "A": 3,
+            "CDE": 2,
+            "DE": 2
+          },
+          "1": {
+            "A": 3,
+            "CDE": 3,
+            "DE": 2
+          },
+          "2": {
+            "A": 3,
+            "CDE": 2,
+            "DE": 3
+          },
+          "3": {
+            "A": 3,
+            "CDE": 3,
+            "DE": 3
+          },
+          "4": {
+            "A": 3,
+            "CDE": 2,
+            "DE": 2
+          }
+        },
+        "CDE": {
+          "0": {
+            "A": 2,
+            "BCD": 2,
+            "DE": 2
+          },
+          "1": {
+            "A": 3,
+            "BCD": 3,
+            "DE": 3
+          },
+          "2": {
+            "A": 2,
+            "BCD": 2,
+            "DE": 2
+          },
+          "3": {
+            "A": 2,
+            "BCD": 2,
+            "DE": 2
+          },
+          "4": {
+            "A": 2,
+            "BCD": 3,
+            "DE": 3
+          },
+          "5": {
+            "A": 2,
+            "BCD": 2,
+            "DE": 2
+          }
+        },
+        "DE": {
+          "-1": {
+            "A": 2,
+            "BCD": 2,
+            "CDE": 2
+          },
+          "0": {
+            "A": 3,
+            "BCD": 2,
+            "CDE": 3
+          },
+          "1": {
+            "A": 2,
+            "BCD": 2,
+            "CDE": 2
+          },
+          "2": {
+            "A": 3,
+            "BCD": 3,
+            "CDE": 2
+          },
+          "3": {
+            "A": 2,
+            "BCD": 3,
+            "CDE": 3
+          },
+          "4": {
+            "A": 2,
+            "BCD": 2,
+            "CDE": 2
+          }
+        }
+      },
+      "nodes": [
+        3,
+        4,
+        3,
+        4,
+        3,
+        3
+      ],
+      "origin_s": 0.5,
+      "results": {
+        "A+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "A": 3,
+            "BCD": 3
+          },
+          "fixed": 3
+        },
+        "A+BCD+CDE": {
+          "adaptive": 3,
+          "by_root": {
+            "A": 3,
+            "BCD": 3,
+            "CDE": 3
+          },
+          "fixed": 3
+        },
+        "A+CDE": {
+          "adaptive": 3,
+          "by_root": {
+            "A": 3,
+            "CDE": 3
+          },
+          "fixed": 3
+        },
+        "BCD+CDE": {
+          "adaptive": 3,
+          "by_root": {
+            "BCD": 3,
+            "CDE": 3
+          },
+          "fixed": 3
+        },
+        "DE+A": {
+          "adaptive": 3,
+          "by_root": {
+            "A": 3,
+            "DE": 3
+          },
+          "fixed": 3
+        },
+        "DE+A+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "A": 3,
+            "BCD": 3,
+            "DE": 3
+          },
+          "fixed": 3
+        },
+        "DE+A+BCD+CDE": {
+          "adaptive": 2,
+          "by_root": {
+            "A": 3,
+            "BCD": 3,
+            "CDE": 3,
+            "DE": 2
+          },
+          "fixed": 3
+        },
+        "DE+A+CDE": {
+          "adaptive": 3,
+          "by_root": {
+            "A": 3,
+            "CDE": 3,
+            "DE": 3
+          },
+          "fixed": 3
+        },
+        "DE+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "BCD": 3,
+            "DE": 3
+          },
+          "fixed": 3
+        },
+        "DE+BCD+CDE": {
+          "adaptive": 3,
+          "by_root": {
+            "BCD": 3,
+            "CDE": 3,
+            "DE": 3
+          },
+          "fixed": 3
+        },
+        "DE+CDE": {
+          "adaptive": 3,
+          "by_root": {
+            "CDE": 3,
+            "DE": 3
+          },
+          "fixed": 3
+        }
+      },
+      "thresholds_s": [
+        2.8,
+        4.4,
+        6.0,
+        7.6,
+        9.2
+      ],
+      "times_s": "22123",
+      "trial": 24725
+    },
+    {
+      "costs": {
+        "A": {
+          "-1": {
+            "BCD": 2,
+            "CDE": 2,
+            "DE": 3
+          },
+          "0": {
+            "BCD": 3,
+            "CDE": 3,
+            "DE": 3
+          },
+          "1": {
+            "BCD": 2,
+            "CDE": 2,
+            "DE": 3
+          }
+        },
+        "BCD": {
+          "0": {
+            "A": 2,
+            "CDE": 2,
+            "DE": 2
+          },
+          "1": {
+            "A": 3,
+            "CDE": 3,
+            "DE": 2
+          },
+          "2": {
+            "A": 2,
+            "CDE": 2,
+            "DE": 2
+          },
+          "3": {
+            "A": 3,
+            "CDE": 2,
+            "DE": 3
+          },
+          "4": {
+            "A": 2,
+            "CDE": 3,
+            "DE": 3
+          },
+          "5": {
+            "A": 2,
+            "CDE": 2,
+            "DE": 2
+          }
+        },
+        "CDE": {
+          "1": {
+            "A": 2,
+            "BCD": 2,
+            "DE": 2
+          },
+          "2": {
+            "A": 3,
+            "BCD": 3,
+            "DE": 3
+          },
+          "3": {
+            "A": 2,
+            "BCD": 2,
+            "DE": 2
+          },
+          "4": {
+            "A": 2,
+            "BCD": 2,
+            "DE": 2
+          },
+          "5": {
+            "A": 2,
+            "BCD": 3,
+            "DE": 3
+          },
+          "6": {
+            "A": 2,
+            "BCD": 2,
+            "DE": 2
+          }
+        },
+        "DE": {
+          "0": {
+            "A": 3,
+            "BCD": 2,
+            "CDE": 3
+          },
+          "1": {
+            "A": 3,
+            "BCD": 2,
+            "CDE": 3
+          },
+          "2": {
+            "A": 3,
+            "BCD": 3,
+            "CDE": 2
+          },
+          "3": {
+            "A": 3,
+            "BCD": 3,
+            "CDE": 3
+          },
+          "4": {
+            "A": 3,
+            "BCD": 2,
+            "CDE": 3
+          }
+        }
+      },
+      "nodes": [
+        4,
+        3,
+        4,
+        3,
+        4,
+        4
+      ],
+      "origin_s": 0.5,
+      "results": {
+        "A+CDE": {
+          "adaptive": 3,
+          "by_root": {
+            "A": 3,
+            "CDE": 3
+          },
+          "fixed": 3
+        },
+        "A+DE": {
+          "adaptive": 3,
+          "by_root": {
+            "A": 3,
+            "DE": 3
+          },
+          "fixed": 3
+        },
+        "A+DE+CDE": {
+          "adaptive": 3,
+          "by_root": {
+            "A": 3,
+            "CDE": 3,
+            "DE": 3
+          },
+          "fixed": 3
+        },
+        "BCD+A": {
+          "adaptive": 3,
+          "by_root": {
+            "A": 3,
+            "BCD": 3
+          },
+          "fixed": 3
+        },
+        "BCD+A+CDE": {
+          "adaptive": 3,
+          "by_root": {
+            "A": 3,
+            "BCD": 3,
+            "CDE": 3
+          },
+          "fixed": 3
+        },
+        "BCD+A+DE": {
+          "adaptive": 3,
+          "by_root": {
+            "A": 3,
+            "BCD": 3,
+            "DE": 3
+          },
+          "fixed": 3
+        },
+        "BCD+A+DE+CDE": {
+          "adaptive": 2,
+          "by_root": {
+            "A": 3,
+            "BCD": 2,
+            "CDE": 3,
+            "DE": 3
+          },
+          "fixed": 3
+        },
+        "BCD+CDE": {
+          "adaptive": 3,
+          "by_root": {
+            "BCD": 3,
+            "CDE": 3
+          },
+          "fixed": 3
+        },
+        "BCD+DE": {
+          "adaptive": 3,
+          "by_root": {
+            "BCD": 3,
+            "DE": 3
+          },
+          "fixed": 3
+        },
+        "BCD+DE+CDE": {
+          "adaptive": 3,
+          "by_root": {
+            "BCD": 3,
+            "CDE": 3,
+            "DE": 3
+          },
+          "fixed": 3
+        },
+        "DE+CDE": {
+          "adaptive": 3,
+          "by_root": {
+            "CDE": 3,
+            "DE": 3
+          },
+          "fixed": 3
+        }
+      },
+      "thresholds_s": [
+        3.8,
+        5.4,
+        7.0,
+        8.6,
+        10.2
+      ],
+      "times_s": "22223",
+      "trial": 25963
+    },
+    {
+      "costs": {
+        "A": {
+          "-1": {
+            "BCD": 2,
+            "CDE": 2,
+            "DE": 2
+          },
+          "0": {
+            "BCD": 3,
+            "CDE": 3,
+            "DE": 3
+          },
+          "1": {
+            "BCD": 2,
+            "CDE": 2,
+            "DE": 2
+          }
+        },
+        "BCD": {
+          "0": {
+            "A": 2,
+            "CDE": 2,
+            "DE": 2
+          },
+          "1": {
+            "A": 3,
+            "CDE": 3,
+            "DE": 2
+          },
+          "2": {
+            "A": 2,
+            "CDE": 2,
+            "DE": 2
+          },
+          "3": {
+            "A": 3,
+            "CDE": 2,
+            "DE": 3
+          },
+          "4": {
+            "A": 2,
+            "CDE": 3,
+            "DE": 3
+          },
+          "5": {
+            "A": 2,
+            "CDE": 2,
+            "DE": 2
+          }
+        },
+        "CDE": {
+          "1": {
+            "A": 2,
+            "BCD": 2,
+            "DE": 2
+          },
+          "2": {
+            "A": 3,
+            "BCD": 3,
+            "DE": 3
+          },
+          "3": {
+            "A": 2,
+            "BCD": 2,
+            "DE": 2
+          },
+          "4": {
+            "A": 2,
+            "BCD": 2,
+            "DE": 2
+          },
+          "5": {
+            "A": 2,
+            "BCD": 3,
+            "DE": 3
+          },
+          "6": {
+            "A": 2,
+            "BCD": 2,
+            "DE": 2
+          }
+        },
+        "DE": {
+          "0": {
+            "A": 2,
+            "BCD": 2,
+            "CDE": 2
+          },
+          "1": {
+            "A": 3,
+            "BCD": 2,
+            "CDE": 3
+          },
+          "2": {
+            "A": 2,
+            "BCD": 2,
+            "CDE": 2
+          },
+          "3": {
+            "A": 3,
+            "BCD": 3,
+            "CDE": 2
+          },
+          "4": {
+            "A": 2,
+            "BCD": 3,
+            "CDE": 3
+          },
+          "5": {
+            "A": 2,
+            "BCD": 2,
+            "CDE": 2
+          }
+        }
+      },
+      "nodes": [
+        4,
+        3,
+        4,
+        3,
+        4,
+        4
+      ],
+      "origin_s": 0.5,
+      "results": {
+        "A+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "A": 3,
+            "BCD": 3
+          },
+          "fixed": 3
+        },
+        "A+BCD+CDE": {
+          "adaptive": 3,
+          "by_root": {
+            "A": 3,
+            "BCD": 3,
+            "CDE": 3
+          },
+          "fixed": 3
+        },
+        "A+CDE": {
+          "adaptive": 3,
+          "by_root": {
+            "A": 3,
+            "CDE": 3
+          },
+          "fixed": 3
+        },
+        "BCD+CDE": {
+          "adaptive": 3,
+          "by_root": {
+            "BCD": 3,
+            "CDE": 3
+          },
+          "fixed": 3
+        },
+        "DE+A": {
+          "adaptive": 3,
+          "by_root": {
+            "A": 3,
+            "DE": 3
+          },
+          "fixed": 3
+        },
+        "DE+A+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "A": 3,
+            "BCD": 3,
+            "DE": 3
+          },
+          "fixed": 3
+        },
+        "DE+A+BCD+CDE": {
+          "adaptive": 2,
+          "by_root": {
+            "A": 3,
+            "BCD": 2,
+            "CDE": 3,
+            "DE": 2
+          },
+          "fixed": 3
+        },
+        "DE+A+CDE": {
+          "adaptive": 3,
+          "by_root": {
+            "A": 3,
+            "CDE": 3,
+            "DE": 3
+          },
+          "fixed": 3
+        },
+        "DE+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "BCD": 3,
+            "DE": 3
+          },
+          "fixed": 3
+        },
+        "DE+BCD+CDE": {
+          "adaptive": 3,
+          "by_root": {
+            "BCD": 3,
+            "CDE": 3,
+            "DE": 3
+          },
+          "fixed": 3
+        },
+        "DE+CDE": {
+          "adaptive": 3,
+          "by_root": {
+            "CDE": 3,
+            "DE": 3
+          },
+          "fixed": 3
+        }
+      },
+      "thresholds_s": [
+        3.8,
+        5.4,
+        7.0,
+        8.6,
+        10.2
+      ],
+      "times_s": "22133",
+      "trial": 28267
+    }
+  ],
+  "search": [
+    {
+      "costs": {
+        "AB": {
+          "0": {
+            "ABC": 2,
+            "BCD": 2,
+            "D": 2
+          },
+          "1": {
+            "ABC": 3,
+            "BCD": 2,
+            "D": 3
+          },
+          "2": {
+            "ABC": 2,
+            "BCD": 2,
+            "D": 2
+          },
+          "3": {
+            "ABC": 2,
+            "BCD": 3,
+            "D": 3
+          },
+          "4": {
+            "ABC": 3,
+            "BCD": 3,
+            "D": 2
+          },
+          "5": {
+            "ABC": 2,
+            "BCD": 2,
+            "D": 2
+          }
+        },
+        "ABC": {
+          "1": {
+            "AB": 2,
+            "BCD": 2,
+            "D": 2
+          },
+          "2": {
+            "AB": 3,
+            "BCD": 3,
+            "D": 3
+          },
+          "3": {
+            "AB": 2,
+            "BCD": 2,
+            "D": 2
+          },
+          "4": {
+            "AB": 2,
+            "BCD": 2,
+            "D": 2
+          },
+          "5": {
+            "AB": 3,
+            "BCD": 3,
+            "D": 2
+          },
+          "6": {
+            "AB": 2,
+            "BCD": 2,
+            "D": 2
+          }
+        },
+        "BCD": {
+          "0": {
+            "AB": 2,
+            "ABC": 2,
+            "D": 2
+          },
+          "1": {
+            "AB": 2,
+            "ABC": 3,
+            "D": 3
+          },
+          "2": {
+            "AB": 2,
+            "ABC": 2,
+            "D": 2
+          },
+          "3": {
+            "AB": 3,
+            "ABC": 2,
+            "D": 3
+          },
+          "4": {
+            "AB": 3,
+            "ABC": 3,
+            "D": 3
+          },
+          "5": {
+            "AB": 2,
+            "ABC": 2,
+            "D": 2
+          }
+        },
+        "D": {
+          "-1": {
+            "AB": 2,
+            "ABC": 2,
+            "BCD": 3
+          },
+          "0": {
+            "AB": 3,
+            "ABC": 3,
+            "BCD": 3
+          },
+          "1": {
+            "AB": 2,
+            "ABC": 2,
+            "BCD": 3
+          }
+        }
+      },
+      "nodes": [
+        4,
+        4,
+        3,
+        4,
+        3,
+        4
+      ],
+      "origin_s": 0.5,
+      "results": {
+        "AB+ABC": {
+          "adaptive": 3,
+          "by_root": {
+            "AB": 3,
+            "ABC": 3
+          },
+          "fixed": 3
+        },
+        "AB+ABC+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "AB": 3,
+            "ABC": 3,
+            "BCD": 3
+          },
+          "fixed": 3
+        },
+        "AB+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "AB": 3,
+            "BCD": 3
+          },
+          "fixed": 3
+        },
+        "AB+D": {
+          "adaptive": 3,
+          "by_root": {
+            "AB": 3,
+            "D": 3
+          },
+          "fixed": 3
+        },
+        "AB+D+ABC": {
+          "adaptive": 3,
+          "by_root": {
+            "AB": 3,
+            "ABC": 3,
+            "D": 3
+          },
+          "fixed": 3
+        },
+        "AB+D+ABC+BCD": {
+          "adaptive": 2,
+          "by_root": {
+            "AB": 2,
+            "ABC": 3,
+            "BCD": 3,
+            "D": 3
+          },
+          "fixed": 3
+        },
+        "AB+D+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "AB": 3,
+            "BCD": 3,
+            "D": 3
+          },
+          "fixed": 3
+        },
+        "ABC+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "ABC": 3,
+            "BCD": 3
+          },
+          "fixed": 3
+        },
+        "D+ABC": {
+          "adaptive": 3,
+          "by_root": {
+            "ABC": 3,
+            "D": 3
+          },
+          "fixed": 3
+        },
+        "D+ABC+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "ABC": 3,
+            "BCD": 3,
+            "D": 3
+          },
+          "fixed": 3
+        },
+        "D+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "BCD": 3,
+            "D": 3
+          },
+          "fixed": 3
+        }
+      },
+      "thresholds_s": [
+        3.8,
+        5.4,
+        7.0,
+        8.6,
+        10.2
+      ],
+      "times_s": "33122",
+      "trial": 23824
+    },
+    {
+      "costs": {
+        "A": {
+          "-1": {
+            "ABC": 3,
+            "BCD": 2,
+            "CD": 2
+          },
+          "0": {
+            "ABC": 4,
+            "BCD": 3,
+            "CD": 3
+          },
+          "1": {
+            "ABC": 4,
+            "BCD": 2,
+            "CD": 2
+          }
+        },
+        "ABC": {
+          "0": {
+            "A": 3,
+            "BCD": 2,
+            "CD": 2
+          },
+          "1": {
+            "A": 3,
+            "BCD": 3,
+            "CD": 2
+          },
+          "2": {
+            "A": 3,
+            "BCD": 2,
+            "CD": 3
+          },
+          "3": {
+            "A": 4,
+            "BCD": 3,
+            "CD": 3
+          },
+          "4": {
+            "A": 3,
+            "BCD": 2,
+            "CD": 2
+          }
+        },
+        "BCD": {
+          "0": {
+            "A": 2,
+            "ABC": 2,
+            "CD": 2
+          },
+          "1": {
+            "A": 3,
+            "ABC": 3,
+            "CD": 3
+          },
+          "2": {
+            "A": 2,
+            "ABC": 2,
+            "CD": 2
+          },
+          "3": {
+            "A": 2,
+            "ABC": 2,
+            "CD": 2
+          },
+          "4": {
+            "A": 2,
+            "ABC": 3,
+            "CD": 3
+          },
+          "5": {
+            "A": 2,
+            "ABC": 2,
+            "CD": 2
+          }
+        },
+        "CD": {
+          "-1": {
+            "A": 2,
+            "ABC": 2,
+            "BCD": 2
+          },
+          "0": {
+            "A": 3,
+            "ABC": 2,
+            "BCD": 3
+          },
+          "1": {
+            "A": 2,
+            "ABC": 2,
+            "BCD": 2
+          },
+          "2": {
+            "A": 3,
+            "ABC": 3,
+            "BCD": 2
+          },
+          "3": {
+            "A": 2,
+            "ABC": 3,
+            "BCD": 3
+          },
+          "4": {
+            "A": 2,
+            "ABC": 2,
+            "BCD": 2
+          }
+        }
+      },
+      "nodes": [
+        4,
+        3,
+        4,
+        3,
+        3,
+        4
+      ],
+      "origin_s": 0.5,
+      "results": {
+        "A+ABC": {
+          "adaptive": 4,
+          "by_root": {
+            "A": 4,
+            "ABC": 4
+          },
+          "fixed": 4
+        },
+        "A+ABC+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "A": 3,
+            "ABC": 3,
+            "BCD": 3
+          },
+          "fixed": 3
+        },
+        "A+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "A": 3,
+            "BCD": 3
+          },
+          "fixed": 3
+        },
+        "ABC+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "ABC": 3,
+            "BCD": 3
+          },
+          "fixed": 3
+        },
+        "CD+A": {
+          "adaptive": 3,
+          "by_root": {
+            "A": 3,
+            "CD": 3
+          },
+          "fixed": 3
+        },
+        "CD+A+ABC": {
+          "adaptive": 3,
+          "by_root": {
+            "A": 3,
+            "ABC": 3,
+            "CD": 3
+          },
+          "fixed": 3
+        },
+        "CD+A+ABC+BCD": {
+          "adaptive": 2,
+          "by_root": {
+            "A": 3,
+            "ABC": 3,
+            "BCD": 3,
+            "CD": 2
+          },
+          "fixed": 3
+        },
+        "CD+A+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "A": 3,
+            "BCD": 3,
+            "CD": 3
+          },
+          "fixed": 3
+        },
+        "CD+ABC": {
+          "adaptive": 3,
+          "by_root": {
+            "ABC": 3,
+            "CD": 3
+          },
+          "fixed": 3
+        },
+        "CD+ABC+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "ABC": 3,
+            "BCD": 3,
+            "CD": 3
+          },
+          "fixed": 3
+        },
+        "CD+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "BCD": 3,
+            "CD": 3
+          },
+          "fixed": 3
+        }
+      },
+      "thresholds_s": [
+        2.8,
+        4.4,
+        6.0,
+        7.6,
+        9.2
+      ],
+      "times_s": "21232",
+      "trial": 24878
+    },
+    {
+      "costs": {
+        "ABC": {
+          "0": {
+            "BCD": 2,
+            "CD": 2,
+            "E": 2
+          },
+          "1": {
+            "BCD": 3,
+            "CD": 2,
+            "E": 3
+          },
+          "2": {
+            "BCD": 2,
+            "CD": 2,
+            "E": 2
+          },
+          "3": {
+            "BCD": 2,
+            "CD": 3,
+            "E": 3
+          },
+          "4": {
+            "BCD": 3,
+            "CD": 3,
+            "E": 2
+          },
+          "5": {
+            "BCD": 2,
+            "CD": 2,
+            "E": 2
+          }
+        },
+        "BCD": {
+          "0": {
+            "ABC": 2,
+            "CD": 2,
+            "E": 2
+          },
+          "1": {
+            "ABC": 3,
+            "CD": 3,
+            "E": 3
+          },
+          "2": {
+            "ABC": 2,
+            "CD": 2,
+            "E": 2
+          },
+          "3": {
+            "ABC": 2,
+            "CD": 2,
+            "E": 2
+          },
+          "4": {
+            "ABC": 3,
+            "CD": 3,
+            "E": 2
+          },
+          "5": {
+            "ABC": 2,
+            "CD": 2,
+            "E": 2
+          }
+        },
+        "CD": {
+          "-1": {
+            "ABC": 2,
+            "BCD": 3,
+            "E": 3
+          },
+          "0": {
+            "ABC": 2,
+            "BCD": 3,
+            "E": 3
+          },
+          "1": {
+            "ABC": 3,
+            "BCD": 2,
+            "E": 3
+          },
+          "2": {
+            "ABC": 3,
+            "BCD": 3,
+            "E": 3
+          },
+          "3": {
+            "ABC": 2,
+            "BCD": 3,
+            "E": 3
+          }
+        },
+        "E": {
+          "-1": {
+            "ABC": 2,
+            "BCD": 2,
+            "CD": 3
+          },
+          "0": {
+            "ABC": 3,
+            "BCD": 3,
+            "CD": 3
+          },
+          "1": {
+            "ABC": 2,
+            "BCD": 2,
+            "CD": 3
+          }
+        }
+      },
+      "nodes": [
+        4,
+        3,
+        4,
+        3,
+        3,
+        4
+      ],
+      "origin_s": 0.5,
+      "results": {
+        "ABC+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "ABC": 3,
+            "BCD": 3
+          },
+          "fixed": 3
+        },
+        "ABC+CD": {
+          "adaptive": 3,
+          "by_root": {
+            "ABC": 3,
+            "CD": 3
+          },
+          "fixed": 3
+        },
+        "ABC+CD+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "ABC": 3,
+            "BCD": 3,
+            "CD": 3
+          },
+          "fixed": 3
+        },
+        "ABC+E": {
+          "adaptive": 3,
+          "by_root": {
+            "ABC": 3,
+            "E": 3
+          },
+          "fixed": 3
+        },
+        "ABC+E+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "ABC": 3,
+            "BCD": 3,
+            "E": 3
+          },
+          "fixed": 3
+        },
+        "ABC+E+CD": {
+          "adaptive": 3,
+          "by_root": {
+            "ABC": 3,
+            "CD": 3,
+            "E": 3
+          },
+          "fixed": 3
+        },
+        "ABC+E+CD+BCD": {
+          "adaptive": 2,
+          "by_root": {
+            "ABC": 2,
+            "BCD": 3,
+            "CD": 3,
+            "E": 3
+          },
+          "fixed": 3
+        },
+        "CD+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "BCD": 3,
+            "CD": 3
+          },
+          "fixed": 3
+        },
+        "E+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "BCD": 3,
+            "E": 3
+          },
+          "fixed": 3
+        },
+        "E+CD": {
+          "adaptive": 3,
+          "by_root": {
+            "CD": 3,
+            "E": 3
+          },
+          "fixed": 3
+        },
+        "E+CD+BCD": {
+          "adaptive": 3,
+          "by_root": {
+            "BCD": 3,
+            "CD": 3,
+            "E": 3
+          },
+          "fixed": 3
+        }
+      },
+      "thresholds_s": [
+        2.8,
+        4.4,
+        6.0,
+        7.6,
+        9.2
+      ],
+      "times_s": "22222",
+      "trial": 27498
+    },
+    {
+      "costs": {
+        "A": {
+          "-1": {
+            "BCD": 2,
+            "CDE": 2,
+            "DE": 3
+          },
+          "0": {
+            "BCD": 3,
+            "CDE": 3,
+            "DE": 3
+          },
+          "1": {
+            "BCD": 2,
+            "CDE": 2,
+            "DE": 3
+          }
+        },
+        "BCD": {
+          "0": {
+            "A": 2,
+            "CDE": 2,
+            "DE": 2
+          },
+          "1": {
+            "A": 3,
+            "CDE": 3,
+            "DE": 2
+          },
+          "2": {
+            "A": 2,
+            "CDE": 2,
+            "DE": 2
+          },
+          "3": {
+            "A": 3,
+            "CDE": 2,
+            "DE": 3
+          },
+          "4": {
+            "A": 2,
+            "CDE": 3,
+            "DE": 3
+          },
+          "5": {
+            "A": 2,
+            "CDE": 2,
+            "DE": 2
+          }
+        },
+        "CDE": {
+          "1": {
+            "A": 2,
+            "BCD": 2,
+            "DE": 2
+          },
+          "2": {
+            "A": 3,
+            "BCD": 3,
+            "DE": 3
+          },
+          "3": {
+            "A": 2,
+            "BCD": 2,
+            "DE": 2
+          },
+          "4": {
+            "A": 2,
+            "BCD": 2,
+            "DE": 2
+          },
+          "5": {
+            "A": 2,
+            "BCD": 3,
+            "DE": 3
+          },
+          "6": {
+            "A": 2,
+            "BCD": 2,
+            "DE": 2
+          }
+        },
+        "DE": {
+          "0": {
+            "A": 3,
+            "BCD": 2,
+            "CDE": 3
+          },
+          "1": {
+            "A": 3,
+            "BCD": 2,
+            "CDE": 3
+          },
+          "2": {
+            "A": 3,
+            "BCD": 3,
+            "CDE": 2
+          },
+          "3": {
+            "A": 3,
+            "BCD": 3,
+            "CDE": 3
+          },
+          "4": {
+            "A": 3,
+            "BCD": 2,
+            "CDE": 3
+          }
+        }
+      },
+      "nodes": [
+        4,
+        3,
+        4,
+        3,
+        4,
+        4
+      ],
+      "origin_s": 0.5,
+      "results": {
+        "A+CDE": {
+          "adaptive": 3,
+          "by_root": {
+            "A": 3,
+            "CDE": 3
+          },
+          "fixed": 3
+        },
+        "A+DE": {
+          "adaptive": 3,
+          "by_root": {
+            "A": 3,
+            "DE": 3
+          },
+          "fixed": 3
+        },
+        "A+DE+CDE": {
+          "adaptive": 3,
+          "by_root": {
+            "A": 3,
+            "CDE": 3,
+            "DE": 3
+          },
+          "fixed": 3
+        },
+        "BCD+A": {
+          "adaptive": 3,
+          "by_root": {
+            "A": 3,
+            "BCD": 3
+          },
+          "fixed": 3
+        },
+        "BCD+A+CDE": {
+          "adaptive": 3,
+          "by_root": {
+            "A": 3,
+            "BCD": 3,
+            "CDE": 3
+          },
+          "fixed": 3
+        },
+        "BCD+A+DE": {
+          "adaptive": 3,
+          "by_root": {
+            "A": 3,
+            "BCD": 3,
+            "DE": 3
+          },
+          "fixed": 3
+        },
+        "BCD+A+DE+CDE": {
+          "adaptive": 2,
+          "by_root": {
+            "A": 3,
+            "BCD": 2,
+            "CDE": 3,
+            "DE": 3
+          },
+          "fixed": 3
+        },
+        "BCD+CDE": {
+          "adaptive": 3,
+          "by_root": {
+            "BCD": 3,
+            "CDE": 3
+          },
+          "fixed": 3
+        },
+        "BCD+DE": {
+          "adaptive": 3,
+          "by_root": {
+            "BCD": 3,
+            "DE": 3
+          },
+          "fixed": 3
+        },
+        "BCD+DE+CDE": {
+          "adaptive": 3,
+          "by_root": {
+            "BCD": 3,
+            "CDE": 3,
+            "DE": 3
+          },
+          "fixed": 3
+        },
+        "DE+CDE": {
+          "adaptive": 3,
+          "by_root": {
+            "CDE": 3,
+            "DE": 3
+          },
+          "fixed": 3
+        }
+      },
+      "thresholds_s": [
+        3.8,
+        5.4,
+        7.0,
+        8.6,
+        10.2
+      ],
+      "times_s": "22223",
+      "trial": 29590
+    }
+  ]
+}
