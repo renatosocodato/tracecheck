@@ -1,0 +1,242 @@
+[
+  {
+    "m": 2,
+    "ticks_per_second": 16,
+    "interval_ticks": [
+      72,
+      56,
+      70,
+      5,
+      8
+    ],
+    "nodes": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "origin": 0,
+    "thresholds": [
+      111,
+      161
+    ],
+    "catalog": [
+      "AB",
+      "BCDE",
+      "BCD"
+    ],
+    "leaves": 107,
+    "fixed": 2,
+    "adaptive": 1,
+    "first": "AB",
+    "cost_after_removal": {
+      "AB": 2,
+      "BCDE": 2,
+      "BCD": 2
+    }
+  },
+  {
+    "m": 3,
+    "ticks_per_second": 24,
+    "interval_ticks": [
+      204,
+      180,
+      200,
+      7,
+      2,
+      12
+    ],
+    "nodes": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "origin": 0,
+    "thresholds": [
+      263,
+      433,
+      531
+    ],
+    "catalog": [
+      "AB",
+      "BCDEF",
+      "BCDE",
+      "BCD"
+    ],
+    "leaves": 660,
+    "fixed": 2,
+    "adaptive": 1,
+    "first": "AB",
+    "cost_after_removal": {
+      "AB": 2,
+      "BCDEF": 2,
+      "BCDE": 2,
+      "BCD": 2
+    }
+  },
+  {
+    "m": 4,
+    "ticks_per_second": 32,
+    "interval_ticks": [
+      272,
+      240,
+      266,
+      9,
+      2,
+      16,
+      2
+    ],
+    "nodes": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "origin": 0,
+    "thresholds": [
+      223,
+      353,
+      579,
+      709
+    ],
+    "catalog": [
+      "AB",
+      "BCDEFG",
+      "BCDEF",
+      "BCDE",
+      "BCD"
+    ],
+    "leaves": 938,
+    "fixed": 2,
+    "adaptive": 1,
+    "first": "AB",
+    "cost_after_removal": {
+      "AB": 2,
+      "BCDEFG": 2,
+      "BCDEF": 2,
+      "BCDE": 2,
+      "BCD": 2
+    }
+  },
+  {
+    "m": 5,
+    "ticks_per_second": 40,
+    "interval_ticks": [
+      660,
+      620,
+      652,
+      11,
+      2,
+      2,
+      20,
+      2
+    ],
+    "nodes": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "origin": 0,
+    "thresholds": [
+      439,
+      761,
+      1363,
+      1685,
+      1847
+    ],
+    "catalog": [
+      "AB",
+      "BCDEFGH",
+      "BCDEFG",
+      "BCDEF",
+      "BCDE",
+      "BCD"
+    ],
+    "leaves": 4445,
+    "fixed": 2,
+    "adaptive": 1,
+    "first": "AB",
+    "cost_after_removal": {
+      "AB": 3,
+      "BCDEFGH": 2,
+      "BCDEFG": 2,
+      "BCDEF": 2,
+      "BCDE": 2,
+      "BCD": 2
+    }
+  },
+  {
+    "m": 6,
+    "ticks_per_second": 48,
+    "interval_ticks": [
+      792,
+      744,
+      782,
+      13,
+      2,
+      2,
+      24,
+      2,
+      2
+    ],
+    "nodes": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "origin": 0,
+    "thresholds": [
+      335,
+      529,
+      915,
+      1637,
+      2023,
+      2217
+    ],
+    "catalog": [
+      "AB",
+      "BCDEFGHI",
+      "BCDEFGH",
+      "BCDEFG",
+      "BCDEF",
+      "BCDE",
+      "BCD"
+    ],
+    "leaves": 5517,
+    "fixed": 2,
+    "adaptive": 1,
+    "first": "AB",
+    "cost_after_removal": {
+      "AB": 3,
+      "BCDEFGHI": 2,
+      "BCDEFGH": 2,
+      "BCDEFG": 2,
+      "BCDEF": 2,
+      "BCDE": 2,
+      "BCD": 2
+    }
+  }
+]

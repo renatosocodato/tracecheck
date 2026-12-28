@@ -1,5 +1,7 @@
 # TraceCheck · Sétima ronda experimental
 
+[Oitava ronda experimental de LIMEN, VELMA e SIEVE](../round8/README.md)
+
 [Planos](../plans/README.md) · [Sexta ronda](../round6/README.md) · [Versão de partida](https://github.com/renatosocodato/tracecheck/tree/c6c8e6d4cd3b67da67e81eb5849987d56a386337)
 
 ## LIMEN · Cinco limiares irregulares podem exigir seis opções

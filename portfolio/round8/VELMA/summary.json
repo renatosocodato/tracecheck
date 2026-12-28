@@ -1,0 +1,452 @@
+{
+  "by_distance": {
+    "far": {
+      "A": 28,
+      "A_first": 28,
+      "A_last": 31,
+      "A_same": 28,
+      "B": 26,
+      "B_first": 26,
+      "B_last": 32,
+      "B_same": 26,
+      "first": 21,
+      "last": 28,
+      "matched": 28,
+      "n": 32,
+      "patterns": {
+        "correct": 18,
+        "other": 14
+      },
+      "repeat": 18
+    },
+    "near": {
+      "A": 22,
+      "A_first": 22,
+      "A_last": 30,
+      "A_same": 22,
+      "B": 24,
+      "B_first": 24,
+      "B_last": 31,
+      "B_same": 24,
+      "first": 22,
+      "last": 26,
+      "matched": 21,
+      "n": 32,
+      "patterns": {
+        "correct": 19,
+        "other": 13
+      },
+      "repeat": 19
+    }
+  },
+  "by_entry": {
+    "3": {
+      "A": 28,
+      "A_first": 28,
+      "A_last": 32,
+      "A_same": 28,
+      "B": 19,
+      "B_first": 19,
+      "B_last": 31,
+      "B_same": 19,
+      "first": 24,
+      "last": 24,
+      "matched": 27,
+      "n": 32,
+      "patterns": {
+        "correct": 19,
+        "other": 13
+      },
+      "repeat": 19
+    },
+    "4": {
+      "A": 22,
+      "A_first": 22,
+      "A_last": 29,
+      "A_same": 22,
+      "B": 31,
+      "B_first": 31,
+      "B_last": 32,
+      "B_same": 31,
+      "first": 19,
+      "last": 30,
+      "matched": 22,
+      "n": 32,
+      "patterns": {
+        "correct": 18,
+        "other": 14
+      },
+      "repeat": 18
+    }
+  },
+  "by_family": {
+    "D01": {
+      "A": 7,
+      "A_first": 7,
+      "A_last": 8,
+      "A_same": 7,
+      "B": 7,
+      "B_first": 7,
+      "B_last": 8,
+      "B_same": 7,
+      "first": 7,
+      "last": 8,
+      "matched": 7,
+      "n": 8,
+      "patterns": {
+        "correct": 7,
+        "other": 1
+      },
+      "repeat": 7
+    },
+    "D02": {
+      "A": 5,
+      "A_first": 5,
+      "A_last": 8,
+      "A_same": 5,
+      "B": 6,
+      "B_first": 6,
+      "B_last": 8,
+      "B_same": 6,
+      "first": 3,
+      "last": 8,
+      "matched": 5,
+      "n": 8,
+      "patterns": {
+        "correct": 3,
+        "other": 5
+      },
+      "repeat": 3
+    },
+    "D03": {
+      "A": 8,
+      "A_first": 8,
+      "A_last": 8,
+      "A_same": 8,
+      "B": 7,
+      "B_first": 7,
+      "B_last": 8,
+      "B_same": 7,
+      "first": 6,
+      "last": 7,
+      "matched": 8,
+      "n": 8,
+      "patterns": {
+        "correct": 5,
+        "other": 3
+      },
+      "repeat": 5
+    },
+    "D04": {
+      "A": 7,
+      "A_first": 7,
+      "A_last": 8,
+      "A_same": 7,
+      "B": 6,
+      "B_first": 6,
+      "B_last": 8,
+      "B_same": 6,
+      "first": 7,
+      "last": 7,
+      "matched": 7,
+      "n": 8,
+      "patterns": {
+        "correct": 7,
+        "other": 1
+      },
+      "repeat": 7
+    },
+    "D05": {
+      "A": 8,
+      "A_first": 8,
+      "A_last": 8,
+      "A_same": 8,
+      "B": 6,
+      "B_first": 6,
+      "B_last": 8,
+      "B_same": 6,
+      "first": 6,
+      "last": 6,
+      "matched": 8,
+      "n": 8,
+      "patterns": {
+        "correct": 4,
+        "other": 4
+      },
+      "repeat": 4
+    },
+    "D06": {
+      "A": 6,
+      "A_first": 6,
+      "A_last": 8,
+      "A_same": 6,
+      "B": 5,
+      "B_first": 5,
+      "B_last": 7,
+      "B_same": 5,
+      "first": 5,
+      "last": 4,
+      "matched": 5,
+      "n": 8,
+      "patterns": {
+        "correct": 2,
+        "other": 6
+      },
+      "repeat": 2
+    },
+    "D07": {
+      "A": 6,
+      "A_first": 6,
+      "A_last": 8,
+      "A_same": 6,
+      "B": 6,
+      "B_first": 6,
+      "B_last": 8,
+      "B_same": 6,
+      "first": 7,
+      "last": 8,
+      "matched": 6,
+      "n": 8,
+      "patterns": {
+        "correct": 7,
+        "other": 1
+      },
+      "repeat": 7
+    },
+    "D08": {
+      "A": 3,
+      "A_first": 3,
+      "A_last": 5,
+      "A_same": 3,
+      "B": 7,
+      "B_first": 7,
+      "B_last": 8,
+      "B_same": 7,
+      "first": 2,
+      "last": 6,
+      "matched": 3,
+      "n": 8,
+      "patterns": {
+        "correct": 2,
+        "other": 6
+      },
+      "repeat": 2
+    }
+  },
+  "by_order": {
+    "signal_first": {
+      "A": 29,
+      "A_first": 29,
+      "A_last": 30,
+      "A_same": 29,
+      "B": 25,
+      "B_first": 25,
+      "B_last": 32,
+      "B_same": 25,
+      "first": 20,
+      "last": 32,
+      "matched": 29,
+      "n": 32,
+      "patterns": {
+        "correct": 20,
+        "other": 12
+      },
+      "repeat": 20
+    },
+    "time_first": {
+      "A": 21,
+      "A_first": 21,
+      "A_last": 31,
+      "A_same": 21,
+      "B": 25,
+      "B_first": 25,
+      "B_last": 31,
+      "B_same": 25,
+      "first": 23,
+      "last": 22,
+      "matched": 20,
+      "n": 32,
+      "patterns": {
+        "correct": 17,
+        "other": 15
+      },
+      "repeat": 17
+    }
+  },
+  "calls": 384,
+  "cells": {
+    "signal_first_far": {
+      "A": 14,
+      "A_first": 14,
+      "A_last": 15,
+      "A_same": 14,
+      "B": 13,
+      "B_first": 13,
+      "B_last": 16,
+      "B_same": 13,
+      "first": 8,
+      "last": 16,
+      "matched": 14,
+      "n": 16,
+      "patterns": {
+        "correct": 8,
+        "other": 8
+      },
+      "repeat": 8
+    },
+    "signal_first_near": {
+      "A": 15,
+      "A_first": 15,
+      "A_last": 15,
+      "A_same": 15,
+      "B": 12,
+      "B_first": 12,
+      "B_last": 16,
+      "B_same": 12,
+      "first": 12,
+      "last": 16,
+      "matched": 15,
+      "n": 16,
+      "patterns": {
+        "correct": 12,
+        "other": 4
+      },
+      "repeat": 12
+    },
+    "time_first_far": {
+      "A": 14,
+      "A_first": 14,
+      "A_last": 16,
+      "A_same": 14,
+      "B": 13,
+      "B_first": 13,
+      "B_last": 16,
+      "B_same": 13,
+      "first": 13,
+      "last": 12,
+      "matched": 14,
+      "n": 16,
+      "patterns": {
+        "correct": 10,
+        "other": 6
+      },
+      "repeat": 10
+    },
+    "time_first_near": {
+      "A": 7,
+      "A_first": 7,
+      "A_last": 15,
+      "A_same": 7,
+      "B": 12,
+      "B_first": 12,
+      "B_last": 15,
+      "B_same": 12,
+      "first": 10,
+      "last": 10,
+      "matched": 6,
+      "n": 16,
+      "patterns": {
+        "correct": 7,
+        "other": 9
+      },
+      "repeat": 7
+    }
+  },
+  "far_minus_near": {
+    "control": {
+      "gains": 8,
+      "loo_pp": [
+        17.85714,
+        25.0
+      ],
+      "losses": 1,
+      "n": 32,
+      "pp": 21.875
+    },
+    "repeat": {
+      "gains": 4,
+      "loo_pp": [
+        -7.14286,
+        3.57143
+      ],
+      "losses": 5,
+      "n": 32,
+      "pp": -3.125
+    }
+  },
+  "first": {
+    "gains": 5,
+    "loo_pp": [
+      -14.28571,
+      -8.92857
+    ],
+    "losses": 12,
+    "n": 64,
+    "pp": -10.9375
+  },
+  "input_tokens": 72960,
+  "invalid": 0,
+  "last": {
+    "gains": 0,
+    "loo_pp": [
+      -16.07143,
+      -10.71429
+    ],
+    "losses": 9,
+    "n": 64,
+    "pp": -14.0625
+  },
+  "output_tokens_with_eog": 1150,
+  "overall": {
+    "A": 50,
+    "A_first": 50,
+    "A_last": 61,
+    "A_same": 50,
+    "B": 50,
+    "B_first": 50,
+    "B_last": 63,
+    "B_same": 50,
+    "first": 43,
+    "last": 54,
+    "matched": 49,
+    "n": 64,
+    "patterns": {
+      "correct": 37,
+      "other": 27
+    },
+    "repeat": 37
+  },
+  "repetition": {
+    "gains": 5,
+    "loo_pp": [
+      -23.21429,
+      -14.28571
+    ],
+    "losses": 17,
+    "n": 64,
+    "pp": -18.75
+  },
+  "seconds": 295.702363,
+  "signal_first_minus_time_first": {
+    "control": {
+      "gains": 10,
+      "loo_pp": [
+        21.42857,
+        32.14286
+      ],
+      "losses": 1,
+      "n": 32,
+      "pp": 28.125
+    },
+    "repeat": {
+      "gains": 9,
+      "loo_pp": [
+        3.57143,
+        14.28571
+      ],
+      "losses": 6,
+      "n": 32,
+      "pp": 9.375
+    }
+  }
+}

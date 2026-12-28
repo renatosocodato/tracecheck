@@ -1,0 +1,2145 @@
+{
+  "E": {
+    "fixed": {
+      "count": 0,
+      "total": 12,
+      "first": "BC",
+      "rules": [
+        {
+          "i": -1,
+          "first_cut": 0,
+          "bit": 0,
+          "second": "D",
+          "replies": [
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        },
+        {
+          "i": 0,
+          "first_cut": 0,
+          "bit": 0,
+          "second": "D",
+          "replies": [
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        },
+        {
+          "i": 1,
+          "first_cut": 0,
+          "bit": 0,
+          "second": "D",
+          "replies": [
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        },
+        {
+          "i": 2,
+          "first_cut": 0,
+          "bit": 0,
+          "second": "D",
+          "replies": [
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        }
+      ]
+    },
+    "index": {
+      "count": 0,
+      "total": 12,
+      "first": "BC",
+      "rules": [
+        {
+          "i": -1,
+          "first_cut": 0,
+          "bit": 0,
+          "second": "D",
+          "replies": [
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        },
+        {
+          "i": 0,
+          "first_cut": 0,
+          "bit": 0,
+          "second": "D",
+          "replies": [
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        },
+        {
+          "i": 1,
+          "first_cut": 0,
+          "bit": 0,
+          "second": "D",
+          "replies": [
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        },
+        {
+          "i": 2,
+          "first_cut": 0,
+          "bit": 0,
+          "second": "D",
+          "replies": [
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        }
+      ]
+    },
+    "history": {
+      "count": 0,
+      "total": 12,
+      "first": "BC",
+      "rules": [
+        {
+          "i": -1,
+          "first_cut": 0,
+          "bit": 0,
+          "second": "D",
+          "replies": [
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        },
+        {
+          "i": 0,
+          "first_cut": 0,
+          "bit": 0,
+          "second": "D",
+          "replies": [
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        },
+        {
+          "i": 1,
+          "first_cut": 0,
+          "bit": 0,
+          "second": "D",
+          "replies": [
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        },
+        {
+          "i": 2,
+          "first_cut": 0,
+          "bit": 0,
+          "second": "D",
+          "replies": [
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        }
+      ]
+    },
+    "leaf": {
+      "count": 0,
+      "total": 12,
+      "first": "BC",
+      "rules": [
+        {
+          "i": -1,
+          "first_cut": 0,
+          "bit": 0,
+          "second": "D",
+          "replies": [
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        },
+        {
+          "i": 0,
+          "first_cut": 0,
+          "bit": 0,
+          "second": "D",
+          "replies": [
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        },
+        {
+          "i": 1,
+          "first_cut": 0,
+          "bit": 0,
+          "second": "D",
+          "replies": [
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        },
+        {
+          "i": 2,
+          "first_cut": 0,
+          "bit": 0,
+          "second": "D",
+          "replies": [
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        }
+      ]
+    }
+  },
+  "M": {
+    "fixed": {
+      "count": 0,
+      "total": 17,
+      "first": "D",
+      "rules": [
+        {
+          "i": -1,
+          "first_cut": 0,
+          "bit": 0,
+          "second": "BC",
+          "replies": [
+            -1,
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        },
+        {
+          "i": 0,
+          "first_cut": 0,
+          "bit": 0,
+          "second": "CD",
+          "replies": [
+            -1,
+            0,
+            1,
+            2,
+            3
+          ],
+          "final": {}
+        },
+        {
+          "i": 1,
+          "first_cut": 0,
+          "bit": 0,
+          "second": "BC",
+          "replies": [
+            -1,
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        },
+        {
+          "i": 2,
+          "first_cut": 0,
+          "bit": 0,
+          "second": "BC",
+          "replies": [
+            -1,
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        }
+      ]
+    },
+    "index": {
+      "count": 0,
+      "total": 17,
+      "first": "D",
+      "rules": [
+        {
+          "i": -1,
+          "first_cut": 0,
+          "bit": 0,
+          "second": "BC",
+          "replies": [
+            -1,
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        },
+        {
+          "i": 0,
+          "first_cut": 0,
+          "bit": 0,
+          "second": "CD",
+          "replies": [
+            -1,
+            0,
+            1,
+            2,
+            3
+          ],
+          "final": {}
+        },
+        {
+          "i": 1,
+          "first_cut": 0,
+          "bit": 0,
+          "second": "BC",
+          "replies": [
+            -1,
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        },
+        {
+          "i": 2,
+          "first_cut": 0,
+          "bit": 0,
+          "second": "BC",
+          "replies": [
+            -1,
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        }
+      ]
+    },
+    "history": {
+      "count": 0,
+      "total": 17,
+      "first": "D",
+      "rules": [
+        {
+          "i": -1,
+          "first_cut": 0,
+          "bit": 0,
+          "second": "BC",
+          "replies": [
+            -1,
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        },
+        {
+          "i": 0,
+          "first_cut": 0,
+          "bit": 0,
+          "second": "CD",
+          "replies": [
+            -1,
+            0,
+            1,
+            2,
+            3
+          ],
+          "final": {}
+        },
+        {
+          "i": 1,
+          "first_cut": 0,
+          "bit": 0,
+          "second": "BC",
+          "replies": [
+            -1,
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        },
+        {
+          "i": 2,
+          "first_cut": 0,
+          "bit": 0,
+          "second": "BC",
+          "replies": [
+            -1,
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        }
+      ]
+    },
+    "leaf": {
+      "count": 0,
+      "total": 17,
+      "first": "D",
+      "rules": [
+        {
+          "i": -1,
+          "first_cut": 0,
+          "bit": 0,
+          "second": "BC",
+          "replies": [
+            -1,
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        },
+        {
+          "i": 0,
+          "first_cut": 0,
+          "bit": 0,
+          "second": "CD",
+          "replies": [
+            -1,
+            0,
+            1,
+            2,
+            3
+          ],
+          "final": {}
+        },
+        {
+          "i": 1,
+          "first_cut": 0,
+          "bit": 0,
+          "second": "BC",
+          "replies": [
+            -1,
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        },
+        {
+          "i": 2,
+          "first_cut": 0,
+          "bit": 0,
+          "second": "BC",
+          "replies": [
+            -1,
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        }
+      ]
+    }
+  },
+  "R": {
+    "fixed": {
+      "count": 0,
+      "total": 17,
+      "first": "BC",
+      "rules": [
+        {
+          "i": -1,
+          "first_cut": 0,
+          "bit": 0,
+          "second": "D",
+          "replies": [
+            -1,
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        },
+        {
+          "i": 0,
+          "first_cut": 0,
+          "bit": 0,
+          "second": "D",
+          "replies": [
+            -1,
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        },
+        {
+          "i": 1,
+          "first_cut": 0,
+          "bit": 0,
+          "second": "CD",
+          "replies": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "final": {}
+        },
+        {
+          "i": 2,
+          "first_cut": 0,
+          "bit": 0,
+          "second": "D",
+          "replies": [
+            -1,
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        }
+      ]
+    },
+    "index": {
+      "count": 0,
+      "total": 17,
+      "first": "BC",
+      "rules": [
+        {
+          "i": -1,
+          "first_cut": 0,
+          "bit": 0,
+          "second": "D",
+          "replies": [
+            -1,
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        },
+        {
+          "i": 0,
+          "first_cut": 0,
+          "bit": 0,
+          "second": "D",
+          "replies": [
+            -1,
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        },
+        {
+          "i": 1,
+          "first_cut": 0,
+          "bit": 0,
+          "second": "CD",
+          "replies": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "final": {}
+        },
+        {
+          "i": 2,
+          "first_cut": 0,
+          "bit": 0,
+          "second": "D",
+          "replies": [
+            -1,
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        }
+      ]
+    },
+    "history": {
+      "count": 0,
+      "total": 17,
+      "first": "BC",
+      "rules": [
+        {
+          "i": -1,
+          "first_cut": 0,
+          "bit": 0,
+          "second": "D",
+          "replies": [
+            -1,
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        },
+        {
+          "i": 0,
+          "first_cut": 0,
+          "bit": 0,
+          "second": "D",
+          "replies": [
+            -1,
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        },
+        {
+          "i": 1,
+          "first_cut": 0,
+          "bit": 0,
+          "second": "CD",
+          "replies": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "final": {}
+        },
+        {
+          "i": 2,
+          "first_cut": 0,
+          "bit": 0,
+          "second": "D",
+          "replies": [
+            -1,
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        }
+      ]
+    },
+    "leaf": {
+      "count": 0,
+      "total": 17,
+      "first": "BC",
+      "rules": [
+        {
+          "i": -1,
+          "first_cut": 0,
+          "bit": 0,
+          "second": "D",
+          "replies": [
+            -1,
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        },
+        {
+          "i": 0,
+          "first_cut": 0,
+          "bit": 0,
+          "second": "D",
+          "replies": [
+            -1,
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        },
+        {
+          "i": 1,
+          "first_cut": 0,
+          "bit": 0,
+          "second": "CD",
+          "replies": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "final": {}
+        },
+        {
+          "i": 2,
+          "first_cut": 0,
+          "bit": 0,
+          "second": "D",
+          "replies": [
+            -1,
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        }
+      ]
+    }
+  },
+  "EM": {
+    "fixed": {
+      "count": 0,
+      "total": 27,
+      "first": "BC",
+      "rules": [
+        {
+          "i": -1,
+          "first_cut": 0,
+          "bit": 0,
+          "second": "D",
+          "replies": [
+            -1,
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        },
+        {
+          "i": 0,
+          "first_cut": 28,
+          "bit": 0,
+          "second": "CD",
+          "replies": [
+            -1,
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "final": {}
+        },
+        {
+          "i": 0,
+          "first_cut": 28,
+          "bit": 1,
+          "second": "D",
+          "replies": [
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        },
+        {
+          "i": 1,
+          "first_cut": 28,
+          "bit": 0,
+          "second": "D",
+          "replies": [
+            -1,
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        },
+        {
+          "i": 1,
+          "first_cut": 28,
+          "bit": 1,
+          "second": "D",
+          "replies": [
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        },
+        {
+          "i": 2,
+          "first_cut": 28,
+          "bit": 0,
+          "second": "D",
+          "replies": [
+            -1,
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        },
+        {
+          "i": 2,
+          "first_cut": 28,
+          "bit": 1,
+          "second": "D",
+          "replies": [
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        }
+      ]
+    },
+    "index": {
+      "count": 0,
+      "total": 27,
+      "first": "BC",
+      "rules": [
+        {
+          "i": -1,
+          "first_cut": 0,
+          "bit": 0,
+          "second": "D",
+          "replies": [
+            -1,
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        },
+        {
+          "i": 0,
+          "first_cut": 28,
+          "bit": 0,
+          "second": "CD",
+          "replies": [
+            -1,
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "final": {}
+        },
+        {
+          "i": 0,
+          "first_cut": 28,
+          "bit": 1,
+          "second": "D",
+          "replies": [
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        },
+        {
+          "i": 1,
+          "first_cut": 28,
+          "bit": 0,
+          "second": "D",
+          "replies": [
+            -1,
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        },
+        {
+          "i": 1,
+          "first_cut": 28,
+          "bit": 1,
+          "second": "D",
+          "replies": [
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        },
+        {
+          "i": 2,
+          "first_cut": 28,
+          "bit": 0,
+          "second": "D",
+          "replies": [
+            -1,
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        },
+        {
+          "i": 2,
+          "first_cut": 28,
+          "bit": 1,
+          "second": "D",
+          "replies": [
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        }
+      ]
+    },
+    "history": {
+      "count": 0,
+      "total": 27,
+      "first": "BC",
+      "rules": [
+        {
+          "i": -1,
+          "first_cut": 0,
+          "bit": 0,
+          "second": "D",
+          "replies": [
+            -1,
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        },
+        {
+          "i": 0,
+          "first_cut": 28,
+          "bit": 0,
+          "second": "CD",
+          "replies": [
+            -1,
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "final": {}
+        },
+        {
+          "i": 0,
+          "first_cut": 28,
+          "bit": 1,
+          "second": "D",
+          "replies": [
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        },
+        {
+          "i": 1,
+          "first_cut": 28,
+          "bit": 0,
+          "second": "D",
+          "replies": [
+            -1,
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        },
+        {
+          "i": 1,
+          "first_cut": 28,
+          "bit": 1,
+          "second": "D",
+          "replies": [
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        },
+        {
+          "i": 2,
+          "first_cut": 28,
+          "bit": 0,
+          "second": "D",
+          "replies": [
+            -1,
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        },
+        {
+          "i": 2,
+          "first_cut": 28,
+          "bit": 1,
+          "second": "D",
+          "replies": [
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        }
+      ]
+    },
+    "leaf": {
+      "count": 0,
+      "total": 27,
+      "first": "BC",
+      "rules": [
+        {
+          "i": -1,
+          "first_cut": 0,
+          "bit": 0,
+          "second": "D",
+          "replies": [
+            -1,
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        },
+        {
+          "i": 0,
+          "first_cut": 28,
+          "bit": 0,
+          "second": "CD",
+          "replies": [
+            -1,
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "final": {}
+        },
+        {
+          "i": 0,
+          "first_cut": 28,
+          "bit": 1,
+          "second": "D",
+          "replies": [
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        },
+        {
+          "i": 1,
+          "first_cut": 28,
+          "bit": 0,
+          "second": "D",
+          "replies": [
+            -1,
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        },
+        {
+          "i": 1,
+          "first_cut": 28,
+          "bit": 1,
+          "second": "D",
+          "replies": [
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        },
+        {
+          "i": 2,
+          "first_cut": 28,
+          "bit": 0,
+          "second": "D",
+          "replies": [
+            -1,
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        },
+        {
+          "i": 2,
+          "first_cut": 28,
+          "bit": 1,
+          "second": "D",
+          "replies": [
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        }
+      ]
+    }
+  },
+  "ER": {
+    "fixed": {
+      "count": 0,
+      "total": 26,
+      "first": "BC",
+      "rules": [
+        {
+          "i": -1,
+          "first_cut": 0,
+          "bit": 0,
+          "second": "D",
+          "replies": [
+            -1,
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        },
+        {
+          "i": 0,
+          "first_cut": 28,
+          "bit": 0,
+          "second": "D",
+          "replies": [
+            -1,
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        },
+        {
+          "i": 0,
+          "first_cut": 28,
+          "bit": 1,
+          "second": "D",
+          "replies": [
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        },
+        {
+          "i": 1,
+          "first_cut": 28,
+          "bit": 0,
+          "second": "CD",
+          "replies": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "final": {}
+        },
+        {
+          "i": 1,
+          "first_cut": 28,
+          "bit": 1,
+          "second": "D",
+          "replies": [
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        },
+        {
+          "i": 2,
+          "first_cut": 28,
+          "bit": 0,
+          "second": "D",
+          "replies": [
+            -1,
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        },
+        {
+          "i": 2,
+          "first_cut": 28,
+          "bit": 1,
+          "second": "D",
+          "replies": [
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        }
+      ]
+    },
+    "index": {
+      "count": 0,
+      "total": 26,
+      "first": "BC",
+      "rules": [
+        {
+          "i": -1,
+          "first_cut": 0,
+          "bit": 0,
+          "second": "D",
+          "replies": [
+            -1,
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        },
+        {
+          "i": 0,
+          "first_cut": 28,
+          "bit": 0,
+          "second": "D",
+          "replies": [
+            -1,
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        },
+        {
+          "i": 0,
+          "first_cut": 28,
+          "bit": 1,
+          "second": "D",
+          "replies": [
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        },
+        {
+          "i": 1,
+          "first_cut": 28,
+          "bit": 0,
+          "second": "CD",
+          "replies": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "final": {}
+        },
+        {
+          "i": 1,
+          "first_cut": 28,
+          "bit": 1,
+          "second": "D",
+          "replies": [
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        },
+        {
+          "i": 2,
+          "first_cut": 28,
+          "bit": 0,
+          "second": "D",
+          "replies": [
+            -1,
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        },
+        {
+          "i": 2,
+          "first_cut": 28,
+          "bit": 1,
+          "second": "D",
+          "replies": [
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        }
+      ]
+    },
+    "history": {
+      "count": 0,
+      "total": 26,
+      "first": "BC",
+      "rules": [
+        {
+          "i": -1,
+          "first_cut": 0,
+          "bit": 0,
+          "second": "D",
+          "replies": [
+            -1,
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        },
+        {
+          "i": 0,
+          "first_cut": 28,
+          "bit": 0,
+          "second": "D",
+          "replies": [
+            -1,
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        },
+        {
+          "i": 0,
+          "first_cut": 28,
+          "bit": 1,
+          "second": "D",
+          "replies": [
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        },
+        {
+          "i": 1,
+          "first_cut": 28,
+          "bit": 0,
+          "second": "CD",
+          "replies": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "final": {}
+        },
+        {
+          "i": 1,
+          "first_cut": 28,
+          "bit": 1,
+          "second": "D",
+          "replies": [
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        },
+        {
+          "i": 2,
+          "first_cut": 28,
+          "bit": 0,
+          "second": "D",
+          "replies": [
+            -1,
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        },
+        {
+          "i": 2,
+          "first_cut": 28,
+          "bit": 1,
+          "second": "D",
+          "replies": [
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        }
+      ]
+    },
+    "leaf": {
+      "count": 0,
+      "total": 26,
+      "first": "BC",
+      "rules": [
+        {
+          "i": -1,
+          "first_cut": 0,
+          "bit": 0,
+          "second": "D",
+          "replies": [
+            -1,
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        },
+        {
+          "i": 0,
+          "first_cut": 28,
+          "bit": 0,
+          "second": "D",
+          "replies": [
+            -1,
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        },
+        {
+          "i": 0,
+          "first_cut": 28,
+          "bit": 1,
+          "second": "D",
+          "replies": [
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        },
+        {
+          "i": 1,
+          "first_cut": 28,
+          "bit": 0,
+          "second": "CD",
+          "replies": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "final": {}
+        },
+        {
+          "i": 1,
+          "first_cut": 28,
+          "bit": 1,
+          "second": "D",
+          "replies": [
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        },
+        {
+          "i": 2,
+          "first_cut": 28,
+          "bit": 0,
+          "second": "D",
+          "replies": [
+            -1,
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        },
+        {
+          "i": 2,
+          "first_cut": 28,
+          "bit": 1,
+          "second": "D",
+          "replies": [
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        }
+      ]
+    }
+  },
+  "MR": {
+    "fixed": {
+      "count": 0,
+      "total": 26,
+      "first": "D",
+      "rules": [
+        {
+          "i": -1,
+          "first_cut": 0,
+          "bit": 0,
+          "second": "BC",
+          "replies": [
+            -1,
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        },
+        {
+          "i": 0,
+          "first_cut": 42,
+          "bit": 0,
+          "second": "BC",
+          "replies": [
+            -1,
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        },
+        {
+          "i": 0,
+          "first_cut": 42,
+          "bit": 1,
+          "second": "CD",
+          "replies": [
+            -1,
+            0,
+            1,
+            2,
+            3
+          ],
+          "final": {}
+        },
+        {
+          "i": 1,
+          "first_cut": 42,
+          "bit": 0,
+          "second": "CD",
+          "replies": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "final": {}
+        },
+        {
+          "i": 1,
+          "first_cut": 42,
+          "bit": 1,
+          "second": "BC",
+          "replies": [
+            -1,
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        },
+        {
+          "i": 2,
+          "first_cut": 0,
+          "bit": 0,
+          "second": "BC",
+          "replies": [
+            -1,
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        }
+      ]
+    },
+    "index": {
+      "count": 0,
+      "total": 26,
+      "first": "D",
+      "rules": [
+        {
+          "i": -1,
+          "first_cut": 0,
+          "bit": 0,
+          "second": "BC",
+          "replies": [
+            -1,
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        },
+        {
+          "i": 0,
+          "first_cut": 42,
+          "bit": 0,
+          "second": "BC",
+          "replies": [
+            -1,
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        },
+        {
+          "i": 0,
+          "first_cut": 42,
+          "bit": 1,
+          "second": "CD",
+          "replies": [
+            -1,
+            0,
+            1,
+            2,
+            3
+          ],
+          "final": {}
+        },
+        {
+          "i": 1,
+          "first_cut": 42,
+          "bit": 0,
+          "second": "CD",
+          "replies": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "final": {}
+        },
+        {
+          "i": 1,
+          "first_cut": 42,
+          "bit": 1,
+          "second": "BC",
+          "replies": [
+            -1,
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        },
+        {
+          "i": 2,
+          "first_cut": 0,
+          "bit": 0,
+          "second": "BC",
+          "replies": [
+            -1,
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        }
+      ]
+    },
+    "history": {
+      "count": 0,
+      "total": 26,
+      "first": "D",
+      "rules": [
+        {
+          "i": -1,
+          "first_cut": 0,
+          "bit": 0,
+          "second": "BC",
+          "replies": [
+            -1,
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        },
+        {
+          "i": 0,
+          "first_cut": 42,
+          "bit": 0,
+          "second": "BC",
+          "replies": [
+            -1,
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        },
+        {
+          "i": 0,
+          "first_cut": 42,
+          "bit": 1,
+          "second": "CD",
+          "replies": [
+            -1,
+            0,
+            1,
+            2,
+            3
+          ],
+          "final": {}
+        },
+        {
+          "i": 1,
+          "first_cut": 42,
+          "bit": 0,
+          "second": "CD",
+          "replies": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "final": {}
+        },
+        {
+          "i": 1,
+          "first_cut": 42,
+          "bit": 1,
+          "second": "BC",
+          "replies": [
+            -1,
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        },
+        {
+          "i": 2,
+          "first_cut": 0,
+          "bit": 0,
+          "second": "BC",
+          "replies": [
+            -1,
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        }
+      ]
+    },
+    "leaf": {
+      "count": 0,
+      "total": 26,
+      "first": "D",
+      "rules": [
+        {
+          "i": -1,
+          "first_cut": 0,
+          "bit": 0,
+          "second": "BC",
+          "replies": [
+            -1,
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        },
+        {
+          "i": 0,
+          "first_cut": 42,
+          "bit": 0,
+          "second": "BC",
+          "replies": [
+            -1,
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        },
+        {
+          "i": 0,
+          "first_cut": 42,
+          "bit": 1,
+          "second": "CD",
+          "replies": [
+            -1,
+            0,
+            1,
+            2,
+            3
+          ],
+          "final": {}
+        },
+        {
+          "i": 1,
+          "first_cut": 42,
+          "bit": 0,
+          "second": "CD",
+          "replies": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "final": {}
+        },
+        {
+          "i": 1,
+          "first_cut": 42,
+          "bit": 1,
+          "second": "BC",
+          "replies": [
+            -1,
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        },
+        {
+          "i": 2,
+          "first_cut": 0,
+          "bit": 0,
+          "second": "BC",
+          "replies": [
+            -1,
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        }
+      ]
+    }
+  },
+  "EMR": {
+    "index": {
+      "count": 2,
+      "total": 29,
+      "first": "BC",
+      "rules": [
+        {
+          "i": -1,
+          "first_cut": 0,
+          "bit": 0,
+          "second": "D",
+          "replies": [
+            -1,
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        },
+        {
+          "i": 0,
+          "first_cut": 28,
+          "bit": 0,
+          "second": "CD",
+          "replies": [
+            -1,
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "final": {
+            "0": 51
+          }
+        },
+        {
+          "i": 0,
+          "first_cut": 28,
+          "bit": 1,
+          "second": "D",
+          "replies": [
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        },
+        {
+          "i": 1,
+          "first_cut": 42,
+          "bit": 0,
+          "second": "CD",
+          "replies": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "final": {}
+        },
+        {
+          "i": 1,
+          "first_cut": 42,
+          "bit": 1,
+          "second": "D",
+          "replies": [
+            -1,
+            0,
+            1,
+            2
+          ],
+          "final": {
+            "2": 32
+          }
+        },
+        {
+          "i": 2,
+          "first_cut": 28,
+          "bit": 0,
+          "second": "D",
+          "replies": [
+            -1,
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        },
+        {
+          "i": 2,
+          "first_cut": 28,
+          "bit": 1,
+          "second": "D",
+          "replies": [
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        }
+      ]
+    },
+    "history": {
+      "count": 2,
+      "total": 29,
+      "first": "BC",
+      "rules": [
+        {
+          "i": -1,
+          "first_cut": 0,
+          "bit": 0,
+          "second": "D",
+          "replies": [
+            -1,
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        },
+        {
+          "i": 0,
+          "first_cut": 28,
+          "bit": 0,
+          "second": "CD",
+          "replies": [
+            -1,
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "final": {
+            "0": 51
+          }
+        },
+        {
+          "i": 0,
+          "first_cut": 28,
+          "bit": 1,
+          "second": "D",
+          "replies": [
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        },
+        {
+          "i": 1,
+          "first_cut": 42,
+          "bit": 0,
+          "second": "CD",
+          "replies": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "final": {}
+        },
+        {
+          "i": 1,
+          "first_cut": 42,
+          "bit": 1,
+          "second": "D",
+          "replies": [
+            -1,
+            0,
+            1,
+            2
+          ],
+          "final": {
+            "2": 32
+          }
+        },
+        {
+          "i": 2,
+          "first_cut": 28,
+          "bit": 0,
+          "second": "D",
+          "replies": [
+            -1,
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        },
+        {
+          "i": 2,
+          "first_cut": 28,
+          "bit": 1,
+          "second": "D",
+          "replies": [
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        }
+      ]
+    },
+    "leaf": {
+      "count": 2,
+      "total": 29,
+      "first": "BC",
+      "rules": [
+        {
+          "i": -1,
+          "first_cut": 0,
+          "bit": 0,
+          "second": "D",
+          "replies": [
+            -1,
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        },
+        {
+          "i": 0,
+          "first_cut": 28,
+          "bit": 0,
+          "second": "CD",
+          "replies": [
+            -1,
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "final": {
+            "0": 51
+          }
+        },
+        {
+          "i": 0,
+          "first_cut": 28,
+          "bit": 1,
+          "second": "D",
+          "replies": [
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        },
+        {
+          "i": 1,
+          "first_cut": 42,
+          "bit": 0,
+          "second": "CD",
+          "replies": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "final": {}
+        },
+        {
+          "i": 1,
+          "first_cut": 42,
+          "bit": 1,
+          "second": "D",
+          "replies": [
+            -1,
+            0,
+            1,
+            2
+          ],
+          "final": {
+            "2": 32
+          }
+        },
+        {
+          "i": 2,
+          "first_cut": 28,
+          "bit": 0,
+          "second": "D",
+          "replies": [
+            -1,
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        },
+        {
+          "i": 2,
+          "first_cut": 28,
+          "bit": 1,
+          "second": "D",
+          "replies": [
+            0,
+            1,
+            2
+          ],
+          "final": {}
+        }
+      ]
+    }
+  }
+}

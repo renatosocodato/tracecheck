@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="390" viewBox="0 0 900 390">
+<title>Seis pedidos distintos podem exigir trabalho diferente</title><desc>Tempo de consulta do híbrido menos o do imediato. Séries completas, sem atualizações.</desc>
+<rect width="900" height="390" fill="white"/>
+<text x="32" y="34" text-anchor="start" fill="#00746e" font-family="Arial, sans-serif" font-size="15" font-weight="700">SIEVE    /    TRACECHECK</text>
+<text x="32" y="72" text-anchor="start" fill="#183048" font-family="Arial, sans-serif" font-size="26" font-weight="700">Seis pedidos distintos podem exigir trabalho diferente</text>
+<text x="32" y="365" text-anchor="start" fill="#183048" font-family="Arial, sans-serif" font-size="16" font-weight="400">Tempo de consulta do híbrido menos o do imediato. Séries completas, sem atualizações.</text>
+<text x="333.0" y="108" text-anchor="middle" fill="#183048" font-family="Arial, sans-serif" font-size="16" font-weight="700">Séries resolvidas</text>
+<text x="32" y="140" text-anchor="start" fill="#183048" font-family="Arial, sans-serif" font-size="17" font-weight="400">Original</text>
+<rect x="258.0" y="118" width="146.0" height="29" fill="#e7eef1"/>
+<text x="333.0" y="140" text-anchor="middle" fill="#183048" font-family="Arial, sans-serif" font-size="19" font-weight="700">614</text>
+<text x="32" y="172" text-anchor="start" fill="#183048" font-family="Arial, sans-serif" font-size="17" font-weight="400">Crescente</text>
+<rect x="258.0" y="150" width="146.0" height="29" fill="#e7eef1"/>
+<text x="333.0" y="172" text-anchor="middle" fill="#183048" font-family="Arial, sans-serif" font-size="19" font-weight="700">342</text>
+<text x="32" y="204" text-anchor="start" fill="#183048" font-family="Arial, sans-serif" font-size="17" font-weight="400">Decrescente</text>
+<rect x="258.0" y="182" width="146.0" height="29" fill="#e7eef1"/>
+<text x="333.0" y="204" text-anchor="middle" fill="#183048" font-family="Arial, sans-serif" font-size="19" font-weight="700">234</text>
+<text x="32" y="236" text-anchor="start" fill="#183048" font-family="Arial, sans-serif" font-size="17" font-weight="400">Aleatória</text>
+<rect x="258.0" y="214" width="146.0" height="29" fill="#e7eef1"/>
+<text x="333.0" y="236" text-anchor="middle" fill="#183048" font-family="Arial, sans-serif" font-size="19" font-weight="700">783</text>
+<text x="32" y="268" text-anchor="start" fill="#183048" font-family="Arial, sans-serif" font-size="17" font-weight="400">Antecipada</text>
+<rect x="258.0" y="246" width="146.0" height="29" fill="#00746e"/>
+<text x="333.0" y="268" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="19" font-weight="700">793</text>
+<text x="32" y="300" text-anchor="start" fill="#183048" font-family="Arial, sans-serif" font-size="17" font-weight="400">Tardia</text>
+<rect x="258.0" y="278" width="146.0" height="29" fill="#00746e"/>
+<text x="333.0" y="300" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="19" font-weight="700">179</text>
+<text x="483.0" y="108" text-anchor="middle" fill="#183048" font-family="Arial, sans-serif" font-size="16" font-weight="700">Transições</text>
+<rect x="408.0" y="118" width="146.0" height="29" fill="#e7eef1"/>
+<text x="483.0" y="140" text-anchor="middle" fill="#183048" font-family="Arial, sans-serif" font-size="19" font-weight="700">2176</text>
+<rect x="408.0" y="150" width="146.0" height="29" fill="#e7eef1"/>
+<text x="483.0" y="172" text-anchor="middle" fill="#183048" font-family="Arial, sans-serif" font-size="19" font-weight="700">696</text>
+<rect x="408.0" y="182" width="146.0" height="29" fill="#e7eef1"/>
+<text x="483.0" y="204" text-anchor="middle" fill="#183048" font-family="Arial, sans-serif" font-size="19" font-weight="700">2246</text>
+<rect x="408.0" y="214" width="146.0" height="29" fill="#e7eef1"/>
+<text x="483.0" y="236" text-anchor="middle" fill="#183048" font-family="Arial, sans-serif" font-size="19" font-weight="700">3790</text>
+<rect x="408.0" y="246" width="146.0" height="29" fill="#00746e"/>
+<text x="483.0" y="268" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="19" font-weight="700">3836</text>
+<rect x="408.0" y="278" width="146.0" height="29" fill="#00746e"/>
+<text x="483.0" y="300" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="19" font-weight="700">604</text>
+<text x="633.0" y="108" text-anchor="middle" fill="#183048" font-family="Arial, sans-serif" font-size="16" font-weight="700">1.ª medição (ms)</text>
+<rect x="558.0" y="118" width="146.0" height="29" fill="#e7eef1"/>
+<text x="633.0" y="140" text-anchor="middle" fill="#183048" font-family="Arial, sans-serif" font-size="19" font-weight="700">7,29</text>
+<rect x="558.0" y="150" width="146.0" height="29" fill="#e7eef1"/>
+<text x="633.0" y="172" text-anchor="middle" fill="#183048" font-family="Arial, sans-serif" font-size="19" font-weight="700">2,71</text>
+<rect x="558.0" y="182" width="146.0" height="29" fill="#e7eef1"/>
+<text x="633.0" y="204" text-anchor="middle" fill="#183048" font-family="Arial, sans-serif" font-size="19" font-weight="700">4,48</text>
+<rect x="558.0" y="214" width="146.0" height="29" fill="#e7eef1"/>
+<text x="633.0" y="236" text-anchor="middle" fill="#183048" font-family="Arial, sans-serif" font-size="19" font-weight="700">7,34</text>
+<rect x="558.0" y="246" width="146.0" height="29" fill="#00746e"/>
+<text x="633.0" y="268" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="19" font-weight="700">7,79</text>
+<rect x="558.0" y="278" width="146.0" height="29" fill="#00746e"/>
+<text x="633.0" y="300" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="19" font-weight="700">1,58</text>
+<text x="783.0" y="108" text-anchor="middle" fill="#183048" font-family="Arial, sans-serif" font-size="16" font-weight="700">2.ª medição (ms)</text>
+<rect x="708.0" y="118" width="146.0" height="29" fill="#e7eef1"/>
+<text x="783.0" y="140" text-anchor="middle" fill="#183048" font-family="Arial, sans-serif" font-size="19" font-weight="700">5,44</text>
+<rect x="708.0" y="150" width="146.0" height="29" fill="#e7eef1"/>
+<text x="783.0" y="172" text-anchor="middle" fill="#183048" font-family="Arial, sans-serif" font-size="19" font-weight="700">2,47</text>
+<rect x="708.0" y="182" width="146.0" height="29" fill="#e7eef1"/>
+<text x="783.0" y="204" text-anchor="middle" fill="#183048" font-family="Arial, sans-serif" font-size="19" font-weight="700">3,37</text>
+<rect x="708.0" y="214" width="146.0" height="29" fill="#e7eef1"/>
+<text x="783.0" y="236" text-anchor="middle" fill="#183048" font-family="Arial, sans-serif" font-size="19" font-weight="700">8,00</text>
+<rect x="708.0" y="246" width="146.0" height="29" fill="#00746e"/>
+<text x="783.0" y="268" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="19" font-weight="700">8,26</text>
+<rect x="708.0" y="278" width="146.0" height="29" fill="#00746e"/>
+<text x="783.0" y="300" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="19" font-weight="700">1,87</text>
+<text x="32" y="332" text-anchor="start" fill="#00746e" font-family="Arial, sans-serif" font-size="17" font-weight="700">As duas sequências a verde antecipam ou atrasam a primeira avaliação exata de cada série.</text>
+</svg>
