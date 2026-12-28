@@ -1,0 +1,12 @@
+gaps,region,known_F,known_A,late_F,late_A,hidden_F,hidden_A,between_A,between_no_index,optimal_first
+3,all,2,2,2,2,2,2,2,2,C AB BC
+3,gain,2,1,2,1,2,1,1,2,AB
+4,all,3,3,3,3,3,3,3,3,D BC CD
+4,E,2,2,2,2,2,2,2,2,D BC
+4,M,3,2,3,2,3,2,2,3,D BC
+4,R,2,2,2,2,2,2,2,2,D BC CD
+4,EM,3,2,3,3,3,3,2,3,D BC
+4,ER,2,2,3,3,3,3,2,2,D BC
+4,MR,3,2,3,3,3,3,2,3,D BC
+4,EMR,3,2,3,3,3,3,2,3,D BC
+4,0.25+0.80,2,2,3,3,3,3,2,2,D BC

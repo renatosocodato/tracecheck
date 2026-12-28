@@ -1,5 +1,7 @@
 # TraceCheck · Quinta ronda experimental
 
+[Sexta ronda experimental de LIMEN, VELMA e SIEVE](../round6/README.md)
+
 [Planos](../plans/README.md) · [Quarta ronda](../round4/README.md) · [Versão de partida](https://github.com/renatosocodato/tracecheck/tree/32f850f71eb5a6859575fe2c566743bd6013f7be)
 
 ## LIMEN · Duas medições podem exigir cinco opções

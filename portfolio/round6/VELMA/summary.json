@@ -1,0 +1,914 @@
+{
+  "calls": 384,
+  "contrasts": {
+    "entry_amplitude_minus_direct": {
+      "gains": 36,
+      "loo_pp": [
+        32.14286,
+        53.57143
+      ],
+      "losses": 10,
+      "n": 64,
+      "pp": 40.625
+    },
+    "entry_index_minus_direct": {
+      "gains": 43,
+      "loo_pp": [
+        62.5,
+        75.0
+      ],
+      "losses": 0,
+      "n": 64,
+      "pp": 67.1875
+    },
+    "entry_index_minus_entry_amplitude": {
+      "gains": 24,
+      "loo_pp": [
+        16.07143,
+        35.71429
+      ],
+      "losses": 7,
+      "n": 64,
+      "pp": 26.5625
+    },
+    "last_index_minus_last_amplitude": {
+      "gains": 1,
+      "loo_pp": [
+        -5.35714,
+        -1.78571
+      ],
+      "losses": 3,
+      "n": 64,
+      "pp": -3.125
+    }
+  },
+  "index_direct_agreement": 19,
+  "index_lookup_direct": {
+    "000": 2,
+    "010": 29,
+    "011": 10,
+    "100": 6,
+    "110": 14,
+    "111": 3
+  },
+  "input_tokens": 55872,
+  "invalid": 0,
+  "output_tokens_with_eog": 1081,
+  "repeated": 32,
+  "reproduced": 32,
+  "seconds": 211.262438,
+  "tasks": {
+    "direct": {
+      "amplitude_pairs": {
+        "accuracy": {
+          "gains": 0,
+          "loo_pp": [
+            -10.71429,
+            -3.57143
+          ],
+          "losses": 3,
+          "n": 32,
+          "pp": -9.375
+        },
+        "changed": 10,
+        "last_selection": {
+          "gains": 4,
+          "loo_pp": [
+            -14.28571,
+            3.57143
+          ],
+          "losses": 6,
+          "n": 32,
+          "pp": -6.25
+        }
+      },
+      "by_advance": {
+        "0": {
+          "correct": 6,
+          "last_hits": 23,
+          "mae": 17.78125,
+          "n": 32,
+          "valid": 32
+        },
+        "1": {
+          "correct": 7,
+          "last_hits": 15,
+          "mae": 26.6875,
+          "n": 32,
+          "valid": 32
+        }
+      },
+      "by_family": {
+        "D01": {
+          "correct": 0,
+          "last_hits": 7,
+          "mae": 18,
+          "n": 8,
+          "valid": 8
+        },
+        "D02": {
+          "correct": 0,
+          "last_hits": 3,
+          "mae": 56.125,
+          "n": 8,
+          "valid": 8
+        },
+        "D03": {
+          "correct": 7,
+          "last_hits": 1,
+          "mae": 4.5,
+          "n": 8,
+          "valid": 8
+        },
+        "D04": {
+          "correct": 0,
+          "last_hits": 3,
+          "mae": 9.375,
+          "n": 8,
+          "valid": 8
+        },
+        "D05": {
+          "correct": 2,
+          "last_hits": 6,
+          "mae": 22.125,
+          "n": 8,
+          "valid": 8
+        },
+        "D06": {
+          "correct": 0,
+          "last_hits": 6,
+          "mae": 26,
+          "n": 8,
+          "valid": 8
+        },
+        "D07": {
+          "correct": 0,
+          "last_hits": 8,
+          "mae": 23.5,
+          "n": 8,
+          "valid": 8
+        },
+        "D08": {
+          "correct": 4,
+          "last_hits": 4,
+          "mae": 18.25,
+          "n": 8,
+          "valid": 8
+        }
+      },
+      "by_inside": {
+        "0": {
+          "correct": 8,
+          "last_hits": 20,
+          "mae": 19.59375,
+          "n": 32,
+          "valid": 32
+        },
+        "1": {
+          "correct": 5,
+          "last_hits": 18,
+          "mae": 24.875,
+          "n": 32,
+          "valid": 32
+        }
+      },
+      "by_last": {
+        "5": {
+          "correct": 10,
+          "last_hits": 15,
+          "mae": 18.0625,
+          "n": 32,
+          "valid": 32
+        },
+        "6": {
+          "correct": 3,
+          "last_hits": 23,
+          "mae": 26.40625,
+          "n": 32,
+          "valid": 32
+        }
+      },
+      "correct": 13,
+      "last_hits": 38,
+      "mae": 22.234375,
+      "n": 64,
+      "time_pairs": {
+        "minus_one": 15,
+        "n": 32,
+        "tracks_last": 15,
+        "unchanged": 9
+      },
+      "valid": 64
+    },
+    "entry_amplitude": {
+      "amplitude_pairs": {
+        "accuracy": {
+          "gains": 1,
+          "loo_pp": [
+            -7.14286,
+            0
+          ],
+          "losses": 2,
+          "n": 32,
+          "pp": -3.125
+        },
+        "changed": 3,
+        "last_selection": {
+          "gains": 0,
+          "loo_pp": [
+            0,
+            0
+          ],
+          "losses": 0,
+          "n": 32,
+          "pp": 0
+        }
+      },
+      "by_advance": {
+        "0": {
+          "correct": 21,
+          "last_hits": 0,
+          "mae": 2.6875,
+          "n": 32,
+          "valid": 32
+        },
+        "1": {
+          "correct": 18,
+          "last_hits": 0,
+          "mae": 3.5,
+          "n": 32,
+          "valid": 32
+        }
+      },
+      "by_family": {
+        "D01": {
+          "correct": 7,
+          "last_hits": 0,
+          "mae": 1.25,
+          "n": 8,
+          "valid": 8
+        },
+        "D02": {
+          "correct": 1,
+          "last_hits": 0,
+          "mae": 2.625,
+          "n": 8,
+          "valid": 8
+        },
+        "D03": {
+          "correct": 4,
+          "last_hits": 0,
+          "mae": 4,
+          "n": 8,
+          "valid": 8
+        },
+        "D04": {
+          "correct": 8,
+          "last_hits": 0,
+          "mae": 0,
+          "n": 8,
+          "valid": 8
+        },
+        "D05": {
+          "correct": 4,
+          "last_hits": 0,
+          "mae": 7,
+          "n": 8,
+          "valid": 8
+        },
+        "D06": {
+          "correct": 7,
+          "last_hits": 0,
+          "mae": 0.875,
+          "n": 8,
+          "valid": 8
+        },
+        "D07": {
+          "correct": 8,
+          "last_hits": 0,
+          "mae": 0,
+          "n": 8,
+          "valid": 8
+        },
+        "D08": {
+          "correct": 0,
+          "last_hits": 0,
+          "mae": 9,
+          "n": 8,
+          "valid": 8
+        }
+      },
+      "by_inside": {
+        "0": {
+          "correct": 20,
+          "last_hits": 0,
+          "mae": 2.875,
+          "n": 32,
+          "valid": 32
+        },
+        "1": {
+          "correct": 19,
+          "last_hits": 0,
+          "mae": 3.3125,
+          "n": 32,
+          "valid": 32
+        }
+      },
+      "by_last": {
+        "5": {
+          "correct": 18,
+          "last_hits": 0,
+          "mae": 4.125,
+          "n": 32,
+          "valid": 32
+        },
+        "6": {
+          "correct": 21,
+          "last_hits": 0,
+          "mae": 2.0625,
+          "n": 32,
+          "valid": 32
+        }
+      },
+      "correct": 39,
+      "last_hits": 0,
+      "mae": 3.09375,
+      "n": 64,
+      "time_pairs": {
+        "minus_one": 0,
+        "n": 32,
+        "tracks_last": 0,
+        "unchanged": 25
+      },
+      "valid": 64
+    },
+    "entry_index": {
+      "amplitude_pairs": {
+        "accuracy": {
+          "gains": 0,
+          "loo_pp": [
+            0,
+            0
+          ],
+          "losses": 0,
+          "n": 32,
+          "pp": 0
+        },
+        "changed": 0,
+        "last_selection": {
+          "gains": 0,
+          "loo_pp": [
+            0,
+            0
+          ],
+          "losses": 0,
+          "n": 32,
+          "pp": 0
+        }
+      },
+      "by_advance": {
+        "0": {
+          "correct": 26,
+          "last_hits": 0,
+          "mae": 10.125,
+          "n": 32,
+          "valid": 32
+        },
+        "1": {
+          "correct": 30,
+          "last_hits": 0,
+          "mae": 4.8125,
+          "n": 32,
+          "valid": 32
+        }
+      },
+      "by_family": {
+        "D01": {
+          "correct": 4,
+          "last_hits": 0,
+          "mae": 38.5,
+          "n": 8,
+          "valid": 8
+        },
+        "D02": {
+          "correct": 8,
+          "last_hits": 0,
+          "mae": 0,
+          "n": 8,
+          "valid": 8
+        },
+        "D03": {
+          "correct": 8,
+          "last_hits": 0,
+          "mae": 0,
+          "n": 8,
+          "valid": 8
+        },
+        "D04": {
+          "correct": 8,
+          "last_hits": 0,
+          "mae": 0,
+          "n": 8,
+          "valid": 8
+        },
+        "D05": {
+          "correct": 8,
+          "last_hits": 0,
+          "mae": 0,
+          "n": 8,
+          "valid": 8
+        },
+        "D06": {
+          "correct": 6,
+          "last_hits": 0,
+          "mae": 3.5,
+          "n": 8,
+          "valid": 8
+        },
+        "D07": {
+          "correct": 6,
+          "last_hits": 0,
+          "mae": 17.75,
+          "n": 8,
+          "valid": 8
+        },
+        "D08": {
+          "correct": 8,
+          "last_hits": 0,
+          "mae": 0,
+          "n": 8,
+          "valid": 8
+        }
+      },
+      "by_inside": {
+        "0": {
+          "correct": 28,
+          "last_hits": 0,
+          "mae": 7.46875,
+          "n": 32,
+          "valid": 32
+        },
+        "1": {
+          "correct": 28,
+          "last_hits": 0,
+          "mae": 7.46875,
+          "n": 32,
+          "valid": 32
+        }
+      },
+      "by_last": {
+        "5": {
+          "correct": 32,
+          "last_hits": 0,
+          "mae": 0,
+          "n": 32,
+          "valid": 32
+        },
+        "6": {
+          "correct": 24,
+          "last_hits": 0,
+          "mae": 14.9375,
+          "n": 32,
+          "valid": 32
+        }
+      },
+      "correct": 56,
+      "last_hits": 0,
+      "mae": 7.46875,
+      "n": 64,
+      "time_pairs": {
+        "minus_one": 0,
+        "n": 32,
+        "tracks_last": 0,
+        "unchanged": 28
+      },
+      "valid": 64
+    },
+    "index": {
+      "amplitude_pairs": {
+        "accuracy": {
+          "gains": 0,
+          "loo_pp": [
+            -10.71429,
+            -3.57143
+          ],
+          "losses": 3,
+          "n": 32,
+          "pp": -9.375
+        },
+        "changed": 9,
+        "last_selection": {
+          "gains": 6,
+          "loo_pp": [
+            14.28571,
+            21.42857
+          ],
+          "losses": 0,
+          "n": 32,
+          "pp": 18.75
+        }
+      },
+      "by_advance": {
+        "0": {
+          "correct": 13,
+          "last_hits": 13,
+          "mae": 1,
+          "n": 32,
+          "valid": 32
+        },
+        "1": {
+          "correct": 10,
+          "last_hits": 13,
+          "mae": 1.09375,
+          "n": 32,
+          "valid": 32
+        }
+      },
+      "by_family": {
+        "D01": {
+          "correct": 2,
+          "last_hits": 4,
+          "mae": 1.25,
+          "n": 8,
+          "valid": 8
+        },
+        "D02": {
+          "correct": 3,
+          "last_hits": 2,
+          "mae": 0.875,
+          "n": 8,
+          "valid": 8
+        },
+        "D03": {
+          "correct": 4,
+          "last_hits": 4,
+          "mae": 1,
+          "n": 8,
+          "valid": 8
+        },
+        "D04": {
+          "correct": 0,
+          "last_hits": 4,
+          "mae": 1.5,
+          "n": 8,
+          "valid": 8
+        },
+        "D05": {
+          "correct": 4,
+          "last_hits": 2,
+          "mae": 0.75,
+          "n": 8,
+          "valid": 8
+        },
+        "D06": {
+          "correct": 2,
+          "last_hits": 4,
+          "mae": 1.25,
+          "n": 8,
+          "valid": 8
+        },
+        "D07": {
+          "correct": 4,
+          "last_hits": 4,
+          "mae": 1,
+          "n": 8,
+          "valid": 8
+        },
+        "D08": {
+          "correct": 4,
+          "last_hits": 2,
+          "mae": 0.75,
+          "n": 8,
+          "valid": 8
+        }
+      },
+      "by_inside": {
+        "0": {
+          "correct": 13,
+          "last_hits": 10,
+          "mae": 0.90625,
+          "n": 32,
+          "valid": 32
+        },
+        "1": {
+          "correct": 10,
+          "last_hits": 16,
+          "mae": 1.1875,
+          "n": 32,
+          "valid": 32
+        }
+      },
+      "by_last": {
+        "5": {
+          "correct": 0,
+          "last_hits": 26,
+          "mae": 1.8125,
+          "n": 32,
+          "valid": 32
+        },
+        "6": {
+          "correct": 23,
+          "last_hits": 0,
+          "mae": 0.28125,
+          "n": 32,
+          "valid": 32
+        }
+      },
+      "correct": 23,
+      "last_hits": 26,
+      "mae": 1.046875,
+      "n": 64,
+      "time_pairs": {
+        "minus_one": 0,
+        "n": 32,
+        "tracks_last": null,
+        "unchanged": 29
+      },
+      "valid": 64
+    },
+    "last_amplitude": {
+      "amplitude_pairs": {
+        "accuracy": {
+          "gains": 2,
+          "loo_pp": [
+            0,
+            7.14286
+          ],
+          "losses": 1,
+          "n": 32,
+          "pp": 3.125
+        },
+        "changed": 3,
+        "last_selection": {
+          "gains": 2,
+          "loo_pp": [
+            0,
+            7.14286
+          ],
+          "losses": 1,
+          "n": 32,
+          "pp": 3.125
+        }
+      },
+      "by_advance": {
+        "0": {
+          "correct": 32,
+          "last_hits": 32,
+          "mae": 0,
+          "n": 32,
+          "valid": 32
+        },
+        "1": {
+          "correct": 29,
+          "last_hits": 29,
+          "mae": 0.34375,
+          "n": 32,
+          "valid": 32
+        }
+      },
+      "by_family": {
+        "D01": {
+          "correct": 7,
+          "last_hits": 7,
+          "mae": 0.25,
+          "n": 8,
+          "valid": 8
+        },
+        "D02": {
+          "correct": 8,
+          "last_hits": 8,
+          "mae": 0,
+          "n": 8,
+          "valid": 8
+        },
+        "D03": {
+          "correct": 7,
+          "last_hits": 7,
+          "mae": 0.25,
+          "n": 8,
+          "valid": 8
+        },
+        "D04": {
+          "correct": 8,
+          "last_hits": 8,
+          "mae": 0,
+          "n": 8,
+          "valid": 8
+        },
+        "D05": {
+          "correct": 8,
+          "last_hits": 8,
+          "mae": 0,
+          "n": 8,
+          "valid": 8
+        },
+        "D06": {
+          "correct": 7,
+          "last_hits": 7,
+          "mae": 0.875,
+          "n": 8,
+          "valid": 8
+        },
+        "D07": {
+          "correct": 8,
+          "last_hits": 8,
+          "mae": 0,
+          "n": 8,
+          "valid": 8
+        },
+        "D08": {
+          "correct": 8,
+          "last_hits": 8,
+          "mae": 0,
+          "n": 8,
+          "valid": 8
+        }
+      },
+      "by_inside": {
+        "0": {
+          "correct": 30,
+          "last_hits": 30,
+          "mae": 0.125,
+          "n": 32,
+          "valid": 32
+        },
+        "1": {
+          "correct": 31,
+          "last_hits": 31,
+          "mae": 0.21875,
+          "n": 32,
+          "valid": 32
+        }
+      },
+      "by_last": {
+        "5": {
+          "correct": 32,
+          "last_hits": 32,
+          "mae": 0,
+          "n": 32,
+          "valid": 32
+        },
+        "6": {
+          "correct": 29,
+          "last_hits": 29,
+          "mae": 0.34375,
+          "n": 32,
+          "valid": 32
+        }
+      },
+      "correct": 61,
+      "last_hits": 61,
+      "mae": 0.171875,
+      "n": 64,
+      "time_pairs": {
+        "minus_one": 29,
+        "n": 32,
+        "tracks_last": 29,
+        "unchanged": 0
+      },
+      "valid": 64
+    },
+    "last_index": {
+      "amplitude_pairs": {
+        "accuracy": {
+          "gains": 1,
+          "loo_pp": [
+            0,
+            3.57143
+          ],
+          "losses": 0,
+          "n": 32,
+          "pp": 3.125
+        },
+        "changed": 1,
+        "last_selection": {
+          "gains": 1,
+          "loo_pp": [
+            0,
+            3.57143
+          ],
+          "losses": 0,
+          "n": 32,
+          "pp": 3.125
+        }
+      },
+      "by_advance": {
+        "0": {
+          "correct": 32,
+          "last_hits": 32,
+          "mae": 0,
+          "n": 32,
+          "valid": 32
+        },
+        "1": {
+          "correct": 27,
+          "last_hits": 27,
+          "mae": 0.71875,
+          "n": 32,
+          "valid": 32
+        }
+      },
+      "by_family": {
+        "D01": {
+          "correct": 6,
+          "last_hits": 6,
+          "mae": 0.5,
+          "n": 8,
+          "valid": 8
+        },
+        "D02": {
+          "correct": 8,
+          "last_hits": 8,
+          "mae": 0,
+          "n": 8,
+          "valid": 8
+        },
+        "D03": {
+          "correct": 8,
+          "last_hits": 8,
+          "mae": 0,
+          "n": 8,
+          "valid": 8
+        },
+        "D04": {
+          "correct": 8,
+          "last_hits": 8,
+          "mae": 0,
+          "n": 8,
+          "valid": 8
+        },
+        "D05": {
+          "correct": 8,
+          "last_hits": 8,
+          "mae": 0,
+          "n": 8,
+          "valid": 8
+        },
+        "D06": {
+          "correct": 6,
+          "last_hits": 6,
+          "mae": 1.75,
+          "n": 8,
+          "valid": 8
+        },
+        "D07": {
+          "correct": 7,
+          "last_hits": 7,
+          "mae": 0.625,
+          "n": 8,
+          "valid": 8
+        },
+        "D08": {
+          "correct": 8,
+          "last_hits": 8,
+          "mae": 0,
+          "n": 8,
+          "valid": 8
+        }
+      },
+      "by_inside": {
+        "0": {
+          "correct": 29,
+          "last_hits": 29,
+          "mae": 0.4375,
+          "n": 32,
+          "valid": 32
+        },
+        "1": {
+          "correct": 30,
+          "last_hits": 30,
+          "mae": 0.28125,
+          "n": 32,
+          "valid": 32
+        }
+      },
+      "by_last": {
+        "5": {
+          "correct": 32,
+          "last_hits": 32,
+          "mae": 0,
+          "n": 32,
+          "valid": 32
+        },
+        "6": {
+          "correct": 27,
+          "last_hits": 27,
+          "mae": 0.71875,
+          "n": 32,
+          "valid": 32
+        }
+      },
+      "correct": 59,
+      "last_hits": 59,
+      "mae": 0.359375,
+      "n": 64,
+      "time_pairs": {
+        "minus_one": 27,
+        "n": 32,
+        "tracks_last": 27,
+        "unchanged": 0
+      },
+      "valid": 64
+    }
+  }
+}
