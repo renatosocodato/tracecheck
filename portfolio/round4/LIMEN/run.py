@@ -21,7 +21,7 @@ def build(case):
         a = ord(w[0])-ord('A')
         b = a+len(w)
         windows[w] = [(i,[(a,b,(i+1)*S,1),(b,a,-i*S,-1)])
-                      for i in range(-1,sum(case['times'][a:b])+1)]
+                      for i in range(-1,int(sum(case['times'][a:b]))+1)]
     models = []
     for x,y in combinations(windows,2):
         for (i,e),(j,h) in product(windows[x],windows[y]):
